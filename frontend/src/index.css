@@ -1,0 +1,497 @@
+:root {
+  /* Teal Trust Design System Tokens (per ui.md §1.1) */
+  --primary: #028090;
+  --primary-dark: #023436;
+  --secondary: #00A896;
+  --accent: #02C39A;
+  --surface: #FFFFFF;
+  --surface-alt: #EAF5F4;
+  --text-primary: #12302F;
+  --text-muted: #5B7574;
+  --border: #D8ECEA;
+
+  /* Semantic / Status Colors */
+  --risk-urgent: #DC2626;
+  --risk-urgent-bg: #FEE2E2;
+  --risk-high: #EA580C;
+  --risk-high-bg: #FFEDD5;
+  --risk-low: #16A34A;
+  --risk-low-bg: #DCFCE7;
+  --risk-uncertain: #6B7280;
+  --risk-uncertain-bg: #F3F4F6;
+  --warning-bg: #FEF3C7;
+  --warning-border: #FCD34D;
+  --danger-action: #B91C1C;
+  
+  /* Role Colors */
+  --role-admin-bg: #EDE9FE;
+  --role-admin-text: #6D28D9;
+  --role-doctor-bg: #E0F2FE;
+  --role-doctor-text: #0369A1;
+  --role-patient-bg: #F3F4F6;
+  --role-patient-text: #374151;
+
+  /* Layout Spacing */
+  --sidebar-width: 240px;
+  --topbar-height: 64px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: #F8FAFC;
+  color: var(--text-primary);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code, kbd, samp, pre, .font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* App Shell Structure */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: var(--sidebar-width);
+  background-color: var(--primary-dark);
+  color: #FFFFFF;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  z-index: 40;
+  overflow-y: auto;
+}
+
+.main-content {
+  margin-left: var(--sidebar-width);
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.topbar {
+  height: var(--topbar-height);
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+
+.content-body {
+  padding: 24px;
+  flex: 1;
+}
+
+.content-body.warning-theme {
+  background-color: var(--warning-bg);
+  min-height: calc(100vh - var(--topbar-height));
+}
+
+/* Cards & Containers */
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Typography Helpers */
+h1.page-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.label-caps {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+/* Stat Cards (per ui.md §4.1) */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 20px;
+}
+
+.stat-metric {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+  margin: 4px 0;
+}
+
+.stat-delta {
+  font-size: 13px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.stat-delta.positive {
+  color: var(--risk-low);
+}
+
+.stat-delta.negative {
+  color: var(--risk-urgent);
+}
+
+/* Badges (per ui.md §4.2) */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.badge-risk-urgent {
+  background-color: var(--risk-urgent-bg);
+  color: var(--risk-urgent);
+  border: 1px solid rgba(220, 38, 38, 0.2);
+}
+
+.badge-risk-high {
+  background-color: var(--risk-high-bg);
+  color: var(--risk-high);
+  border: 1px solid rgba(234, 88, 12, 0.2);
+}
+
+.badge-risk-low {
+  background-color: var(--risk-low-bg);
+  color: var(--risk-low);
+  border: 1px solid rgba(22, 163, 74, 0.2);
+}
+
+.badge-risk-uncertain {
+  background-color: var(--risk-uncertain-bg);
+  color: var(--risk-uncertain);
+  border: 1px solid rgba(107, 114, 128, 0.2);
+}
+
+.badge-status-pending {
+  background-color: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+
+.badge-status-processed {
+  background-color: var(--surface-alt);
+  color: var(--primary);
+  border: 1px solid var(--secondary);
+}
+
+.badge-status-reviewed {
+  background-color: #ECFDF5;
+  color: #047857;
+  border: 1px solid #A7F3D0;
+}
+
+.badge-role-admin {
+  background-color: var(--role-admin-bg);
+  color: var(--role-admin-text);
+}
+
+.badge-role-doctor {
+  background-color: var(--role-doctor-bg);
+  color: var(--role-doctor-text);
+}
+
+.badge-role-patient {
+  background-color: var(--role-patient-bg);
+  color: var(--role-patient-text);
+}
+
+/* Tables (per ui.md §4.2) */
+.table-container {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+
+.data-table th {
+  background-color: #F1F5F9;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.data-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-primary);
+}
+
+.data-table tbody tr:nth-child(even) {
+  background-color: var(--surface-alt);
+}
+
+.data-table tbody tr:hover {
+  background-color: #E2F1F0;
+  cursor: pointer;
+}
+
+/* Buttons (per ui.md §4.4) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease-in-out, border-color 0.15s ease-in-out;
+  border: 1px solid transparent;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background-color: #026977;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-secondary:hover {
+  background-color: var(--surface-alt);
+}
+
+.btn-danger {
+  background-color: var(--danger-action);
+  color: #FFFFFF;
+}
+
+.btn-danger:hover {
+  background-color: #991B1B;
+}
+
+.btn-sm {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+.btn-icon {
+  padding: 6px;
+  background: transparent;
+  color: var(--text-muted);
+  border-radius: 4px;
+}
+
+.btn-icon:hover {
+  background-color: rgba(0,0,0,0.05);
+  color: var(--text-primary);
+}
+
+/* Inputs & Selects */
+.input-control, .select-control {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: var(--surface);
+  color: var(--text-primary);
+  outline: none;
+}
+
+.input-control:focus, .select-control:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(2, 128, 144, 0.15);
+}
+
+/* Slide-over Panel (per ui.md §4.3) */
+.slideover-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(18, 48, 47, 0.4);
+  z-index: 50;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.slideover-panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 48%;
+  min-width: 540px;
+  max-width: 720px;
+  height: 100vh;
+  background-color: var(--surface);
+  box-shadow: -4px 0 24px rgba(0, 0, 0, 0.15);
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  animation: slideLeft 0.25s ease-out;
+}
+
+@keyframes slideLeft {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Modals (per ui.md §4.5) */
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(18, 48, 47, 0.5);
+  z-index: 70;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: var(--surface);
+  border-radius: 8px;
+  width: 460px;
+  max-width: 90vw;
+  padding: 24px;
+  box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1);
+}
+
+/* Risk Banner (per ui.md §5.2) */
+.risk-banner {
+  padding: 16px 20px;
+  border-radius: 8px;
+  color: #FFFFFF;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.risk-banner.urgent {
+  background-color: var(--risk-urgent);
+}
+
+.risk-banner.high {
+  background-color: var(--risk-high);
+}
+
+.risk-banner.low {
+  background-color: var(--risk-low);
+}
+
+.risk-banner.uncertain {
+  background-color: var(--risk-uncertain);
+}
+
+/* Progress Bars */
+.progress-bar-bg {
+  height: 8px;
+  background-color: #E2E8F0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background-color: var(--primary);
+  transition: width 0.3s ease;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

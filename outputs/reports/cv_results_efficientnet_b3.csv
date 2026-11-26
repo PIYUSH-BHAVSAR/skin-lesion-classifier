@@ -1,0 +1,6 @@
+fold,n_train,n_val,balanced_accuracy,macro_f1,stopped_epoch,backbone
+1,16125,4075,0.68,0.605,20,efficientnet_b3
+2,16130,4070,0.614,0.5684,20,efficientnet_b3
+3,16310,3890,0.6433,0.5485,20,efficientnet_b3
+4,16176,4024,0.6565,0.5958,20,efficientnet_b3
+5,16059,4141,0.642,0.5782,20,efficientnet_b3

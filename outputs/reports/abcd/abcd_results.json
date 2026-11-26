@@ -1,0 +1,902 @@
+[
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_2\\imgs_part_2\\PAT_995_1867_5.png",
+    "A": {
+      "A_score": 2,
+      "flip_iou_h": 0.6436,
+      "flip_iou_v": 0.658,
+      "centroid_x": 148,
+      "centroid_y": 164,
+      "asymmetric_h": true,
+      "asymmetric_v": true
+    },
+    "B": {
+      "B_score": 2,
+      "compactness": 0.6987,
+      "irregularity": 0.3013,
+      "perimeter": 374.2,
+      "area_px": 7785.0
+    },
+    "C": {
+      "C_score": 3,
+      "n_clusters": 3,
+      "silhouette": {
+        "3": 0.6702,
+        "4": 0.5291,
+        "5": 0.4538,
+        "6": 0.4457
+      },
+      "note": "Best k=3 (silhouette=0.670)"
+    },
+    "D": {
+      "D_score": 119,
+      "diameter_px": 119.0,
+      "bbox_w_px": 119,
+      "bbox_h_px": 97,
+      "diameter_mm": 11.33,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 9.967,
+      "TDS_category": "likely_malignant",
+      "D_mm": 11.33,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 11.3mm"
+    },
+    "true_label": "MEL"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_2\\imgs_part_2\\PAT_966_1825_584.png",
+    "A": {
+      "A_score": 2,
+      "flip_iou_h": 0.6755,
+      "flip_iou_v": 0.6786,
+      "centroid_x": 153,
+      "centroid_y": 156,
+      "asymmetric_h": true,
+      "asymmetric_v": true
+    },
+    "B": {
+      "B_score": 2,
+      "compactness": 0.7577,
+      "irregularity": 0.2423,
+      "perimeter": 368.0,
+      "area_px": 8168.0
+    },
+    "C": {
+      "C_score": 3,
+      "n_clusters": 3,
+      "silhouette": {
+        "3": 0.4618,
+        "4": 0.4072,
+        "5": 0.384,
+        "6": 0.3635
+      },
+      "note": "Best k=3 (silhouette=0.462)"
+    },
+    "D": {
+      "D_score": 108,
+      "diameter_px": 108.0,
+      "bbox_w_px": 108,
+      "bbox_h_px": 105,
+      "diameter_mm": 10.29,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 9.443,
+      "TDS_category": "likely_malignant",
+      "D_mm": 10.29,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 10.3mm"
+    },
+    "true_label": "MEL"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_2\\imgs_part_2\\PAT_966_1825_546.png",
+    "A": {
+      "A_score": 2,
+      "flip_iou_h": 0.7115,
+      "flip_iou_v": 0.6939,
+      "centroid_x": 144,
+      "centroid_y": 163,
+      "asymmetric_h": true,
+      "asymmetric_v": true
+    },
+    "B": {
+      "B_score": 2,
+      "compactness": 0.7096,
+      "irregularity": 0.2904,
+      "perimeter": 321.1,
+      "area_px": 5821.0
+    },
+    "C": {
+      "C_score": 4,
+      "n_clusters": 4,
+      "silhouette": {
+        "3": 0.5081,
+        "4": 0.5096,
+        "5": 0.4894,
+        "6": 0.4754
+      },
+      "note": "Best k=4 (silhouette=0.510)"
+    },
+    "D": {
+      "D_score": 100,
+      "diameter_px": 100.0,
+      "bbox_w_px": 82,
+      "bbox_h_px": 100,
+      "diameter_mm": 9.52,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 9.562,
+      "TDS_category": "likely_malignant",
+      "D_mm": 9.52,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 9.5mm"
+    },
+    "true_label": "MEL"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_2\\imgs_part_2\\PAT_684_1302_588.png",
+    "A": {
+      "A_score": 2,
+      "flip_iou_h": 0.8046,
+      "flip_iou_v": 0.8117,
+      "centroid_x": 158,
+      "centroid_y": 148,
+      "asymmetric_h": true,
+      "asymmetric_v": true
+    },
+    "B": {
+      "B_score": 2,
+      "compactness": 0.7887,
+      "irregularity": 0.2113,
+      "perimeter": 328.0,
+      "area_px": 6752.5
+    },
+    "C": {
+      "C_score": 3,
+      "n_clusters": 3,
+      "silhouette": {
+        "3": 0.4074,
+        "4": 0.3885,
+        "5": 0.3459,
+        "6": 0.3375
+      },
+      "note": "Best k=3 (silhouette=0.407)"
+    },
+    "D": {
+      "D_score": 96,
+      "diameter_px": 96.0,
+      "bbox_w_px": 96,
+      "bbox_h_px": 95,
+      "diameter_mm": 9.14,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 8.871,
+      "TDS_category": "likely_malignant",
+      "D_mm": 9.14,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 9.1mm"
+    },
+    "true_label": "BCC"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_1\\imgs_part_1\\PAT_134_201_587.png",
+    "A": {
+      "A_score": 0,
+      "flip_iou_h": 0.9298,
+      "flip_iou_v": 0.9307,
+      "centroid_x": 149,
+      "centroid_y": 149,
+      "asymmetric_h": false,
+      "asymmetric_v": false
+    },
+    "B": {
+      "B_score": 1,
+      "compactness": 0.895,
+      "irregularity": 0.105,
+      "perimeter": 345.7,
+      "area_px": 8512.0
+    },
+    "C": {
+      "C_score": 3,
+      "n_clusters": 3,
+      "silhouette": {
+        "3": 0.4953,
+        "4": 0.4154,
+        "5": 0.4234,
+        "6": 0.3815
+      },
+      "note": "Best k=3 (silhouette=0.495)"
+    },
+    "D": {
+      "D_score": 105,
+      "diameter_px": 105.0,
+      "bbox_w_px": 105,
+      "bbox_h_px": 105,
+      "diameter_mm": 10.0,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 6.6,
+      "TDS_category": "likely_malignant",
+      "D_mm": 10.0,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 10.0mm"
+    },
+    "true_label": "BCC"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_1\\imgs_part_1\\PAT_79_120_532.png",
+    "A": {
+      "A_score": 2,
+      "flip_iou_h": 0.6809,
+      "flip_iou_v": 0.7418,
+      "centroid_x": 148,
+      "centroid_y": 169,
+      "asymmetric_h": true,
+      "asymmetric_v": true
+    },
+    "B": {
+      "B_score": 3,
+      "compactness": 0.6459,
+      "irregularity": 0.3541,
+      "perimeter": 380.1,
+      "area_px": 7427.5
+    },
+    "C": {
+      "C_score": 3,
+      "n_clusters": 3,
+      "silhouette": {
+        "3": 0.4565,
+        "4": 0.4336,
+        "5": 0.4102,
+        "6": 0.3814
+      },
+      "note": "Best k=3 (silhouette=0.456)"
+    },
+    "D": {
+      "D_score": 119,
+      "diameter_px": 119.0,
+      "bbox_w_px": 119,
+      "bbox_h_px": 85,
+      "diameter_mm": 11.33,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 10.067,
+      "TDS_category": "likely_malignant",
+      "D_mm": 11.33,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 11.3mm"
+    },
+    "true_label": "BCC"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_1\\imgs_part_1\\PAT_377_1580_534.png",
+    "A": {
+      "A_score": 0,
+      "flip_iou_h": 0.9298,
+      "flip_iou_v": 0.9307,
+      "centroid_x": 149,
+      "centroid_y": 149,
+      "asymmetric_h": false,
+      "asymmetric_v": false
+    },
+    "B": {
+      "B_score": 1,
+      "compactness": 0.895,
+      "irregularity": 0.105,
+      "perimeter": 345.7,
+      "area_px": 8512.0
+    },
+    "C": {
+      "C_score": 4,
+      "n_clusters": 4,
+      "silhouette": {
+        "3": 0.4912,
+        "4": 0.4993,
+        "5": 0.4569,
+        "6": 0.4304
+      },
+      "note": "Best k=4 (silhouette=0.499)"
+    },
+    "D": {
+      "D_score": 105,
+      "diameter_px": 105.0,
+      "bbox_w_px": 105,
+      "bbox_h_px": 105,
+      "diameter_mm": 10.0,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 7.1,
+      "TDS_category": "likely_malignant",
+      "D_mm": 10.0,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 10.0mm"
+    },
+    "true_label": "SCC"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_2\\imgs_part_2\\PAT_714_1337_709.png",
+    "A": {
+      "A_score": 0,
+      "flip_iou_h": 0.9298,
+      "flip_iou_v": 0.9307,
+      "centroid_x": 149,
+      "centroid_y": 149,
+      "asymmetric_h": false,
+      "asymmetric_v": false
+    },
+    "B": {
+      "B_score": 1,
+      "compactness": 0.895,
+      "irregularity": 0.105,
+      "perimeter": 345.7,
+      "area_px": 8512.0
+    },
+    "C": {
+      "C_score": 3,
+      "n_clusters": 3,
+      "silhouette": {
+        "3": 0.454,
+        "4": 0.4479,
+        "5": 0.4206,
+        "6": 0.4022
+      },
+      "note": "Best k=3 (silhouette=0.454)"
+    },
+    "D": {
+      "D_score": 105,
+      "diameter_px": 105.0,
+      "bbox_w_px": 105,
+      "bbox_h_px": 105,
+      "diameter_mm": 10.0,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 6.6,
+      "TDS_category": "likely_malignant",
+      "D_mm": 10.0,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 10.0mm"
+    },
+    "true_label": "SCC"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_2\\imgs_part_2\\PAT_940_1774_962.png",
+    "A": {
+      "A_score": 2,
+      "flip_iou_h": 0.676,
+      "flip_iou_v": 0.6082,
+      "centroid_x": 159,
+      "centroid_y": 146,
+      "asymmetric_h": true,
+      "asymmetric_v": true
+    },
+    "B": {
+      "B_score": 3,
+      "compactness": 0.6826,
+      "irregularity": 0.3174,
+      "perimeter": 327.4,
+      "area_px": 5821.0
+    },
+    "C": {
+      "C_score": 3,
+      "n_clusters": 3,
+      "silhouette": {
+        "3": 0.4405,
+        "4": 0.3877,
+        "5": 0.3516,
+        "6": 0.3277
+      },
+      "note": "Best k=3 (silhouette=0.440)"
+    },
+    "D": {
+      "D_score": 114,
+      "diameter_px": 114.0,
+      "bbox_w_px": 77,
+      "bbox_h_px": 114,
+      "diameter_mm": 10.86,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 9.829,
+      "TDS_category": "likely_malignant",
+      "D_mm": 10.86,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 10.9mm"
+    },
+    "true_label": "SCC"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_3\\imgs_part_3\\PAT_1423_1472_18.png",
+    "A": {
+      "A_score": 2,
+      "flip_iou_h": 0.6419,
+      "flip_iou_v": 0.6639,
+      "centroid_x": 148,
+      "centroid_y": 158,
+      "asymmetric_h": true,
+      "asymmetric_v": true
+    },
+    "B": {
+      "B_score": 2,
+      "compactness": 0.7987,
+      "irregularity": 0.2013,
+      "perimeter": 254.1,
+      "area_px": 4104.0
+    },
+    "C": {
+      "C_score": 4,
+      "n_clusters": 4,
+      "silhouette": {
+        "3": 0.4751,
+        "4": 0.4816,
+        "5": 0.4506,
+        "6": 0.4367
+      },
+      "note": "Best k=4 (silhouette=0.482)"
+    },
+    "D": {
+      "D_score": 84,
+      "diameter_px": 84.0,
+      "bbox_w_px": 71,
+      "bbox_h_px": 84,
+      "diameter_mm": 8.0,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 8.8,
+      "TDS_category": "likely_malignant",
+      "D_mm": 8.0,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 8.0mm"
+    },
+    "true_label": "AK"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_1\\imgs_part_1\\PAT_207_3951_140.png",
+    "A": {
+      "A_score": 2,
+      "flip_iou_h": 0.3176,
+      "flip_iou_v": 0.3243,
+      "centroid_x": 144,
+      "centroid_y": 164,
+      "asymmetric_h": true,
+      "asymmetric_v": true
+    },
+    "B": {
+      "B_score": 4,
+      "compactness": 0.5156,
+      "irregularity": 0.4844,
+      "perimeter": 367.3,
+      "area_px": 5534.5
+    },
+    "C": {
+      "C_score": 3,
+      "n_clusters": 3,
+      "silhouette": {
+        "3": 0.5408,
+        "4": 0.4364,
+        "5": 0.3771,
+        "6": 0.397
+      },
+      "note": "Best k=3 (silhouette=0.541)"
+    },
+    "D": {
+      "D_score": 119,
+      "diameter_px": 119.0,
+      "bbox_w_px": 119,
+      "bbox_h_px": 102,
+      "diameter_mm": 11.33,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 10.167,
+      "TDS_category": "likely_malignant",
+      "D_mm": 11.33,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 11.3mm"
+    },
+    "true_label": "AK"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_3\\imgs_part_3\\PAT_2076_4459_450.png",
+    "A": {
+      "A_score": 2,
+      "flip_iou_h": 0.8372,
+      "flip_iou_v": 0.7623,
+      "centroid_x": 147,
+      "centroid_y": 156,
+      "asymmetric_h": true,
+      "asymmetric_v": true
+    },
+    "B": {
+      "B_score": 2,
+      "compactness": 0.7927,
+      "irregularity": 0.2073,
+      "perimeter": 422.8,
+      "area_px": 11275.5
+    },
+    "C": {
+      "C_score": 3,
+      "n_clusters": 3,
+      "silhouette": {
+        "3": 0.3943,
+        "4": 0.3432,
+        "5": 0.3624,
+        "6": 0.326
+      },
+      "note": "Best k=3 (silhouette=0.394)"
+    },
+    "D": {
+      "D_score": 119,
+      "diameter_px": 119.0,
+      "bbox_w_px": 119,
+      "bbox_h_px": 119,
+      "diameter_mm": 11.33,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 9.967,
+      "TDS_category": "likely_malignant",
+      "D_mm": 11.33,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 11.3mm"
+    },
+    "true_label": "AK"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_3\\imgs_part_3\\PAT_1109_437_254.png",
+    "A": {
+      "A_score": 2,
+      "flip_iou_h": 0.8143,
+      "flip_iou_v": 0.8221,
+      "centroid_x": 146,
+      "centroid_y": 152,
+      "asymmetric_h": true,
+      "asymmetric_v": true
+    },
+    "B": {
+      "B_score": 2,
+      "compactness": 0.7326,
+      "irregularity": 0.2674,
+      "perimeter": 413.2,
+      "area_px": 9952.0
+    },
+    "C": {
+      "C_score": 3,
+      "n_clusters": 3,
+      "silhouette": {
+        "3": 0.6352,
+        "4": 0.5804,
+        "5": 0.5271,
+        "6": 0.5249
+      },
+      "note": "Best k=3 (silhouette=0.635)"
+    },
+    "D": {
+      "D_score": 120,
+      "diameter_px": 120.0,
+      "bbox_w_px": 120,
+      "bbox_h_px": 109,
+      "diameter_mm": 11.43,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 10.014,
+      "TDS_category": "likely_malignant",
+      "D_mm": 11.43,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 11.4mm"
+    },
+    "true_label": "NV"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_3\\imgs_part_3\\PAT_1334_1178_413.png",
+    "A": {
+      "A_score": 0,
+      "flip_iou_h": 0.8966,
+      "flip_iou_v": 0.8874,
+      "centroid_x": 156,
+      "centroid_y": 146,
+      "asymmetric_h": false,
+      "asymmetric_v": false
+    },
+    "B": {
+      "B_score": 1,
+      "compactness": 0.8511,
+      "irregularity": 0.1489,
+      "perimeter": 198.3,
+      "area_px": 2662.5
+    },
+    "C": {
+      "C_score": 3,
+      "n_clusters": 3,
+      "silhouette": {
+        "3": 0.5495,
+        "4": 0.5016,
+        "5": 0.4414,
+        "6": 0.4383
+      },
+      "note": "Best k=3 (silhouette=0.550)"
+    },
+    "D": {
+      "D_score": 63,
+      "diameter_px": 63.0,
+      "bbox_w_px": 63,
+      "bbox_h_px": 54,
+      "diameter_mm": 6.0,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 4.6,
+      "TDS_category": "likely_benign",
+      "D_mm": 6.0,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 6.0mm"
+    },
+    "true_label": "NV"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_1\\imgs_part_1\\PAT_425_841_644.png",
+    "A": {
+      "A_score": 2,
+      "flip_iou_h": 0.8493,
+      "flip_iou_v": 0.8239,
+      "centroid_x": 160,
+      "centroid_y": 154,
+      "asymmetric_h": true,
+      "asymmetric_v": true
+    },
+    "B": {
+      "B_score": 2,
+      "compactness": 0.781,
+      "irregularity": 0.219,
+      "perimeter": 410.4,
+      "area_px": 10467.0
+    },
+    "C": {
+      "C_score": 3,
+      "n_clusters": 3,
+      "silhouette": {
+        "3": 0.5717,
+        "4": 0.5292,
+        "5": 0.4859,
+        "6": 0.4694
+      },
+      "note": "Best k=3 (silhouette=0.572)"
+    },
+    "D": {
+      "D_score": 118,
+      "diameter_px": 118.0,
+      "bbox_w_px": 112,
+      "bbox_h_px": 118,
+      "diameter_mm": 11.24,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 9.919,
+      "TDS_category": "likely_malignant",
+      "D_mm": 11.24,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 11.2mm"
+    },
+    "true_label": "NV"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_3\\imgs_part_3\\PAT_1653_2916_346.png",
+    "A": {
+      "A_score": 0,
+      "flip_iou_h": 0.9268,
+      "flip_iou_v": 0.8983,
+      "centroid_x": 154,
+      "centroid_y": 145,
+      "asymmetric_h": false,
+      "asymmetric_v": false
+    },
+    "B": {
+      "B_score": 2,
+      "compactness": 0.7487,
+      "irregularity": 0.2513,
+      "perimeter": 426.5,
+      "area_px": 10840.0
+    },
+    "C": {
+      "C_score": 3,
+      "n_clusters": 3,
+      "silhouette": {
+        "3": 0.4643,
+        "4": 0.4275,
+        "5": 0.4219,
+        "6": 0.4003
+      },
+      "note": "Best k=3 (silhouette=0.464)"
+    },
+    "D": {
+      "D_score": 116,
+      "diameter_px": 116.0,
+      "bbox_w_px": 113,
+      "bbox_h_px": 116,
+      "diameter_mm": 11.05,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 7.224,
+      "TDS_category": "likely_malignant",
+      "D_mm": 11.05,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 11.0mm"
+    },
+    "true_label": "BKL"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_3\\imgs_part_3\\PAT_1942_3915_388.png",
+    "A": {
+      "A_score": 1,
+      "flip_iou_h": 0.9258,
+      "flip_iou_v": 0.8448,
+      "centroid_x": 148,
+      "centroid_y": 146,
+      "asymmetric_h": false,
+      "asymmetric_v": true
+    },
+    "B": {
+      "B_score": 2,
+      "compactness": 0.8072,
+      "irregularity": 0.1928,
+      "perimeter": 418.0,
+      "area_px": 11226.0
+    },
+    "C": {
+      "C_score": 4,
+      "n_clusters": 4,
+      "silhouette": {
+        "3": 0.4516,
+        "4": 0.4624,
+        "5": 0.4373,
+        "6": 0.413
+      },
+      "note": "Best k=4 (silhouette=0.462)"
+    },
+    "D": {
+      "D_score": 118,
+      "diameter_px": 118.0,
+      "bbox_w_px": 117,
+      "bbox_h_px": 118,
+      "diameter_mm": 11.24,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 9.119,
+      "TDS_category": "likely_malignant",
+      "D_mm": 11.24,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 11.2mm"
+    },
+    "true_label": "BKL"
+  },
+  {
+    "image_path": "D:\\projects\\final_year_project\\dataset\\padufes\\images\\imgs_part_1\\imgs_part_1\\PAT_354_1817_500.png",
+    "A": {
+      "A_score": 2,
+      "flip_iou_h": 0.6245,
+      "flip_iou_v": 0.6688,
+      "centroid_x": 147,
+      "centroid_y": 145,
+      "asymmetric_h": true,
+      "asymmetric_v": true
+    },
+    "B": {
+      "B_score": 2,
+      "compactness": 0.7447,
+      "irregularity": 0.2553,
+      "perimeter": 214.2,
+      "area_px": 2718.0
+    },
+    "C": {
+      "C_score": 3,
+      "n_clusters": 3,
+      "silhouette": {
+        "3": 0.5886,
+        "4": 0.5284,
+        "5": 0.5262,
+        "6": 0.5401
+      },
+      "note": "Best k=3 (silhouette=0.589)"
+    },
+    "D": {
+      "D_score": 71,
+      "diameter_px": 71.0,
+      "bbox_w_px": 57,
+      "bbox_h_px": 71,
+      "diameter_mm": 6.76,
+      "note": "calibrated: 0.0952 mm/px"
+    },
+    "E": {
+      "E_indicators": [],
+      "E_count": 0,
+      "E_summary": "No evolution indicators reported"
+    },
+    "TDS": {
+      "TDS": 7.681,
+      "TDS_category": "likely_malignant",
+      "D_mm": 6.76,
+      "D_note": "calibrated: 0.0952 mm/px \u2192 6.8mm"
+    },
+    "true_label": "BKL"
+  }
+]

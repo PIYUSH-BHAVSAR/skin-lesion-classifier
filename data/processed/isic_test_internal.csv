@@ -1,0 +1,2577 @@
+image_id,label,label_idx,age,sex,anatom_site,lesion_id,dataset,split
+ISIC_0000018_downsampled,NV,4,30.0,male,posterior torso,,ISIC_2019,test
+ISIC_0000040_downsampled,MEL,0,65.0,female,lower extremity,,ISIC_2019,test
+ISIC_0000046_downsampled,MEL,0,60.0,female,upper extremity,,ISIC_2019,test
+ISIC_0000053_downsampled,NV,4,25.0,female,posterior torso,,ISIC_2019,test
+ISIC_0000055_downsampled,NV,4,40.0,female,posterior torso,,ISIC_2019,test
+ISIC_0000073,NV,4,20.0,female,posterior torso,,ISIC_2019,test
+ISIC_0000092_downsampled,NV,4,,,,,ISIC_2019,test
+ISIC_0000102_downsampled,NV,4,,,,,ISIC_2019,test
+ISIC_0000137_downsampled,NV,4,,,,,ISIC_2019,test
+ISIC_0000140_downsampled,MEL,0,,,,,ISIC_2019,test
+ISIC_0000163,MEL,0,60.0,male,upper extremity,,ISIC_2019,test
+ISIC_0000170,MEL,0,50.0,male,posterior torso,,ISIC_2019,test
+ISIC_0000197_downsampled,NV,4,10.0,female,lower extremity,,ISIC_2019,test
+ISIC_0000206_downsampled,NV,4,80.0,female,lower extremity,,ISIC_2019,test
+ISIC_0000208_downsampled,NV,4,35.0,male,posterior torso,,ISIC_2019,test
+ISIC_0000214,NV,4,65.0,male,posterior torso,,ISIC_2019,test
+ISIC_0000231,NV,4,25.0,female,posterior torso,,ISIC_2019,test
+ISIC_0000265,NV,4,25.0,female,upper extremity,,ISIC_2019,test
+ISIC_0000274,NV,4,20.0,female,posterior torso,,ISIC_2019,test
+ISIC_0000275,NV,4,45.0,female,upper extremity,,ISIC_2019,test
+ISIC_0000283,MEL,0,50.0,male,upper extremity,,ISIC_2019,test
+ISIC_0000287,MEL,0,55.0,male,palms/soles,,ISIC_2019,test
+ISIC_0000310,MEL,0,85.0,female,lower extremity,,ISIC_2019,test
+ISIC_0000332,NV,4,35.0,male,lower extremity,,ISIC_2019,test
+ISIC_0000333,NV,4,25.0,male,anterior torso,,ISIC_2019,test
+ISIC_0000336,NV,4,30.0,female,lower extremity,,ISIC_2019,test
+ISIC_0000346,NV,4,,female,anterior torso,,ISIC_2019,test
+ISIC_0000348,NV,4,,female,lower extremity,,ISIC_2019,test
+ISIC_0000350,NV,4,,female,posterior torso,,ISIC_2019,test
+ISIC_0000354,NV,4,35.0,female,anterior torso,,ISIC_2019,test
+ISIC_0000368,NV,4,30.0,female,posterior torso,,ISIC_2019,test
+ISIC_0000370,NV,4,65.0,male,lower extremity,,ISIC_2019,test
+ISIC_0000381_downsampled,NV,4,,,,,ISIC_2019,test
+ISIC_0000383_downsampled,NV,4,,,,,ISIC_2019,test
+ISIC_0000384_downsampled,NV,4,,,,,ISIC_2019,test
+ISIC_0000388_downsampled,NV,4,,,,,ISIC_2019,test
+ISIC_0000415_downsampled,MEL,0,,,,,ISIC_2019,test
+ISIC_0000426_downsampled,NV,4,,,,,ISIC_2019,test
+ISIC_0000433_downsampled,NV,4,,,,,ISIC_2019,test
+ISIC_0000473_downsampled,NV,4,,,lower extremity,,ISIC_2019,test
+ISIC_0000483,NV,4,,,lower extremity,,ISIC_2019,test
+ISIC_0000494,NV,4,,,anterior torso,,ISIC_2019,test
+ISIC_0000496,NV,4,,,posterior torso,,ISIC_2019,test
+ISIC_0000500,NV,4,,,posterior torso,,ISIC_2019,test
+ISIC_0000506,NV,4,,,lower extremity,,ISIC_2019,test
+ISIC_0000509,NV,4,,,posterior torso,,ISIC_2019,test
+ISIC_0000523,NV,4,,,posterior torso,,ISIC_2019,test
+ISIC_0000539,NV,4,,,,,ISIC_2019,test
+ISIC_0000545,NV,4,,,,,ISIC_2019,test
+ISIC_0000882_downsampled,NV,4,15.0,male,,,ISIC_2019,test
+ISIC_0001204_downsampled,NV,4,15.0,female,,,ISIC_2019,test
+ISIC_0001247_downsampled,NV,4,15.0,male,,,ISIC_2019,test
+ISIC_0001374_downsampled,NV,4,15.0,male,,,ISIC_2019,test
+ISIC_0002879_downsampled,NV,4,15.0,male,,,ISIC_2019,test
+ISIC_0003728_downsampled,NV,4,15.0,male,,,ISIC_2019,test
+ISIC_0004110_downsampled,NV,4,15.0,male,,,ISIC_2019,test
+ISIC_0004166_downsampled,NV,4,15.0,female,,,ISIC_2019,test
+ISIC_0006612_downsampled,NV,4,15.0,female,,,ISIC_2019,test
+ISIC_0007156_downsampled,NV,4,15.0,male,,,ISIC_2019,test
+ISIC_0007796_downsampled,NV,4,15.0,female,,,ISIC_2019,test
+ISIC_0008294_downsampled,NV,4,15.0,male,,,ISIC_2019,test
+ISIC_0008403_downsampled,NV,4,15.0,male,,,ISIC_2019,test
+ISIC_0008524_downsampled,NV,4,15.0,male,,,ISIC_2019,test
+ISIC_0009252_downsampled,NV,4,15.0,female,,,ISIC_2019,test
+ISIC_0009297_downsampled,NV,4,15.0,female,,,ISIC_2019,test
+ISIC_0009871,NV,4,45.0,male,posterior torso,,ISIC_2019,test
+ISIC_0009874,NV,4,45.0,male,anterior torso,,ISIC_2019,test
+ISIC_0009943,NV,4,35.0,male,posterior torso,,ISIC_2019,test
+ISIC_0009944,NV,4,20.0,male,anterior torso,,ISIC_2019,test
+ISIC_0009955,MEL,0,70.0,female,lower extremity,,ISIC_2019,test
+ISIC_0009966,NV,4,20.0,male,posterior torso,,ISIC_2019,test
+ISIC_0009972,NV,4,50.0,female,posterior torso,,ISIC_2019,test
+ISIC_0009975,NV,4,80.0,male,anterior torso,,ISIC_2019,test
+ISIC_0009981,NV,4,40.0,female,lower extremity,,ISIC_2019,test
+ISIC_0009995,NV,4,60.0,female,lower extremity,,ISIC_2019,test
+ISIC_0010009,NV,4,20.0,female,lower extremity,,ISIC_2019,test
+ISIC_0010043,NV,4,50.0,male,anterior torso,,ISIC_2019,test
+ISIC_0010047,NV,4,75.0,male,anterior torso,,ISIC_2019,test
+ISIC_0010070,NV,4,10.0,male,lower extremity,,ISIC_2019,test
+ISIC_0010092,NV,4,25.0,male,posterior torso,,ISIC_2019,test
+ISIC_0010093,NV,4,50.0,female,anterior torso,,ISIC_2019,test
+ISIC_0010178,NV,4,60.0,male,posterior torso,,ISIC_2019,test
+ISIC_0010189,MEL,0,50.0,male,upper extremity,,ISIC_2019,test
+ISIC_0010219,NV,4,30.0,female,posterior torso,,ISIC_2019,test
+ISIC_0010234,NV,4,55.0,male,anterior torso,,ISIC_2019,test
+ISIC_0010255,NV,4,30.0,female,lower extremity,,ISIC_2019,test
+ISIC_0010263,NV,4,75.0,female,lower extremity,,ISIC_2019,test
+ISIC_0010322,MEL,0,70.0,male,head/neck,,ISIC_2019,test
+ISIC_0010350,MEL,0,25.0,female,anterior torso,,ISIC_2019,test
+ISIC_0010362,NV,4,25.0,male,posterior torso,,ISIC_2019,test
+ISIC_0010364,MEL,0,40.0,male,posterior torso,,ISIC_2019,test
+ISIC_0010365,NV,4,65.0,female,posterior torso,,ISIC_2019,test
+ISIC_0010472,NV,4,30.0,female,anterior torso,,ISIC_2019,test
+ISIC_0010553,NV,4,20.0,male,anterior torso,,ISIC_2019,test
+ISIC_0010562,NV,4,70.0,male,head/neck,,ISIC_2019,test
+ISIC_0010582,NV,4,50.0,male,posterior torso,,ISIC_2019,test
+ISIC_0010584,NV,4,40.0,female,lower extremity,,ISIC_2019,test
+ISIC_0010590,NV,4,30.0,female,lower extremity,,ISIC_2019,test
+ISIC_0010846,NV,4,50.0,male,head/neck,,ISIC_2019,test
+ISIC_0010849,NV,4,20.0,male,posterior torso,,ISIC_2019,test
+ISIC_0011099,MEL,0,55.0,male,posterior torso,,ISIC_2019,test
+ISIC_0011112,MEL,0,50.0,male,anterior torso,,ISIC_2019,test
+ISIC_0011120,NV,4,30.0,female,anterior torso,,ISIC_2019,test
+ISIC_0011132,MEL,0,75.0,male,upper extremity,,ISIC_2019,test
+ISIC_0011136,MEL,0,60.0,male,head/neck,,ISIC_2019,test
+ISIC_0011170,NV,4,50.0,male,posterior torso,,ISIC_2019,test
+ISIC_0011203,NV,4,25.0,female,upper extremity,,ISIC_2019,test
+ISIC_0011220,NV,4,25.0,female,anterior torso,,ISIC_2019,test
+ISIC_0011327,NV,4,25.0,female,lower extremity,,ISIC_2019,test
+ISIC_0011393,NV,4,70.0,female,upper extremity,,ISIC_2019,test
+ISIC_0011402,NV,4,20.0,male,lower extremity,,ISIC_2019,test
+ISIC_0012089_downsampled,NV,4,45.0,female,,,ISIC_2019,test
+ISIC_0012103_downsampled,BKL,5,60.0,male,,,ISIC_2019,test
+ISIC_0012105_downsampled,NV,4,35.0,female,,,ISIC_2019,test
+ISIC_0012126_downsampled,NV,4,35.0,female,,,ISIC_2019,test
+ISIC_0012141_downsampled,NV,4,45.0,female,,,ISIC_2019,test
+ISIC_0012187_downsampled,NV,4,45.0,male,,,ISIC_2019,test
+ISIC_0012199_downsampled,BKL,5,70.0,male,,,ISIC_2019,test
+ISIC_0012210_downsampled,BKL,5,45.0,male,,,ISIC_2019,test
+ISIC_0012212_downsampled,NV,4,60.0,female,,,ISIC_2019,test
+ISIC_0012217_downsampled,BKL,5,70.0,male,,,ISIC_2019,test
+ISIC_0012272_downsampled,BKL,5,45.0,female,,,ISIC_2019,test
+ISIC_0012281_downsampled,NV,4,25.0,male,,,ISIC_2019,test
+ISIC_0012285_downsampled,NV,4,45.0,female,,,ISIC_2019,test
+ISIC_0012290_downsampled,MEL,0,65.0,male,,,ISIC_2019,test
+ISIC_0012306_downsampled,NV,4,50.0,male,,,ISIC_2019,test
+ISIC_0012363_downsampled,NV,4,65.0,female,,,ISIC_2019,test
+ISIC_0012372_downsampled,BKL,5,65.0,female,,,ISIC_2019,test
+ISIC_0012376_downsampled,NV,4,30.0,male,,,ISIC_2019,test
+ISIC_0012381_downsampled,NV,4,50.0,male,,,ISIC_2019,test
+ISIC_0012415_downsampled,BKL,5,45.0,male,,,ISIC_2019,test
+ISIC_0012442_downsampled,NV,4,55.0,male,,,ISIC_2019,test
+ISIC_0012475_downsampled,BKL,5,65.0,male,,,ISIC_2019,test
+ISIC_0012513_downsampled,BKL,5,60.0,male,,,ISIC_2019,test
+ISIC_0012655_downsampled,NV,4,35.0,female,upper extremity,MSK4_0011171,ISIC_2019,test
+ISIC_0012664_downsampled,NV,4,40.0,female,upper extremity,MSK4_0011178,ISIC_2019,test
+ISIC_0012673_downsampled,NV,4,45.0,male,anterior torso,MSK4_0011186,ISIC_2019,test
+ISIC_0012693_downsampled,BKL,5,65.0,female,head/neck,MSK4_0011202,ISIC_2019,test
+ISIC_0012704_downsampled,BKL,5,65.0,female,anterior torso,MSK4_0011212,ISIC_2019,test
+ISIC_0012720_downsampled,BKL,5,75.0,female,upper extremity,MSK4_0011233,ISIC_2019,test
+ISIC_0012721_downsampled,NV,4,40.0,male,posterior torso,MSK4_0010466,ISIC_2019,test
+ISIC_0012739_downsampled,NV,4,50.0,female,upper extremity,MSK4_0011254,ISIC_2019,test
+ISIC_0012823_downsampled,NV,4,70.0,male,lower extremity,MSK4_0011334,ISIC_2019,test
+ISIC_0012837_downsampled,NV,4,80.0,male,head/neck,MSK4_0011347,ISIC_2019,test
+ISIC_0012852_downsampled,BKL,5,70.0,female,lower extremity,MSK4_0011359,ISIC_2019,test
+ISIC_0012887_downsampled,MEL,0,45.0,male,lateral torso,MSK4_0010999,ISIC_2019,test
+ISIC_0012902_downsampled,BKL,5,50.0,male,posterior torso,MSK4_0011406,ISIC_2019,test
+ISIC_0012939_downsampled,NV,4,50.0,male,anterior torso,MSK4_0011443,ISIC_2019,test
+ISIC_0013031_downsampled,NV,4,55.0,female,anterior torso,MSK4_0011532,ISIC_2019,test
+ISIC_0013034_downsampled,BKL,5,55.0,female,anterior torso,MSK4_0011535,ISIC_2019,test
+ISIC_0013045_downsampled,NV,4,60.0,male,anterior torso,MSK4_0011547,ISIC_2019,test
+ISIC_0013055_downsampled,NV,4,45.0,female,lower extremity,MSK4_0011555,ISIC_2019,test
+ISIC_0013079_downsampled,MEL,0,80.0,male,upper extremity,MSK4_0010706,ISIC_2019,test
+ISIC_0013084_downsampled,NV,4,45.0,female,lateral torso,MSK4_0011577,ISIC_2019,test
+ISIC_0013085_downsampled,BKL,5,45.0,male,anterior torso,MSK4_0011578,ISIC_2019,test
+ISIC_0013114_downsampled,NV,4,35.0,female,head/neck,MSK4_0010325,ISIC_2019,test
+ISIC_0013127_downsampled,BKL,5,60.0,female,posterior torso,MSK4_0011609,ISIC_2019,test
+ISIC_0013165_downsampled,BKL,5,45.0,female,posterior torso,MSK4_0010391,ISIC_2019,test
+ISIC_0013193_downsampled,NV,4,60.0,male,anterior torso,MSK4_0010460,ISIC_2019,test
+ISIC_0013220_downsampled,NV,4,60.0,female,lower extremity,MSK4_0011679,ISIC_2019,test
+ISIC_0013233_downsampled,NV,4,80.0,male,upper extremity,MSK4_0011689,ISIC_2019,test
+ISIC_0013314_downsampled,NV,4,40.0,female,,MSK4_0010095,ISIC_2019,test
+ISIC_0013315_downsampled,NV,4,40.0,female,head/neck,MSK4_0010096,ISIC_2019,test
+ISIC_0013316_downsampled,BKL,5,60.0,female,head/neck,MSK4_0011751,ISIC_2019,test
+ISIC_0013329_downsampled,NV,4,55.0,female,upper extremity,MSK4_0011013,ISIC_2019,test
+ISIC_0013342_downsampled,NV,4,40.0,female,lower extremity,MSK4_0011767,ISIC_2019,test
+ISIC_0013370_downsampled,BKL,5,50.0,female,lower extremity,MSK4_0011787,ISIC_2019,test
+ISIC_0013438_downsampled,NV,4,65.0,female,lower extremity,MSK4_0011832,ISIC_2019,test
+ISIC_0013455_downsampled,MEL,0,80.0,male,upper extremity,MSK4_0010765,ISIC_2019,test
+ISIC_0013457_downsampled,MEL,0,50.0,female,lower extremity,MSK4_0010790,ISIC_2019,test
+ISIC_0013458_downsampled,BKL,5,45.0,female,anterior torso,MSK4_0011836,ISIC_2019,test
+ISIC_0013459_downsampled,MEL,0,45.0,male,head/neck,MSK4_0011837,ISIC_2019,test
+ISIC_0013473_downsampled,MEL,0,85.0,male,head/neck,MSK4_0010721,ISIC_2019,test
+ISIC_0013490_downsampled,MEL,0,60.0,male,lower extremity,MSK4_0010005,ISIC_2019,test
+ISIC_0013492_downsampled,NV,4,65.0,male,posterior torso,MSK4_0010006,ISIC_2019,test
+ISIC_0013497_downsampled,MEL,0,65.0,male,head/neck,MSK4_0010031,ISIC_2019,test
+ISIC_0013498_downsampled,NV,4,65.0,male,posterior torso,MSK4_0010006,ISIC_2019,test
+ISIC_0013499_downsampled,MEL,0,65.0,male,posterior torso,MSK4_0010440,ISIC_2019,test
+ISIC_0013553_downsampled,NV,4,75.0,male,posterior torso,MSK4_0010922,ISIC_2019,test
+ISIC_0013592_downsampled,NV,4,25.0,female,upper extremity,MSK4_0011846,ISIC_2019,test
+ISIC_0013597_downsampled,NV,4,80.0,male,posterior torso,MSK4_0010504,ISIC_2019,test
+ISIC_0013600_downsampled,NV,4,80.0,male,lower extremity,MSK4_0010507,ISIC_2019,test
+ISIC_0013617_downsampled,MEL,0,60.0,male,lateral torso,MSK4_0010771,ISIC_2019,test
+ISIC_0013636_downsampled,MEL,0,55.0,female,head/neck,MSK4_0010792,ISIC_2019,test
+ISIC_0013674_downsampled,MEL,0,60.0,female,posterior torso,MSK4_0011075,ISIC_2019,test
+ISIC_0013690_downsampled,NV,4,40.0,female,,MSK4_0010456,ISIC_2019,test
+ISIC_0013740_downsampled,MEL,0,70.0,male,posterior torso,MSK4_0010649,ISIC_2019,test
+ISIC_0013782_downsampled,BKL,5,60.0,female,posterior torso,MSK4_0010562,ISIC_2019,test
+ISIC_0013806_downsampled,NV,4,45.0,female,anterior torso,MSK4_0011096,ISIC_2019,test
+ISIC_0013837_downsampled,NV,4,40.0,female,lower extremity,MSK4_0010949,ISIC_2019,test
+ISIC_0013845_downsampled,MEL,0,70.0,male,posterior torso,MSK4_0010758,ISIC_2019,test
+ISIC_0013865_downsampled,MEL,0,45.0,female,lower extremity,MSK4_0010155,ISIC_2019,test
+ISIC_0013876_downsampled,BKL,5,80.0,female,upper extremity,MSK4_0010315,ISIC_2019,test
+ISIC_0013890_downsampled,BKL,5,80.0,male,head/neck,MSK4_0010631,ISIC_2019,test
+ISIC_0013897_downsampled,NV,4,40.0,female,upper extremity,MSK4_0010097,ISIC_2019,test
+ISIC_0013936_downsampled,MEL,0,25.0,male,upper extremity,MSK4_0010890,ISIC_2019,test
+ISIC_0013945_downsampled,BKL,5,65.0,female,head/neck,MSK4_0011886,ISIC_2019,test
+ISIC_0013966_downsampled,NV,4,65.0,female,head/neck,MSK4_0010647,ISIC_2019,test
+ISIC_0013970_downsampled,NV,4,60.0,female,lower extremity,MSK4_0010732,ISIC_2019,test
+ISIC_0013982_downsampled,NV,4,80.0,female,head/neck,MSK4_0010621,ISIC_2019,test
+ISIC_0014045_downsampled,NV,4,70.0,male,head/neck,MSK4_0011113,ISIC_2019,test
+ISIC_0014132_downsampled,MEL,0,50.0,male,head/neck,MSK4_0011929,ISIC_2019,test
+ISIC_0014151_downsampled,MEL,0,80.0,male,lower extremity,MSK4_0011126,ISIC_2019,test
+ISIC_0014160_downsampled,MEL,0,55.0,female,upper extremity,MSK4_0010927,ISIC_2019,test
+ISIC_0014178_downsampled,NV,4,70.0,male,posterior torso,MSK4_0010006,ISIC_2019,test
+ISIC_0014212_downsampled,BKL,5,60.0,female,posterior torso,MSK4_0011956,ISIC_2019,test
+ISIC_0014219_downsampled,MEL,0,65.0,female,upper extremity,MSK4_0010841,ISIC_2019,test
+ISIC_0014238_downsampled,MEL,0,55.0,female,posterior torso,MSK4_0010031,ISIC_2019,test
+ISIC_0014272_downsampled,BKL,5,60.0,male,upper extremity,MSK4_0011973,ISIC_2019,test
+ISIC_0014273_downsampled,BKL,5,75.0,male,anterior torso,MSK4_0010128,ISIC_2019,test
+ISIC_0014288_downsampled,MEL,0,65.0,female,lower extremity,MSK4_0010820,ISIC_2019,test
+ISIC_0014369_downsampled,MEL,0,25.0,male,lower extremity,MSK4_0010946,ISIC_2019,test
+ISIC_0014410_downsampled,BKL,5,45.0,female,head/neck,MSK4_0010397,ISIC_2019,test
+ISIC_0014453_downsampled,NV,4,55.0,male,anterior torso,MSK4_0010452,ISIC_2019,test
+ISIC_0014490_downsampled,NV,4,35.0,female,posterior torso,MSK4_0010333,ISIC_2019,test
+ISIC_0014498_downsampled,NV,4,35.0,female,anterior torso,MSK4_0012046,ISIC_2019,test
+ISIC_0014503_downsampled,BKL,5,50.0,female,head/neck,MSK4_0010469,ISIC_2019,test
+ISIC_0014541_downsampled,MEL,0,70.0,male,anterior torso,MSK4_0010446,ISIC_2019,test
+ISIC_0014542_downsampled,MEL,0,70.0,male,upper extremity,MSK4_0010447,ISIC_2019,test
+ISIC_0014559_downsampled,MEL,0,75.0,male,anterior torso,MSK4_0010895,ISIC_2019,test
+ISIC_0014570_downsampled,BKL,5,60.0,male,head/neck,,ISIC_2019,test
+ISIC_0014575_downsampled,BKL,5,60.0,female,,,ISIC_2019,test
+ISIC_0014581_downsampled,BKL,5,60.0,male,,,ISIC_2019,test
+ISIC_0014583_downsampled,BKL,5,60.0,male,,,ISIC_2019,test
+ISIC_0014590_downsampled,BKL,5,60.0,male,,,ISIC_2019,test
+ISIC_0014630_downsampled,BKL,5,70.0,female,,,ISIC_2019,test
+ISIC_0014632_downsampled,BKL,5,70.0,female,,,ISIC_2019,test
+ISIC_0014635_downsampled,BKL,5,70.0,male,,,ISIC_2019,test
+ISIC_0014638_downsampled,BKL,5,70.0,male,,,ISIC_2019,test
+ISIC_0014647_downsampled,BKL,5,75.0,male,head/neck,,ISIC_2019,test
+ISIC_0014651_downsampled,BKL,5,60.0,female,,,ISIC_2019,test
+ISIC_0014653_downsampled,BKL,5,60.0,female,,,ISIC_2019,test
+ISIC_0014666_downsampled,MEL,0,70.0,male,upper extremity,,ISIC_2019,test
+ISIC_0014712_downsampled,BKL,5,,,anterior torso,,ISIC_2019,test
+ISIC_0014735_downsampled,MEL,0,35.0,female,lower extremity,,ISIC_2019,test
+ISIC_0014803_downsampled,NV,4,25.0,male,,,ISIC_2019,test
+ISIC_0014811_downsampled,BKL,5,85.0,female,anterior torso,,ISIC_2019,test
+ISIC_0014823_downsampled,BKL,5,,,upper extremity,,ISIC_2019,test
+ISIC_0014850_downsampled,NV,4,40.0,male,upper extremity,,ISIC_2019,test
+ISIC_0014855_downsampled,NV,4,,,posterior torso,,ISIC_2019,test
+ISIC_0014863_downsampled,NV,4,25.0,male,upper extremity,,ISIC_2019,test
+ISIC_0014876_downsampled,NV,4,45.0,male,posterior torso,,ISIC_2019,test
+ISIC_0014926_downsampled,NV,4,40.0,male,upper extremity,,ISIC_2019,test
+ISIC_0014928_downsampled,MEL,0,30.0,female,posterior torso,,ISIC_2019,test
+ISIC_0014941_downsampled,NV,4,20.0,male,upper extremity,,ISIC_2019,test
+ISIC_0014951_downsampled,MEL,0,,,lower extremity,,ISIC_2019,test
+ISIC_0014975_downsampled,MEL,0,70.0,male,head/neck,,ISIC_2019,test
+ISIC_0015015_downsampled,NV,4,,male,anterior torso,,ISIC_2019,test
+ISIC_0015032_downsampled,BKL,5,65.0,female,anterior torso,,ISIC_2019,test
+ISIC_0015079_downsampled,MEL,0,,,posterior torso,,ISIC_2019,test
+ISIC_0015133_downsampled,MEL,0,,,lower extremity,,ISIC_2019,test
+ISIC_0015155_downsampled,NV,4,30.0,female,posterior torso,,ISIC_2019,test
+ISIC_0015175_downsampled,NV,4,30.0,male,posterior torso,,ISIC_2019,test
+ISIC_0015201_downsampled,NV,4,35.0,female,anterior torso,,ISIC_2019,test
+ISIC_0015241_downsampled,NV,4,60.0,male,posterior torso,,ISIC_2019,test
+ISIC_0015254_downsampled,NV,4,50.0,male,upper extremity,,ISIC_2019,test
+ISIC_0015274_downsampled,NV,4,40.0,female,posterior torso,,ISIC_2019,test
+ISIC_0015293_downsampled,NV,4,45.0,female,upper extremity,,ISIC_2019,test
+ISIC_0015309_downsampled,NV,4,25.0,male,lower extremity,,ISIC_2019,test
+ISIC_0015330_downsampled,NV,4,40.0,female,lower extremity,,ISIC_2019,test
+ISIC_0015412_downsampled,NV,4,,male,lower extremity,,ISIC_2019,test
+ISIC_0015464_downsampled,NV,4,70.0,male,anterior torso,,ISIC_2019,test
+ISIC_0015481_downsampled,NV,4,60.0,male,anterior torso,,ISIC_2019,test
+ISIC_0015566_downsampled,NV,4,40.0,female,anterior torso,,ISIC_2019,test
+ISIC_0015617_downsampled,NV,4,75.0,male,posterior torso,,ISIC_2019,test
+ISIC_0015941_downsampled,NV,4,10.0,female,,,ISIC_2019,test
+ISIC_0015953_downsampled,NV,4,55.0,male,,,ISIC_2019,test
+ISIC_0015960_downsampled,NV,4,45.0,male,,,ISIC_2019,test
+ISIC_0015969_downsampled,NV,4,70.0,female,,,ISIC_2019,test
+ISIC_0015973_downsampled,NV,4,65.0,male,,,ISIC_2019,test
+ISIC_0016005_downsampled,NV,4,45.0,male,,,ISIC_2019,test
+ISIC_0016012_downsampled,NV,4,75.0,male,,,ISIC_2019,test
+ISIC_0016013_downsampled,NV,4,75.0,male,,,ISIC_2019,test
+ISIC_0016017_downsampled,NV,4,45.0,female,,,ISIC_2019,test
+ISIC_0016026_downsampled,NV,4,60.0,female,,,ISIC_2019,test
+ISIC_0016028_downsampled,NV,4,45.0,female,,,ISIC_2019,test
+ISIC_0016041_downsampled,NV,4,55.0,male,,,ISIC_2019,test
+ISIC_0016051_downsampled,NV,4,40.0,female,,,ISIC_2019,test
+ISIC_0016063_downsampled,NV,4,55.0,female,,,ISIC_2019,test
+ISIC_0016068_downsampled,NV,4,70.0,male,,,ISIC_2019,test
+ISIC_0024310,MEL,0,60.0,male,anterior torso,HAM_0003350,ISIC_2019,test
+ISIC_0024334,NV,4,45.0,female,,HAM_0001472,ISIC_2019,test
+ISIC_0024349,NV,4,35.0,male,lower extremity,HAM_0000025,ISIC_2019,test
+ISIC_0024357,NV,4,45.0,female,,HAM_0005676,ISIC_2019,test
+ISIC_0024364,NV,4,45.0,male,upper extremity,HAM_0004535,ISIC_2019,test
+ISIC_0024369,NV,4,60.0,male,,HAM_0004657,ISIC_2019,test
+ISIC_0024372,SCC,2,70.0,male,lower extremity,HAM_0005389,ISIC_2019,test
+ISIC_0024392,NV,4,65.0,female,lower extremity,HAM_0006311,ISIC_2019,test
+ISIC_0024394,NV,4,20.0,female,posterior torso,HAM_0002547,ISIC_2019,test
+ISIC_0024404,NV,4,45.0,female,lower extremity,HAM_0005076,ISIC_2019,test
+ISIC_0024406,NV,4,35.0,male,lower extremity,HAM_0007480,ISIC_2019,test
+ISIC_0024429,NV,4,55.0,male,,HAM_0006272,ISIC_2019,test
+ISIC_0024457,BCC,1,85.0,male,head/neck,HAM_0006843,ISIC_2019,test
+ISIC_0024464,NV,4,35.0,male,,HAM_0005604,ISIC_2019,test
+ISIC_0024467,NV,4,40.0,male,lower extremity,HAM_0002819,ISIC_2019,test
+ISIC_0024468,AK,3,75.0,male,head/neck,HAM_0006301,ISIC_2019,test
+ISIC_0024469,NV,4,45.0,male,,HAM_0001468,ISIC_2019,test
+ISIC_0024491,NV,4,70.0,male,posterior torso,HAM_0002452,ISIC_2019,test
+ISIC_0024494,BKL,5,55.0,female,anterior torso,HAM_0002933,ISIC_2019,test
+ISIC_0024495,BKL,5,45.0,female,lower extremity,HAM_0006466,ISIC_2019,test
+ISIC_0024497,NV,4,55.0,male,lower extremity,HAM_0006757,ISIC_2019,test
+ISIC_0024512,NV,4,45.0,male,lower extremity,HAM_0000539,ISIC_2019,test
+ISIC_0024514,NV,4,50.0,male,posterior torso,HAM_0002201,ISIC_2019,test
+ISIC_0024525,MEL,0,65.0,male,upper extremity,HAM_0005540,ISIC_2019,test
+ISIC_0024533,NV,4,45.0,male,upper extremity,HAM_0003239,ISIC_2019,test
+ISIC_0024544,NV,4,45.0,male,posterior torso,HAM_0007336,ISIC_2019,test
+ISIC_0024551,NV,4,50.0,male,anterior torso,HAM_0002629,ISIC_2019,test
+ISIC_0024562,SCC,2,75.0,male,anterior torso,HAM_0002745,ISIC_2019,test
+ISIC_0024585,NV,4,45.0,female,posterior torso,HAM_0004230,ISIC_2019,test
+ISIC_0024589,NV,4,45.0,male,,HAM_0000413,ISIC_2019,test
+ISIC_0024590,BCC,1,80.0,male,posterior torso,HAM_0004511,ISIC_2019,test
+ISIC_0024596,NV,4,45.0,female,posterior torso,HAM_0004802,ISIC_2019,test
+ISIC_0024602,BKL,5,75.0,female,head/neck,HAM_0002984,ISIC_2019,test
+ISIC_0024643,BKL,5,35.0,male,anterior torso,HAM_0005101,ISIC_2019,test
+ISIC_0024653,NV,4,60.0,female,,HAM_0003525,ISIC_2019,test
+ISIC_0024663,NV,4,55.0,female,anterior torso,HAM_0000640,ISIC_2019,test
+ISIC_0024676,BKL,5,75.0,female,head/neck,HAM_0007513,ISIC_2019,test
+ISIC_0024679,MEL,0,50.0,male,posterior torso,HAM_0000593,ISIC_2019,test
+ISIC_0024683,NV,4,65.0,male,upper extremity,HAM_0006913,ISIC_2019,test
+ISIC_0024690,NV,4,40.0,female,posterior torso,HAM_0005295,ISIC_2019,test
+ISIC_0024708,BKL,5,80.0,male,posterior torso,HAM_0003868,ISIC_2019,test
+ISIC_0024733,MEL,0,50.0,male,head/neck,HAM_0001964,ISIC_2019,test
+ISIC_0024740,BKL,5,55.0,male,posterior torso,HAM_0005420,ISIC_2019,test
+ISIC_0024741,BKL,5,75.0,male,lower extremity,HAM_0000770,ISIC_2019,test
+ISIC_0024744,NV,4,50.0,female,posterior torso,HAM_0004434,ISIC_2019,test
+ISIC_0024750,NV,4,50.0,male,,HAM_0000616,ISIC_2019,test
+ISIC_0024754,NV,4,30.0,male,posterior torso,HAM_0007042,ISIC_2019,test
+ISIC_0024757,NV,4,10.0,male,,HAM_0004370,ISIC_2019,test
+ISIC_0024762,NV,4,55.0,male,posterior torso,HAM_0005154,ISIC_2019,test
+ISIC_0024765,NV,4,45.0,female,lower extremity,HAM_0005087,ISIC_2019,test
+ISIC_0024771,AK,3,75.0,male,head/neck,HAM_0006301,ISIC_2019,test
+ISIC_0024780,NV,4,35.0,male,posterior torso,HAM_0002374,ISIC_2019,test
+ISIC_0024795,BCC,1,55.0,male,posterior torso,HAM_0004420,ISIC_2019,test
+ISIC_0024816,NV,4,65.0,female,posterior torso,HAM_0007434,ISIC_2019,test
+ISIC_0024821,NV,4,65.0,male,posterior torso,HAM_0001172,ISIC_2019,test
+ISIC_0024850,BKL,5,55.0,female,head/neck,HAM_0007393,ISIC_2019,test
+ISIC_0024859,NV,4,50.0,male,,HAM_0003390,ISIC_2019,test
+ISIC_0024860,NV,4,55.0,male,,HAM_0002765,ISIC_2019,test
+ISIC_0024881,BKL,5,65.0,male,posterior torso,HAM_0004696,ISIC_2019,test
+ISIC_0024886,MEL,0,55.0,female,head/neck,HAM_0001353,ISIC_2019,test
+ISIC_0024889,NV,4,50.0,female,lower extremity,HAM_0000197,ISIC_2019,test
+ISIC_0024912,NV,4,45.0,male,,HAM_0007613,ISIC_2019,test
+ISIC_0024917,NV,4,35.0,female,,HAM_0007280,ISIC_2019,test
+ISIC_0024921,NV,4,60.0,male,,HAM_0005936,ISIC_2019,test
+ISIC_0024932,MEL,0,55.0,female,lower extremity,HAM_0004898,ISIC_2019,test
+ISIC_0024933,NV,4,45.0,female,lower extremity,HAM_0000266,ISIC_2019,test
+ISIC_0024968,NV,4,50.0,male,lower extremity,HAM_0000128,ISIC_2019,test
+ISIC_0024973,DF,6,75.0,male,lower extremity,HAM_0007227,ISIC_2019,test
+ISIC_0024983,NV,4,45.0,male,lower extremity,HAM_0006584,ISIC_2019,test
+ISIC_0024991,NV,4,40.0,female,posterior torso,HAM_0003267,ISIC_2019,test
+ISIC_0025010,NV,4,70.0,male,,HAM_0002590,ISIC_2019,test
+ISIC_0025012,NV,4,40.0,male,upper extremity,HAM_0000873,ISIC_2019,test
+ISIC_0025030,BKL,5,80.0,male,head/neck,HAM_0000118,ISIC_2019,test
+ISIC_0025033,BKL,5,60.0,male,posterior torso,HAM_0003301,ISIC_2019,test
+ISIC_0025048,NV,4,50.0,male,,HAM_0005734,ISIC_2019,test
+ISIC_0025052,NV,4,45.0,female,lower extremity,HAM_0005424,ISIC_2019,test
+ISIC_0025053,NV,4,50.0,female,anterior torso,HAM_0005661,ISIC_2019,test
+ISIC_0025059,NV,4,40.0,female,lower extremity,HAM_0000450,ISIC_2019,test
+ISIC_0025076,BKL,5,50.0,male,upper extremity,HAM_0007409,ISIC_2019,test
+ISIC_0025080,NV,4,50.0,male,anterior torso,HAM_0002277,ISIC_2019,test
+ISIC_0025093,NV,4,40.0,female,lower extremity,HAM_0003970,ISIC_2019,test
+ISIC_0025094,NV,4,50.0,male,head/neck,HAM_0002067,ISIC_2019,test
+ISIC_0025100,NV,4,25.0,male,lower extremity,HAM_0000448,ISIC_2019,test
+ISIC_0025109,NV,4,65.0,male,anterior torso,HAM_0005031,ISIC_2019,test
+ISIC_0025121,MEL,0,50.0,female,upper extremity,HAM_0004642,ISIC_2019,test
+ISIC_0025133,NV,4,70.0,male,,HAM_0005319,ISIC_2019,test
+ISIC_0025135,NV,4,60.0,female,anterior torso,HAM_0000530,ISIC_2019,test
+ISIC_0025136,BKL,5,55.0,female,anterior torso,HAM_0000308,ISIC_2019,test
+ISIC_0025139,NV,4,35.0,female,,HAM_0007584,ISIC_2019,test
+ISIC_0025151,NV,4,30.0,male,anterior torso,HAM_0007309,ISIC_2019,test
+ISIC_0025159,NV,4,35.0,female,posterior torso,HAM_0000283,ISIC_2019,test
+ISIC_0025164,NV,4,45.0,male,posterior torso,HAM_0005405,ISIC_2019,test
+ISIC_0025190,NV,4,55.0,female,anterior torso,HAM_0006096,ISIC_2019,test
+ISIC_0025207,NV,4,50.0,female,lower extremity,HAM_0007353,ISIC_2019,test
+ISIC_0025210,NV,4,45.0,male,posterior torso,HAM_0006478,ISIC_2019,test
+ISIC_0025215,NV,4,45.0,female,,HAM_0006495,ISIC_2019,test
+ISIC_0025221,NV,4,45.0,female,anterior torso,HAM_0002294,ISIC_2019,test
+ISIC_0025224,NV,4,55.0,male,,HAM_0000572,ISIC_2019,test
+ISIC_0025235,MEL,0,45.0,female,lower extremity,HAM_0000534,ISIC_2019,test
+ISIC_0025248,MEL,0,70.0,male,posterior torso,HAM_0006196,ISIC_2019,test
+ISIC_0025267,NV,4,35.0,female,lower extremity,HAM_0000626,ISIC_2019,test
+ISIC_0025293,NV,4,40.0,female,upper extremity,HAM_0000885,ISIC_2019,test
+ISIC_0025296,NV,4,50.0,female,,HAM_0006862,ISIC_2019,test
+ISIC_0025297,BKL,5,75.0,female,head/neck,HAM_0007513,ISIC_2019,test
+ISIC_0025315,NV,4,40.0,female,posterior torso,HAM_0007084,ISIC_2019,test
+ISIC_0025321,VASC,7,85.0,male,lower extremity,HAM_0005155,ISIC_2019,test
+ISIC_0025324,MEL,0,45.0,female,lower extremity,HAM_0004121,ISIC_2019,test
+ISIC_0025326,BKL,5,50.0,female,upper extremity,HAM_0003000,ISIC_2019,test
+ISIC_0025331,SCC,2,80.0,male,head/neck,HAM_0001258,ISIC_2019,test
+ISIC_0025333,NV,4,50.0,female,anterior torso,HAM_0007515,ISIC_2019,test
+ISIC_0025350,SCC,2,70.0,male,lower extremity,HAM_0005701,ISIC_2019,test
+ISIC_0025354,NV,4,45.0,male,lower extremity,HAM_0000126,ISIC_2019,test
+ISIC_0025361,NV,4,35.0,female,posterior torso,HAM_0004901,ISIC_2019,test
+ISIC_0025400,NV,4,85.0,male,posterior torso,HAM_0005173,ISIC_2019,test
+ISIC_0025428,NV,4,35.0,male,posterior torso,HAM_0005339,ISIC_2019,test
+ISIC_0025443,NV,4,75.0,male,posterior torso,HAM_0002497,ISIC_2019,test
+ISIC_0025454,BKL,5,70.0,male,posterior torso,HAM_0001423,ISIC_2019,test
+ISIC_0025469,NV,4,70.0,male,,HAM_0005319,ISIC_2019,test
+ISIC_0025483,NV,4,40.0,female,posterior torso,HAM_0007170,ISIC_2019,test
+ISIC_0025514,NV,4,75.0,female,lower extremity,HAM_0006791,ISIC_2019,test
+ISIC_0025524,MEL,0,50.0,female,upper extremity,HAM_0004642,ISIC_2019,test
+ISIC_0025526,BKL,5,60.0,male,head/neck,HAM_0003187,ISIC_2019,test
+ISIC_0025548,BKL,5,75.0,male,lower extremity,HAM_0003326,ISIC_2019,test
+ISIC_0025561,NV,4,40.0,male,,HAM_0000739,ISIC_2019,test
+ISIC_0025568,NV,4,50.0,female,posterior torso,HAM_0005162,ISIC_2019,test
+ISIC_0025571,NV,4,50.0,male,,HAM_0002888,ISIC_2019,test
+ISIC_0025592,MEL,0,55.0,female,lower extremity,HAM_0001105,ISIC_2019,test
+ISIC_0025593,NV,4,50.0,female,anterior torso,HAM_0001957,ISIC_2019,test
+ISIC_0025605,AK,3,60.0,female,lower extremity,HAM_0007047,ISIC_2019,test
+ISIC_0025615,NV,4,45.0,female,anterior torso,HAM_0006568,ISIC_2019,test
+ISIC_0025622,DF,6,50.0,male,lower extremity,HAM_0005362,ISIC_2019,test
+ISIC_0025623,BKL,5,75.0,male,posterior torso,HAM_0000821,ISIC_2019,test
+ISIC_0025636,NV,4,40.0,male,,HAM_0001579,ISIC_2019,test
+ISIC_0025642,BKL,5,50.0,male,upper extremity,HAM_0007409,ISIC_2019,test
+ISIC_0025648,NV,4,40.0,male,upper extremity,HAM_0004298,ISIC_2019,test
+ISIC_0025656,BKL,5,45.0,male,head/neck,HAM_0005915,ISIC_2019,test
+ISIC_0025671,NV,4,30.0,female,lower extremity,HAM_0004783,ISIC_2019,test
+ISIC_0025680,VASC,7,55.0,female,,HAM_0000415,ISIC_2019,test
+ISIC_0025686,NV,4,65.0,male,,HAM_0002146,ISIC_2019,test
+ISIC_0025694,NV,4,55.0,female,lower extremity,HAM_0007057,ISIC_2019,test
+ISIC_0025723,NV,4,35.0,male,posterior torso,HAM_0005552,ISIC_2019,test
+ISIC_0025728,NV,4,50.0,male,,HAM_0003921,ISIC_2019,test
+ISIC_0025764,NV,4,35.0,male,posterior torso,HAM_0003270,ISIC_2019,test
+ISIC_0025768,NV,4,45.0,male,upper extremity,HAM_0002512,ISIC_2019,test
+ISIC_0025772,NV,4,45.0,male,lower extremity,HAM_0004633,ISIC_2019,test
+ISIC_0025778,NV,4,75.0,female,upper extremity,HAM_0000609,ISIC_2019,test
+ISIC_0025796,NV,4,75.0,male,anterior torso,HAM_0002830,ISIC_2019,test
+ISIC_0025806,NV,4,55.0,male,lower extremity,HAM_0003948,ISIC_2019,test
+ISIC_0025820,NV,4,50.0,female,,HAM_0000177,ISIC_2019,test
+ISIC_0025830,BKL,5,80.0,male,posterior torso,HAM_0007232,ISIC_2019,test
+ISIC_0025834,NV,4,40.0,male,head/neck,HAM_0006837,ISIC_2019,test
+ISIC_0025850,NV,4,35.0,female,lower extremity,HAM_0005611,ISIC_2019,test
+ISIC_0025851,BKL,5,80.0,female,head/neck,HAM_0005845,ISIC_2019,test
+ISIC_0025855,NV,4,50.0,female,posterior torso,HAM_0001279,ISIC_2019,test
+ISIC_0025856,BKL,5,55.0,male,,HAM_0003165,ISIC_2019,test
+ISIC_0025861,NV,4,30.0,male,upper extremity,HAM_0006917,ISIC_2019,test
+ISIC_0025868,NV,4,50.0,female,lower extremity,HAM_0003251,ISIC_2019,test
+ISIC_0025874,BKL,5,80.0,male,upper extremity,HAM_0003689,ISIC_2019,test
+ISIC_0025887,NV,4,55.0,male,,HAM_0006390,ISIC_2019,test
+ISIC_0025932,BCC,1,85.0,male,head/neck,HAM_0007262,ISIC_2019,test
+ISIC_0025943,NV,4,50.0,female,posterior torso,HAM_0005162,ISIC_2019,test
+ISIC_0025957,AK,3,60.0,female,lower extremity,HAM_0007047,ISIC_2019,test
+ISIC_0025963,MEL,0,50.0,female,upper extremity,HAM_0004642,ISIC_2019,test
+ISIC_0025990,NV,4,75.0,female,upper extremity,HAM_0000609,ISIC_2019,test
+ISIC_0026001,NV,4,55.0,male,,HAM_0004907,ISIC_2019,test
+ISIC_0026010,NV,4,35.0,female,lower extremity,HAM_0004916,ISIC_2019,test
+ISIC_0026044,BKL,5,60.0,female,lower extremity,HAM_0006945,ISIC_2019,test
+ISIC_0026053,NV,4,70.0,male,posterior torso,HAM_0001319,ISIC_2019,test
+ISIC_0026083,SCC,2,55.0,male,lower extremity,HAM_0000552,ISIC_2019,test
+ISIC_0026096,NV,4,35.0,male,posterior torso,HAM_0006543,ISIC_2019,test
+ISIC_0026112,NV,4,65.0,female,lower extremity,HAM_0000301,ISIC_2019,test
+ISIC_0026113,MEL,0,50.0,male,anterior torso,HAM_0002714,ISIC_2019,test
+ISIC_0026115,MEL,0,70.0,male,anterior torso,HAM_0004910,ISIC_2019,test
+ISIC_0026117,BCC,1,75.0,female,head/neck,HAM_0005984,ISIC_2019,test
+ISIC_0026119,NV,4,60.0,female,anterior torso,HAM_0005827,ISIC_2019,test
+ISIC_0026123,NV,4,40.0,female,anterior torso,HAM_0003491,ISIC_2019,test
+ISIC_0026126,NV,4,35.0,male,lower extremity,HAM_0000025,ISIC_2019,test
+ISIC_0026141,NV,4,60.0,female,,HAM_0003525,ISIC_2019,test
+ISIC_0026142,BKL,5,60.0,female,lower extremity,HAM_0006945,ISIC_2019,test
+ISIC_0026144,NV,4,40.0,male,lower extremity,HAM_0000023,ISIC_2019,test
+ISIC_0026145,NV,4,45.0,female,,HAM_0005326,ISIC_2019,test
+ISIC_0026152,SCC,2,70.0,male,upper extremity,HAM_0000549,ISIC_2019,test
+ISIC_0026158,MEL,0,75.0,male,upper extremity,HAM_0003448,ISIC_2019,test
+ISIC_0026165,NV,4,45.0,male,anterior torso,HAM_0005950,ISIC_2019,test
+ISIC_0026172,NV,4,50.0,female,lower extremity,HAM_0003255,ISIC_2019,test
+ISIC_0026210,NV,4,25.0,male,lower extremity,HAM_0000448,ISIC_2019,test
+ISIC_0026219,BKL,5,60.0,female,posterior torso,HAM_0006399,ISIC_2019,test
+ISIC_0026223,NV,4,55.0,female,upper extremity,HAM_0000464,ISIC_2019,test
+ISIC_0026224,NV,4,45.0,male,lower extremity,HAM_0005589,ISIC_2019,test
+ISIC_0026235,NV,4,55.0,female,,HAM_0002649,ISIC_2019,test
+ISIC_0026256,NV,4,45.0,male,posterior torso,HAM_0003960,ISIC_2019,test
+ISIC_0026258,MEL,0,45.0,female,lower extremity,HAM_0000534,ISIC_2019,test
+ISIC_0026263,BKL,5,75.0,female,head/neck,HAM_0002042,ISIC_2019,test
+ISIC_0026280,BKL,5,50.0,male,head/neck,HAM_0006346,ISIC_2019,test
+ISIC_0026281,MEL,0,70.0,male,anterior torso,HAM_0004910,ISIC_2019,test
+ISIC_0026311,BKL,5,55.0,female,head/neck,HAM_0006099,ISIC_2019,test
+ISIC_0026361,NV,4,60.0,male,anterior torso,HAM_0004537,ISIC_2019,test
+ISIC_0026372,NV,4,45.0,male,posterior torso,HAM_0006478,ISIC_2019,test
+ISIC_0026381,NV,4,40.0,female,,HAM_0002274,ISIC_2019,test
+ISIC_0026386,NV,4,45.0,male,upper extremity,HAM_0002885,ISIC_2019,test
+ISIC_0026403,NV,4,25.0,female,,HAM_0003663,ISIC_2019,test
+ISIC_0026415,NV,4,5.0,male,upper extremity,HAM_0000520,ISIC_2019,test
+ISIC_0026421,NV,4,50.0,male,head/neck,HAM_0002067,ISIC_2019,test
+ISIC_0026430,MEL,0,60.0,female,posterior torso,HAM_0007570,ISIC_2019,test
+ISIC_0026437,NV,4,80.0,male,lower extremity,HAM_0006251,ISIC_2019,test
+ISIC_0026443,BKL,5,80.0,female,lower extremity,HAM_0002902,ISIC_2019,test
+ISIC_0026487,NV,4,20.0,female,posterior torso,HAM_0006430,ISIC_2019,test
+ISIC_0026508,NV,4,60.0,male,lower extremity,HAM_0005807,ISIC_2019,test
+ISIC_0026531,MEL,0,55.0,male,anterior torso,HAM_0000876,ISIC_2019,test
+ISIC_0026532,BKL,5,75.0,female,head/neck,HAM_0000959,ISIC_2019,test
+ISIC_0026535,NV,4,50.0,female,upper extremity,HAM_0000691,ISIC_2019,test
+ISIC_0026539,BKL,5,65.0,male,posterior torso,HAM_0004696,ISIC_2019,test
+ISIC_0026545,MEL,0,55.0,female,posterior torso,HAM_0001299,ISIC_2019,test
+ISIC_0026547,NV,4,45.0,male,,HAM_0000436,ISIC_2019,test
+ISIC_0026551,NV,4,45.0,female,posterior torso,HAM_0004802,ISIC_2019,test
+ISIC_0026569,NV,4,70.0,male,posterior torso,HAM_0006150,ISIC_2019,test
+ISIC_0026573,NV,4,60.0,female,lower extremity,HAM_0007001,ISIC_2019,test
+ISIC_0026578,NV,4,40.0,female,anterior torso,HAM_0000601,ISIC_2019,test
+ISIC_0026580,NV,4,60.0,male,lower extremity,HAM_0005008,ISIC_2019,test
+ISIC_0026603,NV,4,75.0,female,posterior torso,HAM_0001306,ISIC_2019,test
+ISIC_0026612,NV,4,45.0,female,lower extremity,HAM_0006561,ISIC_2019,test
+ISIC_0026615,NV,4,85.0,male,head/neck,HAM_0002532,ISIC_2019,test
+ISIC_0026617,NV,4,40.0,female,,HAM_0003804,ISIC_2019,test
+ISIC_0026642,NV,4,50.0,male,posterior torso,HAM_0004855,ISIC_2019,test
+ISIC_0026652,MEL,0,65.0,male,posterior torso,HAM_0001835,ISIC_2019,test
+ISIC_0026678,NV,4,75.0,female,,HAM_0002075,ISIC_2019,test
+ISIC_0026696,NV,4,45.0,female,,HAM_0006473,ISIC_2019,test
+ISIC_0026706,NV,4,40.0,female,posterior torso,HAM_0004532,ISIC_2019,test
+ISIC_0026714,BKL,5,75.0,male,upper extremity,HAM_0004889,ISIC_2019,test
+ISIC_0026730,NV,4,30.0,male,upper extremity,HAM_0003277,ISIC_2019,test
+ISIC_0026733,NV,4,50.0,female,,HAM_0006385,ISIC_2019,test
+ISIC_0026736,NV,4,70.0,male,anterior torso,HAM_0001844,ISIC_2019,test
+ISIC_0026740,NV,4,65.0,female,,HAM_0003657,ISIC_2019,test
+ISIC_0026742,NV,4,50.0,female,head/neck,HAM_0005193,ISIC_2019,test
+ISIC_0026745,MEL,0,80.0,female,head/neck,HAM_0006330,ISIC_2019,test
+ISIC_0026765,AK,3,55.0,female,anterior torso,HAM_0001474,ISIC_2019,test
+ISIC_0026771,NV,4,65.0,male,lower extremity,HAM_0006698,ISIC_2019,test
+ISIC_0026772,NV,4,70.0,male,lower extremity,HAM_0002273,ISIC_2019,test
+ISIC_0026788,NV,4,65.0,female,lower extremity,HAM_0001765,ISIC_2019,test
+ISIC_0026790,BKL,5,55.0,male,posterior torso,HAM_0005779,ISIC_2019,test
+ISIC_0026818,NV,4,20.0,female,anterior torso,HAM_0001330,ISIC_2019,test
+ISIC_0026825,NV,4,55.0,male,posterior torso,HAM_0000204,ISIC_2019,test
+ISIC_0026835,BKL,5,70.0,male,anterior torso,HAM_0001480,ISIC_2019,test
+ISIC_0026837,NV,4,55.0,male,anterior torso,HAM_0007481,ISIC_2019,test
+ISIC_0026867,BKL,5,55.0,male,,HAM_0003973,ISIC_2019,test
+ISIC_0026879,NV,4,40.0,male,lower extremity,HAM_0002393,ISIC_2019,test
+ISIC_0026882,NV,4,40.0,male,lower extremity,HAM_0001789,ISIC_2019,test
+ISIC_0026887,NV,4,50.0,female,posterior torso,HAM_0005162,ISIC_2019,test
+ISIC_0026890,NV,4,30.0,male,upper extremity,HAM_0003277,ISIC_2019,test
+ISIC_0026895,BKL,5,55.0,male,head/neck,HAM_0003605,ISIC_2019,test
+ISIC_0026898,NV,4,75.0,male,lower extremity,HAM_0005726,ISIC_2019,test
+ISIC_0026899,NV,4,50.0,female,,HAM_0001652,ISIC_2019,test
+ISIC_0026912,BKL,5,85.0,female,head/neck,HAM_0007337,ISIC_2019,test
+ISIC_0026926,NV,4,45.0,male,,HAM_0006313,ISIC_2019,test
+ISIC_0026929,NV,4,50.0,female,upper extremity,HAM_0005224,ISIC_2019,test
+ISIC_0026940,BCC,1,75.0,male,lower extremity,HAM_0005973,ISIC_2019,test
+ISIC_0026945,NV,4,80.0,male,anterior torso,HAM_0003999,ISIC_2019,test
+ISIC_0026949,NV,4,55.0,male,anterior torso,HAM_0007252,ISIC_2019,test
+ISIC_0026953,NV,4,55.0,female,anterior torso,HAM_0001332,ISIC_2019,test
+ISIC_0026954,MEL,0,50.0,male,,HAM_0003194,ISIC_2019,test
+ISIC_0026963,MEL,0,65.0,male,head/neck,HAM_0001741,ISIC_2019,test
+ISIC_0026972,NV,4,45.0,male,lower extremity,HAM_0001251,ISIC_2019,test
+ISIC_0026983,NV,4,40.0,female,,HAM_0006404,ISIC_2019,test
+ISIC_0026996,MEL,0,45.0,female,lower extremity,HAM_0004121,ISIC_2019,test
+ISIC_0027001,NV,4,40.0,female,,HAM_0003134,ISIC_2019,test
+ISIC_0027002,NV,4,55.0,female,upper extremity,HAM_0000464,ISIC_2019,test
+ISIC_0027005,NV,4,35.0,male,posterior torso,HAM_0006596,ISIC_2019,test
+ISIC_0027029,NV,4,45.0,male,upper extremity,HAM_0000838,ISIC_2019,test
+ISIC_0027042,BKL,5,60.0,female,lower extremity,HAM_0002078,ISIC_2019,test
+ISIC_0027060,MEL,0,40.0,female,lower extremity,HAM_0002471,ISIC_2019,test
+ISIC_0027065,MEL,0,85.0,female,upper extremity,HAM_0005533,ISIC_2019,test
+ISIC_0027070,NV,4,30.0,male,,HAM_0003526,ISIC_2019,test
+ISIC_0027101,MEL,0,65.0,male,posterior torso,HAM_0001835,ISIC_2019,test
+ISIC_0027102,MEL,0,35.0,female,anterior torso,HAM_0003782,ISIC_2019,test
+ISIC_0027105,MEL,0,45.0,male,lower extremity,HAM_0005747,ISIC_2019,test
+ISIC_0027123,NV,4,30.0,female,posterior torso,HAM_0003780,ISIC_2019,test
+ISIC_0027133,NV,4,5.0,male,upper extremity,HAM_0004604,ISIC_2019,test
+ISIC_0027138,NV,4,10.0,male,,HAM_0004370,ISIC_2019,test
+ISIC_0027140,NV,4,15.0,female,lower extremity,HAM_0006411,ISIC_2019,test
+ISIC_0027181,NV,4,75.0,female,lower extremity,HAM_0003640,ISIC_2019,test
+ISIC_0027185,NV,4,50.0,male,anterior torso,HAM_0003849,ISIC_2019,test
+ISIC_0027221,NV,4,75.0,male,,HAM_0004737,ISIC_2019,test
+ISIC_0027231,SCC,2,85.0,male,posterior torso,HAM_0005310,ISIC_2019,test
+ISIC_0027237,NV,4,50.0,male,head/neck,HAM_0003850,ISIC_2019,test
+ISIC_0027271,NV,4,55.0,male,lower extremity,HAM_0006757,ISIC_2019,test
+ISIC_0027274,NV,4,60.0,male,anterior torso,HAM_0007472,ISIC_2019,test
+ISIC_0027287,BKL,5,55.0,female,anterior torso,HAM_0002933,ISIC_2019,test
+ISIC_0027300,MEL,0,60.0,male,anterior torso,HAM_0003350,ISIC_2019,test
+ISIC_0027301,NV,4,40.0,female,lower extremity,HAM_0003092,ISIC_2019,test
+ISIC_0027304,NV,4,50.0,female,lower extremity,HAM_0005825,ISIC_2019,test
+ISIC_0027309,NV,4,55.0,female,lower extremity,HAM_0003199,ISIC_2019,test
+ISIC_0027310,BKL,5,60.0,male,posterior torso,HAM_0003301,ISIC_2019,test
+ISIC_0027313,NV,4,75.0,male,lower extremity,HAM_0001108,ISIC_2019,test
+ISIC_0027345,NV,4,50.0,female,anterior torso,HAM_0005091,ISIC_2019,test
+ISIC_0027349,NV,4,50.0,female,anterior torso,HAM_0000725,ISIC_2019,test
+ISIC_0027369,NV,4,40.0,female,lower extremity,HAM_0003228,ISIC_2019,test
+ISIC_0027373,NV,4,55.0,male,lower extremity,HAM_0007616,ISIC_2019,test
+ISIC_0027401,NV,4,65.0,male,posterior torso,HAM_0007046,ISIC_2019,test
+ISIC_0027403,NV,4,45.0,female,lower extremity,HAM_0006359,ISIC_2019,test
+ISIC_0027408,NV,4,80.0,male,posterior torso,HAM_0001696,ISIC_2019,test
+ISIC_0027411,NV,4,40.0,male,upper extremity,HAM_0001117,ISIC_2019,test
+ISIC_0027419,BKL,5,80.0,male,head/neck,HAM_0000118,ISIC_2019,test
+ISIC_0027423,NV,4,65.0,male,upper extremity,HAM_0001157,ISIC_2019,test
+ISIC_0027439,NV,4,55.0,male,anterior torso,HAM_0006915,ISIC_2019,test
+ISIC_0027440,NV,4,35.0,female,,HAM_0003025,ISIC_2019,test
+ISIC_0027445,NV,4,45.0,female,,HAM_0007399,ISIC_2019,test
+ISIC_0027449,NV,4,45.0,female,anterior torso,HAM_0006410,ISIC_2019,test
+ISIC_0027464,NV,4,40.0,female,lower extremity,HAM_0005380,ISIC_2019,test
+ISIC_0027472,NV,4,20.0,female,upper extremity,HAM_0004256,ISIC_2019,test
+ISIC_0027486,NV,4,40.0,female,posterior torso,HAM_0000129,ISIC_2019,test
+ISIC_0027495,NV,4,75.0,male,anterior torso,HAM_0000508,ISIC_2019,test
+ISIC_0027502,MEL,0,45.0,male,lower extremity,HAM_0005747,ISIC_2019,test
+ISIC_0027507,MEL,0,60.0,male,posterior torso,HAM_0003601,ISIC_2019,test
+ISIC_0027534,NV,4,75.0,female,lower extremity,HAM_0001885,ISIC_2019,test
+ISIC_0027537,NV,4,55.0,female,upper extremity,HAM_0000464,ISIC_2019,test
+ISIC_0027539,NV,4,40.0,female,anterior torso,HAM_0006176,ISIC_2019,test
+ISIC_0027565,NV,4,45.0,male,,HAM_0004733,ISIC_2019,test
+ISIC_0027569,NV,4,20.0,male,posterior torso,HAM_0005009,ISIC_2019,test
+ISIC_0027585,NV,4,55.0,female,head/neck,HAM_0000785,ISIC_2019,test
+ISIC_0027587,NV,4,60.0,male,upper extremity,HAM_0003907,ISIC_2019,test
+ISIC_0027594,NV,4,45.0,male,posterior torso,HAM_0006933,ISIC_2019,test
+ISIC_0027599,NV,4,60.0,female,upper extremity,HAM_0000399,ISIC_2019,test
+ISIC_0027602,NV,4,40.0,male,,HAM_0001006,ISIC_2019,test
+ISIC_0027603,NV,4,40.0,male,lower extremity,HAM_0003922,ISIC_2019,test
+ISIC_0027632,NV,4,50.0,male,anterior torso,HAM_0005548,ISIC_2019,test
+ISIC_0027639,NV,4,55.0,male,posterior torso,HAM_0000204,ISIC_2019,test
+ISIC_0027647,NV,4,65.0,male,lower extremity,HAM_0002132,ISIC_2019,test
+ISIC_0027658,NV,4,10.0,female,lower extremity,HAM_0000222,ISIC_2019,test
+ISIC_0027659,MEL,0,70.0,male,posterior torso,HAM_0005642,ISIC_2019,test
+ISIC_0027663,MEL,0,40.0,male,posterior torso,HAM_0006355,ISIC_2019,test
+ISIC_0027666,NV,4,50.0,female,,HAM_0001856,ISIC_2019,test
+ISIC_0027673,MEL,0,70.0,female,upper extremity,HAM_0002430,ISIC_2019,test
+ISIC_0027680,BKL,5,80.0,male,posterior torso,HAM_0004677,ISIC_2019,test
+ISIC_0027692,NV,4,50.0,female,,HAM_0003769,ISIC_2019,test
+ISIC_0027701,NV,4,45.0,female,upper extremity,HAM_0005653,ISIC_2019,test
+ISIC_0027706,BKL,5,30.0,female,head/neck,HAM_0005596,ISIC_2019,test
+ISIC_0027726,NV,4,60.0,male,upper extremity,HAM_0003342,ISIC_2019,test
+ISIC_0027731,NV,4,55.0,female,anterior torso,HAM_0000437,ISIC_2019,test
+ISIC_0027738,NV,4,70.0,male,posterior torso,HAM_0006389,ISIC_2019,test
+ISIC_0027779,NV,4,70.0,male,anterior torso,HAM_0001829,ISIC_2019,test
+ISIC_0027797,MEL,0,50.0,female,posterior torso,HAM_0000910,ISIC_2019,test
+ISIC_0027800,NV,4,60.0,female,lower extremity,HAM_0001872,ISIC_2019,test
+ISIC_0027811,BKL,5,50.0,male,head/neck,HAM_0006346,ISIC_2019,test
+ISIC_0027813,NV,4,50.0,male,posterior torso,HAM_0007153,ISIC_2019,test
+ISIC_0027814,BCC,1,85.0,female,head/neck,HAM_0006631,ISIC_2019,test
+ISIC_0027817,NV,4,40.0,female,,HAM_0004401,ISIC_2019,test
+ISIC_0027823,NV,4,35.0,female,,HAM_0005574,ISIC_2019,test
+ISIC_0027832,MEL,0,75.0,male,lower extremity,HAM_0003509,ISIC_2019,test
+ISIC_0027834,NV,4,45.0,male,anterior torso,HAM_0002138,ISIC_2019,test
+ISIC_0027835,NV,4,35.0,female,lower extremity,HAM_0007126,ISIC_2019,test
+ISIC_0027837,NV,4,15.0,male,posterior torso,HAM_0002476,ISIC_2019,test
+ISIC_0027845,NV,4,50.0,female,lower extremity,HAM_0006167,ISIC_2019,test
+ISIC_0027848,NV,4,35.0,female,posterior torso,HAM_0000930,ISIC_2019,test
+ISIC_0027870,NV,4,40.0,male,,HAM_0005129,ISIC_2019,test
+ISIC_0027873,NV,4,30.0,female,lower extremity,HAM_0006114,ISIC_2019,test
+ISIC_0027879,NV,4,40.0,female,lower extremity,HAM_0003863,ISIC_2019,test
+ISIC_0027882,NV,4,40.0,male,posterior torso,HAM_0001823,ISIC_2019,test
+ISIC_0027927,NV,4,50.0,male,posterior torso,HAM_0006614,ISIC_2019,test
+ISIC_0027936,NV,4,40.0,male,upper extremity,HAM_0000428,ISIC_2019,test
+ISIC_0027938,NV,4,30.0,male,anterior torso,HAM_0006885,ISIC_2019,test
+ISIC_0027943,NV,4,55.0,female,lower extremity,HAM_0004891,ISIC_2019,test
+ISIC_0028017,MEL,0,50.0,female,posterior torso,HAM_0000910,ISIC_2019,test
+ISIC_0028039,NV,4,20.0,male,lower extremity,HAM_0000035,ISIC_2019,test
+ISIC_0028102,NV,4,60.0,male,lower extremity,HAM_0004793,ISIC_2019,test
+ISIC_0028114,MEL,0,70.0,female,upper extremity,HAM_0002430,ISIC_2019,test
+ISIC_0028120,BKL,5,65.0,male,lower extremity,HAM_0001055,ISIC_2019,test
+ISIC_0028171,NV,4,75.0,male,lower extremity,HAM_0005346,ISIC_2019,test
+ISIC_0028178,NV,4,30.0,female,upper extremity,HAM_0006083,ISIC_2019,test
+ISIC_0028196,NV,4,35.0,female,head/neck,HAM_0002702,ISIC_2019,test
+ISIC_0028202,NV,4,75.0,male,posterior torso,HAM_0004942,ISIC_2019,test
+ISIC_0028205,NV,4,45.0,male,posterior torso,HAM_0000311,ISIC_2019,test
+ISIC_0028208,NV,4,70.0,female,lower extremity,HAM_0002398,ISIC_2019,test
+ISIC_0028211,MEL,0,65.0,male,head/neck,HAM_0001741,ISIC_2019,test
+ISIC_0028217,NV,4,35.0,female,posterior torso,HAM_0000763,ISIC_2019,test
+ISIC_0028221,NV,4,50.0,male,anterior torso,HAM_0003930,ISIC_2019,test
+ISIC_0028234,NV,4,50.0,male,,HAM_0003618,ISIC_2019,test
+ISIC_0028246,NV,4,45.0,male,anterior torso,HAM_0005538,ISIC_2019,test
+ISIC_0028248,NV,4,35.0,female,lower extremity,HAM_0002245,ISIC_2019,test
+ISIC_0028256,NV,4,60.0,male,,HAM_0004218,ISIC_2019,test
+ISIC_0028262,NV,4,50.0,male,lower extremity,HAM_0004959,ISIC_2019,test
+ISIC_0028264,BKL,5,60.0,male,head/neck,HAM_0003187,ISIC_2019,test
+ISIC_0028271,NV,4,35.0,male,lower extremity,HAM_0000025,ISIC_2019,test
+ISIC_0028272,NV,4,75.0,female,posterior torso,HAM_0001306,ISIC_2019,test
+ISIC_0028279,NV,4,70.0,male,,HAM_0001843,ISIC_2019,test
+ISIC_0028286,NV,4,30.0,female,,HAM_0005470,ISIC_2019,test
+ISIC_0028292,NV,4,40.0,male,posterior torso,HAM_0006686,ISIC_2019,test
+ISIC_0028294,BKL,5,75.0,female,head/neck,HAM_0002042,ISIC_2019,test
+ISIC_0028296,NV,4,80.0,male,lower extremity,HAM_0006365,ISIC_2019,test
+ISIC_0028304,NV,4,60.0,female,posterior torso,HAM_0003005,ISIC_2019,test
+ISIC_0028315,NV,4,35.0,female,lower extremity,HAM_0002516,ISIC_2019,test
+ISIC_0028321,NV,4,55.0,male,anterior torso,HAM_0001032,ISIC_2019,test
+ISIC_0028326,MEL,0,40.0,female,lower extremity,HAM_0002471,ISIC_2019,test
+ISIC_0028349,NV,4,30.0,male,,HAM_0003841,ISIC_2019,test
+ISIC_0028354,BKL,5,50.0,male,head/neck,HAM_0000122,ISIC_2019,test
+ISIC_0028356,NV,4,40.0,female,lower extremity,HAM_0000175,ISIC_2019,test
+ISIC_0028357,NV,4,50.0,female,posterior torso,HAM_0004283,ISIC_2019,test
+ISIC_0028364,NV,4,50.0,female,posterior torso,HAM_0000777,ISIC_2019,test
+ISIC_0028377,NV,4,5.0,male,posterior torso,HAM_0007408,ISIC_2019,test
+ISIC_0028385,NV,4,45.0,female,lower extremity,HAM_0006359,ISIC_2019,test
+ISIC_0028402,NV,4,45.0,female,lower extremity,HAM_0006957,ISIC_2019,test
+ISIC_0028438,NV,4,55.0,female,anterior torso,HAM_0003384,ISIC_2019,test
+ISIC_0028452,NV,4,50.0,male,anterior torso,HAM_0001191,ISIC_2019,test
+ISIC_0028455,NV,4,50.0,male,,HAM_0004270,ISIC_2019,test
+ISIC_0028459,NV,4,70.0,female,lower extremity,HAM_0006109,ISIC_2019,test
+ISIC_0028473,BKL,5,75.0,male,upper extremity,HAM_0004889,ISIC_2019,test
+ISIC_0028480,NV,4,55.0,male,posterior torso,HAM_0003548,ISIC_2019,test
+ISIC_0028506,NV,4,60.0,male,,HAM_0006838,ISIC_2019,test
+ISIC_0028511,BKL,5,75.0,male,upper extremity,HAM_0004889,ISIC_2019,test
+ISIC_0028512,MEL,0,60.0,male,anterior torso,HAM_0003350,ISIC_2019,test
+ISIC_0028514,NV,4,40.0,female,lower extremity,HAM_0002311,ISIC_2019,test
+ISIC_0028515,NV,4,45.0,female,,HAM_0006463,ISIC_2019,test
+ISIC_0028520,MEL,0,75.0,male,posterior torso,HAM_0001793,ISIC_2019,test
+ISIC_0028536,NV,4,40.0,male,,HAM_0003903,ISIC_2019,test
+ISIC_0028546,NV,4,50.0,male,lower extremity,HAM_0007512,ISIC_2019,test
+ISIC_0028566,NV,4,35.0,female,,HAM_0004417,ISIC_2019,test
+ISIC_0028567,MEL,0,65.0,female,lower extremity,HAM_0001814,ISIC_2019,test
+ISIC_0028571,NV,4,75.0,male,posterior torso,HAM_0006273,ISIC_2019,test
+ISIC_0028575,NV,4,55.0,male,,HAM_0003528,ISIC_2019,test
+ISIC_0028592,NV,4,20.0,male,lower extremity,HAM_0001702,ISIC_2019,test
+ISIC_0028599,NV,4,70.0,male,posterior torso,HAM_0001319,ISIC_2019,test
+ISIC_0028624,NV,4,45.0,male,upper extremity,HAM_0003750,ISIC_2019,test
+ISIC_0028634,NV,4,60.0,male,posterior torso,HAM_0000481,ISIC_2019,test
+ISIC_0028637,NV,4,65.0,male,posterior torso,HAM_0007046,ISIC_2019,test
+ISIC_0028639,NV,4,50.0,male,head/neck,HAM_0006340,ISIC_2019,test
+ISIC_0028651,DF,6,55.0,female,lower extremity,HAM_0004496,ISIC_2019,test
+ISIC_0028652,BCC,1,65.0,male,head/neck,HAM_0001575,ISIC_2019,test
+ISIC_0028662,BKL,5,75.0,female,head/neck,HAM_0002042,ISIC_2019,test
+ISIC_0028665,NV,4,50.0,female,head/neck,HAM_0005193,ISIC_2019,test
+ISIC_0028667,NV,4,45.0,female,lower extremity,HAM_0003806,ISIC_2019,test
+ISIC_0028668,NV,4,45.0,female,anterior torso,HAM_0003197,ISIC_2019,test
+ISIC_0028676,NV,4,60.0,male,lower extremity,HAM_0006198,ISIC_2019,test
+ISIC_0028678,NV,4,10.0,female,lower extremity,HAM_0000222,ISIC_2019,test
+ISIC_0028709,MEL,0,50.0,male,posterior torso,HAM_0002197,ISIC_2019,test
+ISIC_0028711,NV,4,55.0,male,,HAM_0001355,ISIC_2019,test
+ISIC_0028712,NV,4,65.0,female,,HAM_0002160,ISIC_2019,test
+ISIC_0028716,NV,4,40.0,female,anterior torso,HAM_0000864,ISIC_2019,test
+ISIC_0028727,NV,4,50.0,male,,HAM_0006678,ISIC_2019,test
+ISIC_0028737,NV,4,65.0,male,upper extremity,HAM_0001157,ISIC_2019,test
+ISIC_0028738,NV,4,45.0,female,,HAM_0004576,ISIC_2019,test
+ISIC_0028740,NV,4,65.0,male,upper extremity,HAM_0004977,ISIC_2019,test
+ISIC_0028743,NV,4,30.0,female,posterior torso,HAM_0001075,ISIC_2019,test
+ISIC_0028747,BCC,1,85.0,male,head/neck,HAM_0007262,ISIC_2019,test
+ISIC_0028752,NV,4,45.0,female,lower extremity,HAM_0001695,ISIC_2019,test
+ISIC_0028756,NV,4,5.0,male,upper extremity,HAM_0004604,ISIC_2019,test
+ISIC_0028757,NV,4,75.0,female,posterior torso,HAM_0003662,ISIC_2019,test
+ISIC_0028765,BCC,1,80.0,male,posterior torso,HAM_0004511,ISIC_2019,test
+ISIC_0028768,NV,4,75.0,female,lower extremity,HAM_0000148,ISIC_2019,test
+ISIC_0028769,NV,4,65.0,male,posterior torso,HAM_0004242,ISIC_2019,test
+ISIC_0028770,NV,4,50.0,female,lower extremity,HAM_0005682,ISIC_2019,test
+ISIC_0028772,NV,4,55.0,female,lower extremity,HAM_0007594,ISIC_2019,test
+ISIC_0028774,BKL,5,65.0,male,head/neck,HAM_0004852,ISIC_2019,test
+ISIC_0028782,NV,4,45.0,male,lower extremity,HAM_0000528,ISIC_2019,test
+ISIC_0028793,NV,4,30.0,female,lower extremity,HAM_0004783,ISIC_2019,test
+ISIC_0028797,BKL,5,75.0,male,,HAM_0001838,ISIC_2019,test
+ISIC_0028801,NV,4,50.0,male,anterior torso,HAM_0003855,ISIC_2019,test
+ISIC_0028822,BKL,5,65.0,male,head/neck,HAM_0005126,ISIC_2019,test
+ISIC_0028827,NV,4,45.0,female,lower extremity,HAM_0001816,ISIC_2019,test
+ISIC_0028834,NV,4,50.0,male,posterior torso,HAM_0007566,ISIC_2019,test
+ISIC_0028850,NV,4,40.0,female,posterior torso,HAM_0003837,ISIC_2019,test
+ISIC_0028852,NV,4,20.0,male,anterior torso,HAM_0000800,ISIC_2019,test
+ISIC_0028866,NV,4,55.0,female,lower extremity,HAM_0006554,ISIC_2019,test
+ISIC_0028867,NV,4,45.0,female,upper extremity,HAM_0003169,ISIC_2019,test
+ISIC_0028872,SCC,2,55.0,male,lower extremity,HAM_0000552,ISIC_2019,test
+ISIC_0028874,NV,4,20.0,male,lower extremity,HAM_0001702,ISIC_2019,test
+ISIC_0028882,NV,4,35.0,male,upper extremity,HAM_0000486,ISIC_2019,test
+ISIC_0028883,NV,4,45.0,female,,HAM_0003372,ISIC_2019,test
+ISIC_0028896,NV,4,35.0,male,lower extremity,HAM_0005659,ISIC_2019,test
+ISIC_0028901,MEL,0,35.0,female,head/neck,HAM_0006739,ISIC_2019,test
+ISIC_0028911,NV,4,40.0,female,,HAM_0006058,ISIC_2019,test
+ISIC_0028918,NV,4,25.0,male,posterior torso,HAM_0001141,ISIC_2019,test
+ISIC_0028922,NV,4,80.0,male,lower extremity,HAM_0001382,ISIC_2019,test
+ISIC_0028945,NV,4,65.0,male,posterior torso,HAM_0002370,ISIC_2019,test
+ISIC_0028964,BCC,1,45.0,male,posterior torso,HAM_0000092,ISIC_2019,test
+ISIC_0028971,NV,4,35.0,female,posterior torso,HAM_0000930,ISIC_2019,test
+ISIC_0028987,NV,4,60.0,female,upper extremity,HAM_0006409,ISIC_2019,test
+ISIC_0028991,NV,4,45.0,female,lower extremity,HAM_0001194,ISIC_2019,test
+ISIC_0028995,BKL,5,60.0,female,lower extremity,HAM_0006945,ISIC_2019,test
+ISIC_0028996,NV,4,60.0,female,upper extremity,HAM_0004151,ISIC_2019,test
+ISIC_0029038,NV,4,70.0,male,lower extremity,HAM_0004857,ISIC_2019,test
+ISIC_0029048,BKL,5,45.0,female,anterior torso,HAM_0000452,ISIC_2019,test
+ISIC_0029057,NV,4,45.0,male,posterior torso,HAM_0000244,ISIC_2019,test
+ISIC_0029066,NV,4,35.0,male,,HAM_0004160,ISIC_2019,test
+ISIC_0029070,BKL,5,65.0,male,head/neck,HAM_0005126,ISIC_2019,test
+ISIC_0029079,NV,4,50.0,male,,HAM_0002888,ISIC_2019,test
+ISIC_0029084,NV,4,45.0,male,anterior torso,HAM_0003552,ISIC_2019,test
+ISIC_0029098,NV,4,40.0,male,upper extremity,HAM_0000333,ISIC_2019,test
+ISIC_0029101,BKL,5,50.0,male,lower extremity,HAM_0006287,ISIC_2019,test
+ISIC_0029103,NV,4,40.0,female,,HAM_0004798,ISIC_2019,test
+ISIC_0029120,NV,4,70.0,male,,HAM_0002081,ISIC_2019,test
+ISIC_0029128,NV,4,75.0,male,posterior torso,HAM_0001436,ISIC_2019,test
+ISIC_0029149,NV,4,45.0,female,lower extremity,HAM_0002545,ISIC_2019,test
+ISIC_0029151,NV,4,55.0,female,posterior torso,HAM_0004755,ISIC_2019,test
+ISIC_0029170,MEL,0,65.0,female,lower extremity,HAM_0001814,ISIC_2019,test
+ISIC_0029185,NV,4,40.0,male,anterior torso,HAM_0000890,ISIC_2019,test
+ISIC_0029187,NV,4,35.0,female,lower extremity,HAM_0005611,ISIC_2019,test
+ISIC_0029188,NV,4,60.0,female,lower extremity,HAM_0001872,ISIC_2019,test
+ISIC_0029194,NV,4,30.0,male,upper extremity,HAM_0002484,ISIC_2019,test
+ISIC_0029207,NV,4,45.0,female,,HAM_0003477,ISIC_2019,test
+ISIC_0029234,NV,4,35.0,male,lower extremity,HAM_0006758,ISIC_2019,test
+ISIC_0029251,BKL,5,70.0,female,anterior torso,HAM_0001997,ISIC_2019,test
+ISIC_0029267,NV,4,40.0,female,,HAM_0000975,ISIC_2019,test
+ISIC_0029270,BKL,5,55.0,female,head/neck,HAM_0006099,ISIC_2019,test
+ISIC_0029288,BKL,5,75.0,female,head/neck,HAM_0000959,ISIC_2019,test
+ISIC_0029299,NV,4,55.0,female,posterior torso,HAM_0000071,ISIC_2019,test
+ISIC_0029310,NV,4,40.0,female,lower extremity,HAM_0006701,ISIC_2019,test
+ISIC_0029314,NV,4,50.0,male,,HAM_0003959,ISIC_2019,test
+ISIC_0029316,MEL,0,45.0,female,head/neck,HAM_0006978,ISIC_2019,test
+ISIC_0029328,NV,4,10.0,male,upper extremity,HAM_0001169,ISIC_2019,test
+ISIC_0029338,NV,4,50.0,female,posterior torso,HAM_0002141,ISIC_2019,test
+ISIC_0029344,NV,4,45.0,female,posterior torso,HAM_0004638,ISIC_2019,test
+ISIC_0029353,MEL,0,60.0,male,posterior torso,HAM_0001744,ISIC_2019,test
+ISIC_0029360,SCC,2,70.0,male,upper extremity,HAM_0000549,ISIC_2019,test
+ISIC_0029361,NV,4,50.0,male,,HAM_0001182,ISIC_2019,test
+ISIC_0029364,NV,4,70.0,male,lower extremity,HAM_0002635,ISIC_2019,test
+ISIC_0029367,NV,4,45.0,female,,HAM_0003304,ISIC_2019,test
+ISIC_0029368,NV,4,65.0,male,upper extremity,HAM_0005522,ISIC_2019,test
+ISIC_0029409,NV,4,55.0,male,upper extremity,HAM_0003677,ISIC_2019,test
+ISIC_0029417,SCC,2,80.0,female,head/neck,HAM_0002644,ISIC_2019,test
+ISIC_0029426,NV,4,50.0,female,,HAM_0002250,ISIC_2019,test
+ISIC_0029440,NV,4,60.0,male,lower extremity,HAM_0000829,ISIC_2019,test
+ISIC_0029480,MEL,0,55.0,female,lower extremity,HAM_0004898,ISIC_2019,test
+ISIC_0029491,NV,4,25.0,female,,HAM_0003663,ISIC_2019,test
+ISIC_0029497,NV,4,40.0,male,upper extremity,HAM_0001300,ISIC_2019,test
+ISIC_0029501,BCC,1,70.0,male,upper extremity,HAM_0002018,ISIC_2019,test
+ISIC_0029516,NV,4,20.0,female,posterior torso,HAM_0002547,ISIC_2019,test
+ISIC_0029531,NV,4,35.0,female,anterior torso,HAM_0004412,ISIC_2019,test
+ISIC_0029533,SCC,2,70.0,male,lower extremity,HAM_0005389,ISIC_2019,test
+ISIC_0029536,NV,4,70.0,female,,HAM_0005223,ISIC_2019,test
+ISIC_0029537,NV,4,5.0,female,upper extremity,HAM_0002147,ISIC_2019,test
+ISIC_0029552,NV,4,75.0,male,lower extremity,HAM_0005477,ISIC_2019,test
+ISIC_0029555,BKL,5,75.0,female,upper extremity,HAM_0007090,ISIC_2019,test
+ISIC_0029569,NV,4,55.0,male,lower extremity,HAM_0005853,ISIC_2019,test
+ISIC_0029573,SCC,2,70.0,male,lower extremity,HAM_0006879,ISIC_2019,test
+ISIC_0029574,MEL,0,60.0,male,posterior torso,HAM_0005986,ISIC_2019,test
+ISIC_0029581,NV,4,35.0,female,lower extremity,HAM_0000626,ISIC_2019,test
+ISIC_0029605,NV,4,55.0,female,lower extremity,HAM_0005502,ISIC_2019,test
+ISIC_0029614,NV,4,40.0,male,posterior torso,HAM_0006684,ISIC_2019,test
+ISIC_0029615,NV,4,35.0,male,posterior torso,HAM_0006735,ISIC_2019,test
+ISIC_0029637,NV,4,45.0,male,,HAM_0001807,ISIC_2019,test
+ISIC_0029663,NV,4,50.0,female,,HAM_0002039,ISIC_2019,test
+ISIC_0029687,BKL,5,50.0,male,upper extremity,HAM_0007409,ISIC_2019,test
+ISIC_0029691,NV,4,50.0,female,,HAM_0002880,ISIC_2019,test
+ISIC_0029722,NV,4,35.0,female,posterior torso,HAM_0003338,ISIC_2019,test
+ISIC_0029730,NV,4,30.0,male,,HAM_0002907,ISIC_2019,test
+ISIC_0029744,MEL,0,35.0,female,anterior torso,HAM_0003782,ISIC_2019,test
+ISIC_0029758,NV,4,60.0,female,,HAM_0004314,ISIC_2019,test
+ISIC_0029759,NV,4,65.0,female,lower extremity,HAM_0001765,ISIC_2019,test
+ISIC_0029764,BKL,5,65.0,male,posterior torso,HAM_0004696,ISIC_2019,test
+ISIC_0029770,BKL,5,65.0,male,head/neck,HAM_0004928,ISIC_2019,test
+ISIC_0029803,NV,4,25.0,female,posterior torso,HAM_0003940,ISIC_2019,test
+ISIC_0029807,NV,4,50.0,female,lower extremity,HAM_0002380,ISIC_2019,test
+ISIC_0029824,DF,6,50.0,male,lower extremity,HAM_0005362,ISIC_2019,test
+ISIC_0029833,NV,4,25.0,female,posterior torso,HAM_0006664,ISIC_2019,test
+ISIC_0029836,BKL,5,70.0,male,anterior torso,HAM_0007571,ISIC_2019,test
+ISIC_0029839,MEL,0,65.0,male,posterior torso,HAM_0002113,ISIC_2019,test
+ISIC_0029841,BKL,5,55.0,male,head/neck,HAM_0003605,ISIC_2019,test
+ISIC_0029844,NV,4,40.0,male,posterior torso,HAM_0002999,ISIC_2019,test
+ISIC_0029846,NV,4,30.0,male,upper extremity,HAM_0002484,ISIC_2019,test
+ISIC_0029847,BCC,1,40.0,female,,HAM_0002791,ISIC_2019,test
+ISIC_0029849,BKL,5,55.0,male,head/neck,HAM_0003605,ISIC_2019,test
+ISIC_0029852,NV,4,35.0,female,upper extremity,HAM_0002444,ISIC_2019,test
+ISIC_0029865,NV,4,35.0,female,anterior torso,HAM_0003828,ISIC_2019,test
+ISIC_0029891,DF,6,75.0,male,lower extremity,HAM_0007227,ISIC_2019,test
+ISIC_0029910,NV,4,50.0,male,,HAM_0006045,ISIC_2019,test
+ISIC_0029921,NV,4,30.0,male,anterior torso,HAM_0002453,ISIC_2019,test
+ISIC_0029925,NV,4,40.0,female,anterior torso,HAM_0004061,ISIC_2019,test
+ISIC_0029930,AK,3,70.0,female,head/neck,HAM_0005889,ISIC_2019,test
+ISIC_0029951,BCC,1,75.0,male,lower extremity,HAM_0005973,ISIC_2019,test
+ISIC_0029955,NV,4,40.0,female,posterior torso,HAM_0003906,ISIC_2019,test
+ISIC_0029959,NV,4,40.0,female,posterior torso,HAM_0007066,ISIC_2019,test
+ISIC_0029968,NV,4,50.0,female,anterior torso,HAM_0001559,ISIC_2019,test
+ISIC_0029978,NV,4,40.0,female,anterior torso,HAM_0006040,ISIC_2019,test
+ISIC_0029991,BKL,5,75.0,male,posterior torso,HAM_0003899,ISIC_2019,test
+ISIC_0029995,MEL,0,65.0,male,posterior torso,HAM_0001835,ISIC_2019,test
+ISIC_0029997,NV,4,5.0,male,upper extremity,HAM_0000526,ISIC_2019,test
+ISIC_0030003,NV,4,35.0,male,lower extremity,HAM_0005229,ISIC_2019,test
+ISIC_0030040,NV,4,45.0,female,lower extremity,HAM_0003543,ISIC_2019,test
+ISIC_0030042,NV,4,45.0,female,anterior torso,HAM_0004436,ISIC_2019,test
+ISIC_0030044,NV,4,25.0,female,lower extremity,HAM_0001776,ISIC_2019,test
+ISIC_0030049,NV,4,35.0,female,,HAM_0007469,ISIC_2019,test
+ISIC_0030057,NV,4,65.0,male,upper extremity,HAM_0001157,ISIC_2019,test
+ISIC_0030077,NV,4,35.0,female,anterior torso,HAM_0003828,ISIC_2019,test
+ISIC_0030128,NV,4,30.0,female,posterior torso,HAM_0002466,ISIC_2019,test
+ISIC_0030156,NV,4,35.0,female,lower extremity,HAM_0004954,ISIC_2019,test
+ISIC_0030178,NV,4,50.0,male,lower extremity,HAM_0003533,ISIC_2019,test
+ISIC_0030189,BKL,5,75.0,female,head/neck,HAM_0000959,ISIC_2019,test
+ISIC_0030201,NV,4,50.0,female,lower extremity,HAM_0005638,ISIC_2019,test
+ISIC_0030209,NV,4,45.0,female,lower extremity,HAM_0000266,ISIC_2019,test
+ISIC_0030223,MEL,0,70.0,male,posterior torso,HAM_0005642,ISIC_2019,test
+ISIC_0030230,BCC,1,55.0,female,posterior torso,HAM_0007588,ISIC_2019,test
+ISIC_0030233,BCC,1,80.0,male,anterior torso,HAM_0003112,ISIC_2019,test
+ISIC_0030239,NV,4,45.0,female,,HAM_0001648,ISIC_2019,test
+ISIC_0030278,NV,4,35.0,female,,HAM_0001545,ISIC_2019,test
+ISIC_0030284,NV,4,40.0,female,posterior torso,HAM_0003192,ISIC_2019,test
+ISIC_0030287,NV,4,45.0,female,,HAM_0004055,ISIC_2019,test
+ISIC_0030299,NV,4,55.0,female,lower extremity,HAM_0006554,ISIC_2019,test
+ISIC_0030313,NV,4,30.0,male,lower extremity,HAM_0003902,ISIC_2019,test
+ISIC_0030326,NV,4,60.0,male,anterior torso,HAM_0000262,ISIC_2019,test
+ISIC_0030342,NV,4,50.0,female,lower extremity,HAM_0006508,ISIC_2019,test
+ISIC_0030380,NV,4,80.0,male,upper extremity,HAM_0002405,ISIC_2019,test
+ISIC_0030381,NV,4,45.0,female,posterior torso,HAM_0005702,ISIC_2019,test
+ISIC_0030384,NV,4,10.0,male,upper extremity,HAM_0001169,ISIC_2019,test
+ISIC_0030386,NV,4,50.0,female,,HAM_0003201,ISIC_2019,test
+ISIC_0030395,NV,4,40.0,male,,HAM_0002980,ISIC_2019,test
+ISIC_0030401,NV,4,65.0,male,posterior torso,HAM_0002370,ISIC_2019,test
+ISIC_0030409,NV,4,50.0,female,upper extremity,HAM_0001181,ISIC_2019,test
+ISIC_0030420,NV,4,30.0,male,anterior torso,HAM_0003106,ISIC_2019,test
+ISIC_0030432,NV,4,35.0,male,posterior torso,HAM_0006735,ISIC_2019,test
+ISIC_0030449,NV,4,35.0,female,,HAM_0007071,ISIC_2019,test
+ISIC_0030454,NV,4,45.0,male,lower extremity,HAM_0001267,ISIC_2019,test
+ISIC_0030460,NV,4,80.0,male,posterior torso,HAM_0001696,ISIC_2019,test
+ISIC_0030462,NV,4,40.0,male,,HAM_0004766,ISIC_2019,test
+ISIC_0030470,NV,4,45.0,female,anterior torso,HAM_0001876,ISIC_2019,test
+ISIC_0030477,NV,4,35.0,female,lower extremity,HAM_0000141,ISIC_2019,test
+ISIC_0030479,NV,4,50.0,male,posterior torso,HAM_0007566,ISIC_2019,test
+ISIC_0030480,NV,4,45.0,female,lower extremity,HAM_0004468,ISIC_2019,test
+ISIC_0030481,NV,4,55.0,female,lower extremity,HAM_0003876,ISIC_2019,test
+ISIC_0030490,NV,4,55.0,male,posterior torso,HAM_0001438,ISIC_2019,test
+ISIC_0030499,NV,4,40.0,female,anterior torso,HAM_0001086,ISIC_2019,test
+ISIC_0030503,NV,4,60.0,male,anterior torso,HAM_0005919,ISIC_2019,test
+ISIC_0030513,NV,4,50.0,female,lower extremity,HAM_0006060,ISIC_2019,test
+ISIC_0030522,BKL,5,70.0,male,head/neck,HAM_0001325,ISIC_2019,test
+ISIC_0030531,NV,4,50.0,male,lower extremity,HAM_0000257,ISIC_2019,test
+ISIC_0030539,MEL,0,65.0,female,head/neck,HAM_0002182,ISIC_2019,test
+ISIC_0030540,NV,4,45.0,female,upper extremity,HAM_0000529,ISIC_2019,test
+ISIC_0030546,NV,4,20.0,female,posterior torso,HAM_0006810,ISIC_2019,test
+ISIC_0030551,NV,4,60.0,female,lower extremity,HAM_0004445,ISIC_2019,test
+ISIC_0030565,BKL,5,65.0,male,head/neck,HAM_0004852,ISIC_2019,test
+ISIC_0030569,NV,4,80.0,male,,HAM_0003924,ISIC_2019,test
+ISIC_0030595,NV,4,40.0,male,lower extremity,HAM_0002001,ISIC_2019,test
+ISIC_0030608,BKL,5,45.0,male,posterior torso,HAM_0007029,ISIC_2019,test
+ISIC_0030609,NV,4,60.0,male,,HAM_0001813,ISIC_2019,test
+ISIC_0030620,NV,4,60.0,female,upper extremity,HAM_0006409,ISIC_2019,test
+ISIC_0030622,NV,4,30.0,male,,HAM_0006134,ISIC_2019,test
+ISIC_0030624,NV,4,45.0,female,upper extremity,HAM_0006771,ISIC_2019,test
+ISIC_0030627,NV,4,40.0,female,lower extremity,HAM_0006202,ISIC_2019,test
+ISIC_0030635,NV,4,75.0,female,lower extremity,HAM_0003640,ISIC_2019,test
+ISIC_0030649,BKL,5,55.0,male,posterior torso,HAM_0005420,ISIC_2019,test
+ISIC_0030660,NV,4,50.0,female,,HAM_0003128,ISIC_2019,test
+ISIC_0030693,NV,4,40.0,male,head/neck,HAM_0005314,ISIC_2019,test
+ISIC_0030696,NV,4,50.0,male,,HAM_0003796,ISIC_2019,test
+ISIC_0030697,NV,4,25.0,male,posterior torso,HAM_0001141,ISIC_2019,test
+ISIC_0030721,BKL,5,85.0,male,posterior torso,HAM_0006769,ISIC_2019,test
+ISIC_0030722,VASC,7,45.0,female,anterior torso,HAM_0004820,ISIC_2019,test
+ISIC_0030724,NV,4,50.0,male,posterior torso,HAM_0000862,ISIC_2019,test
+ISIC_0030731,BKL,5,70.0,male,anterior torso,HAM_0005865,ISIC_2019,test
+ISIC_0030732,NV,4,65.0,female,upper extremity,HAM_0006366,ISIC_2019,test
+ISIC_0030736,NV,4,50.0,female,anterior torso,HAM_0004818,ISIC_2019,test
+ISIC_0030759,MEL,0,55.0,female,head/neck,HAM_0001353,ISIC_2019,test
+ISIC_0030761,NV,4,80.0,male,lower extremity,HAM_0002949,ISIC_2019,test
+ISIC_0030795,MEL,0,60.0,male,posterior torso,HAM_0003601,ISIC_2019,test
+ISIC_0030802,NV,4,80.0,female,lower extremity,HAM_0004058,ISIC_2019,test
+ISIC_0030815,NV,4,50.0,female,anterior torso,HAM_0000305,ISIC_2019,test
+ISIC_0030836,NV,4,35.0,male,posterior torso,HAM_0001554,ISIC_2019,test
+ISIC_0030857,NV,4,65.0,male,upper extremity,HAM_0003479,ISIC_2019,test
+ISIC_0030858,NV,4,60.0,male,,HAM_0001813,ISIC_2019,test
+ISIC_0030860,NV,4,55.0,male,lower extremity,HAM_0004911,ISIC_2019,test
+ISIC_0030865,NV,4,50.0,male,anterior torso,HAM_0007012,ISIC_2019,test
+ISIC_0030881,NV,4,55.0,male,anterior torso,HAM_0004101,ISIC_2019,test
+ISIC_0030883,MEL,0,75.0,female,posterior torso,HAM_0004326,ISIC_2019,test
+ISIC_0030892,NV,4,45.0,male,posterior torso,HAM_0007350,ISIC_2019,test
+ISIC_0030919,NV,4,60.0,male,lower extremity,HAM_0005008,ISIC_2019,test
+ISIC_0030937,NV,4,85.0,male,posterior torso,HAM_0005173,ISIC_2019,test
+ISIC_0030943,NV,4,45.0,female,posterior torso,HAM_0000518,ISIC_2019,test
+ISIC_0030947,NV,4,45.0,male,lower extremity,HAM_0001850,ISIC_2019,test
+ISIC_0030951,MEL,0,85.0,female,lower extremity,HAM_0000590,ISIC_2019,test
+ISIC_0030961,NV,4,35.0,female,anterior torso,HAM_0004412,ISIC_2019,test
+ISIC_0030966,NV,4,45.0,female,posterior torso,HAM_0004802,ISIC_2019,test
+ISIC_0030977,NV,4,55.0,male,posterior torso,HAM_0005154,ISIC_2019,test
+ISIC_0031008,BKL,5,75.0,female,head/neck,HAM_0000959,ISIC_2019,test
+ISIC_0031012,SCC,2,70.0,male,lower extremity,HAM_0005389,ISIC_2019,test
+ISIC_0031035,NV,4,60.0,male,lower extremity,HAM_0004253,ISIC_2019,test
+ISIC_0031072,NV,4,30.0,female,lower extremity,HAM_0003878,ISIC_2019,test
+ISIC_0031081,NV,4,35.0,male,posterior torso,HAM_0006596,ISIC_2019,test
+ISIC_0031095,BCC,1,85.0,male,posterior torso,HAM_0005798,ISIC_2019,test
+ISIC_0031096,NV,4,45.0,female,lower extremity,HAM_0005773,ISIC_2019,test
+ISIC_0031102,NV,4,40.0,female,posterior torso,HAM_0004122,ISIC_2019,test
+ISIC_0031128,NV,4,60.0,male,,HAM_0004287,ISIC_2019,test
+ISIC_0031148,NV,4,50.0,female,anterior torso,HAM_0005091,ISIC_2019,test
+ISIC_0031153,NV,4,35.0,male,upper extremity,HAM_0004861,ISIC_2019,test
+ISIC_0031176,NV,4,45.0,female,,HAM_0003952,ISIC_2019,test
+ISIC_0031179,NV,4,45.0,female,lower extremity,HAM_0001996,ISIC_2019,test
+ISIC_0031202,NV,4,45.0,male,posterior torso,HAM_0007350,ISIC_2019,test
+ISIC_0031205,NV,4,35.0,female,,HAM_0002920,ISIC_2019,test
+ISIC_0031207,NV,4,45.0,male,lower extremity,HAM_0001090,ISIC_2019,test
+ISIC_0031208,MEL,0,55.0,female,posterior torso,HAM_0001299,ISIC_2019,test
+ISIC_0031222,NV,4,70.0,male,lower extremity,HAM_0004857,ISIC_2019,test
+ISIC_0031260,NV,4,75.0,male,anterior torso,HAM_0001114,ISIC_2019,test
+ISIC_0031269,NV,4,40.0,female,,HAM_0001965,ISIC_2019,test
+ISIC_0031285,NV,4,70.0,female,lower extremity,HAM_0006025,ISIC_2019,test
+ISIC_0031288,NV,4,35.0,female,lower extremity,HAM_0005182,ISIC_2019,test
+ISIC_0031290,NV,4,60.0,female,lower extremity,HAM_0001872,ISIC_2019,test
+ISIC_0031299,NV,4,55.0,female,anterior torso,HAM_0003384,ISIC_2019,test
+ISIC_0031305,NV,4,45.0,male,anterior torso,HAM_0003655,ISIC_2019,test
+ISIC_0031313,NV,4,40.0,male,lower extremity,HAM_0004094,ISIC_2019,test
+ISIC_0031314,NV,4,55.0,male,posterior torso,HAM_0000204,ISIC_2019,test
+ISIC_0031319,NV,4,55.0,male,anterior torso,HAM_0002845,ISIC_2019,test
+ISIC_0031322,NV,4,15.0,female,lower extremity,HAM_0006411,ISIC_2019,test
+ISIC_0031331,NV,4,50.0,female,,HAM_0004419,ISIC_2019,test
+ISIC_0031339,MEL,0,60.0,male,posterior torso,HAM_0001744,ISIC_2019,test
+ISIC_0031349,BKL,5,75.0,female,head/neck,HAM_0002042,ISIC_2019,test
+ISIC_0031354,NV,4,35.0,female,head/neck,HAM_0002823,ISIC_2019,test
+ISIC_0031359,NV,4,65.0,male,head/neck,HAM_0002408,ISIC_2019,test
+ISIC_0031375,NV,4,45.0,male,lower extremity,HAM_0000127,ISIC_2019,test
+ISIC_0031391,NV,4,45.0,male,posterior torso,HAM_0002203,ISIC_2019,test
+ISIC_0031395,NV,4,80.0,male,upper extremity,HAM_0005974,ISIC_2019,test
+ISIC_0031401,MEL,0,50.0,male,posterior torso,HAM_0000593,ISIC_2019,test
+ISIC_0031404,NV,4,70.0,male,posterior torso,HAM_0006150,ISIC_2019,test
+ISIC_0031407,BCC,1,65.0,male,head/neck,HAM_0001575,ISIC_2019,test
+ISIC_0031410,MEL,0,35.0,female,anterior torso,HAM_0003782,ISIC_2019,test
+ISIC_0031424,BKL,5,65.0,male,head/neck,HAM_0004928,ISIC_2019,test
+ISIC_0031428,BKL,5,55.0,male,head/neck,HAM_0006277,ISIC_2019,test
+ISIC_0031454,NV,4,65.0,male,head/neck,HAM_0002408,ISIC_2019,test
+ISIC_0031463,NV,4,45.0,male,posterior torso,HAM_0001263,ISIC_2019,test
+ISIC_0031465,BKL,5,75.0,male,posterior torso,HAM_0000821,ISIC_2019,test
+ISIC_0031506,AK,3,70.0,male,upper extremity,HAM_0006902,ISIC_2019,test
+ISIC_0031518,NV,4,70.0,male,posterior torso,HAM_0006389,ISIC_2019,test
+ISIC_0031522,BKL,5,70.0,male,anterior torso,HAM_0005865,ISIC_2019,test
+ISIC_0031526,BCC,1,55.0,female,posterior torso,HAM_0007588,ISIC_2019,test
+ISIC_0031547,NV,4,20.0,male,posterior torso,HAM_0000102,ISIC_2019,test
+ISIC_0031559,NV,4,35.0,female,anterior torso,HAM_0006760,ISIC_2019,test
+ISIC_0031562,NV,4,40.0,male,,HAM_0001132,ISIC_2019,test
+ISIC_0031573,NV,4,75.0,male,posterior torso,HAM_0006273,ISIC_2019,test
+ISIC_0031574,NV,4,55.0,female,,HAM_0005928,ISIC_2019,test
+ISIC_0031585,BCC,1,45.0,male,anterior torso,HAM_0004219,ISIC_2019,test
+ISIC_0031588,NV,4,45.0,female,lower extremity,HAM_0007567,ISIC_2019,test
+ISIC_0031602,NV,4,65.0,male,upper extremity,HAM_0006913,ISIC_2019,test
+ISIC_0031607,NV,4,45.0,female,lower extremity,HAM_0002270,ISIC_2019,test
+ISIC_0031612,NV,4,45.0,male,posterior torso,HAM_0005873,ISIC_2019,test
+ISIC_0031618,NV,4,35.0,male,posterior torso,HAM_0005339,ISIC_2019,test
+ISIC_0031620,BKL,5,50.0,male,head/neck,HAM_0007431,ISIC_2019,test
+ISIC_0031625,NV,4,45.0,male,,HAM_0001862,ISIC_2019,test
+ISIC_0031630,BKL,5,55.0,female,head/neck,HAM_0003682,ISIC_2019,test
+ISIC_0031637,NV,4,65.0,female,upper extremity,HAM_0007159,ISIC_2019,test
+ISIC_0031638,NV,4,45.0,female,lower extremity,HAM_0002704,ISIC_2019,test
+ISIC_0031651,BCC,1,85.0,female,head/neck,HAM_0006631,ISIC_2019,test
+ISIC_0031653,NV,4,55.0,male,lower extremity,HAM_0004006,ISIC_2019,test
+ISIC_0031657,NV,4,35.0,female,anterior torso,HAM_0003828,ISIC_2019,test
+ISIC_0031663,NV,4,40.0,female,anterior torso,HAM_0002946,ISIC_2019,test
+ISIC_0031671,NV,4,55.0,male,lower extremity,HAM_0004264,ISIC_2019,test
+ISIC_0031674,NV,4,40.0,male,head/neck,HAM_0006837,ISIC_2019,test
+ISIC_0031676,NV,4,40.0,male,posterior torso,HAM_0007553,ISIC_2019,test
+ISIC_0031680,NV,4,45.0,female,,HAM_0003731,ISIC_2019,test
+ISIC_0031682,NV,4,35.0,female,anterior torso,HAM_0002144,ISIC_2019,test
+ISIC_0031683,NV,4,35.0,male,lower extremity,HAM_0002579,ISIC_2019,test
+ISIC_0031692,SCC,2,60.0,male,posterior torso,HAM_0007131,ISIC_2019,test
+ISIC_0031723,NV,4,55.0,female,lower extremity,HAM_0006818,ISIC_2019,test
+ISIC_0031728,BCC,1,55.0,female,posterior torso,HAM_0007588,ISIC_2019,test
+ISIC_0031730,NV,4,55.0,male,lower extremity,HAM_0003648,ISIC_2019,test
+ISIC_0031731,NV,4,35.0,female,lower extremity,HAM_0005355,ISIC_2019,test
+ISIC_0031744,NV,4,35.0,female,,HAM_0006667,ISIC_2019,test
+ISIC_0031749,BCC,1,40.0,female,,HAM_0002791,ISIC_2019,test
+ISIC_0031753,BKL,5,70.0,male,anterior torso,HAM_0001480,ISIC_2019,test
+ISIC_0031754,NV,4,25.0,female,posterior torso,HAM_0003940,ISIC_2019,test
+ISIC_0031761,BKL,5,35.0,female,,HAM_0000296,ISIC_2019,test
+ISIC_0031764,NV,4,55.0,female,lower extremity,HAM_0003454,ISIC_2019,test
+ISIC_0031767,NV,4,60.0,male,lower extremity,HAM_0005899,ISIC_2019,test
+ISIC_0031771,NV,4,55.0,female,anterior torso,HAM_0001582,ISIC_2019,test
+ISIC_0031777,NV,4,45.0,female,lower extremity,HAM_0006909,ISIC_2019,test
+ISIC_0031778,MEL,0,75.0,male,lower extremity,HAM_0003509,ISIC_2019,test
+ISIC_0031782,NV,4,45.0,female,,HAM_0002636,ISIC_2019,test
+ISIC_0031818,NV,4,50.0,female,lower extremity,HAM_0001395,ISIC_2019,test
+ISIC_0031823,AK,3,75.0,male,head/neck,HAM_0006301,ISIC_2019,test
+ISIC_0031826,NV,4,25.0,female,,HAM_0000387,ISIC_2019,test
+ISIC_0031830,NV,4,55.0,female,anterior torso,HAM_0005340,ISIC_2019,test
+ISIC_0031831,BKL,5,70.0,male,head/neck,HAM_0004448,ISIC_2019,test
+ISIC_0031834,NV,4,55.0,female,lower extremity,HAM_0004640,ISIC_2019,test
+ISIC_0031838,NV,4,60.0,male,anterior torso,HAM_0002517,ISIC_2019,test
+ISIC_0031850,NV,4,50.0,female,,HAM_0003271,ISIC_2019,test
+ISIC_0031852,SCC,2,85.0,female,upper extremity,HAM_0004441,ISIC_2019,test
+ISIC_0031883,NV,4,40.0,female,anterior torso,HAM_0002946,ISIC_2019,test
+ISIC_0031885,NV,4,50.0,male,lower extremity,HAM_0004821,ISIC_2019,test
+ISIC_0031889,NV,4,55.0,male,anterior torso,HAM_0000521,ISIC_2019,test
+ISIC_0031899,NV,4,55.0,female,lower extremity,HAM_0002437,ISIC_2019,test
+ISIC_0031906,NV,4,50.0,male,anterior torso,HAM_0004893,ISIC_2019,test
+ISIC_0031949,NV,4,60.0,female,,HAM_0007412,ISIC_2019,test
+ISIC_0031964,NV,4,50.0,male,upper extremity,HAM_0007181,ISIC_2019,test
+ISIC_0031966,NV,4,45.0,female,lower extremity,HAM_0005792,ISIC_2019,test
+ISIC_0031972,MEL,0,65.0,female,head/neck,HAM_0002182,ISIC_2019,test
+ISIC_0031973,NV,4,5.0,male,head/neck,HAM_0000378,ISIC_2019,test
+ISIC_0031978,NV,4,50.0,female,lower extremity,HAM_0007286,ISIC_2019,test
+ISIC_0031982,NV,4,35.0,male,upper extremity,HAM_0002345,ISIC_2019,test
+ISIC_0031984,NV,4,20.0,female,posterior torso,HAM_0006430,ISIC_2019,test
+ISIC_0032012,NV,4,55.0,female,upper extremity,HAM_0001980,ISIC_2019,test
+ISIC_0032019,MEL,0,50.0,male,,HAM_0003194,ISIC_2019,test
+ISIC_0032032,NV,4,45.0,female,upper extremity,HAM_0000681,ISIC_2019,test
+ISIC_0032033,NV,4,50.0,female,,HAM_0005943,ISIC_2019,test
+ISIC_0032043,BKL,5,55.0,male,posterior torso,HAM_0005420,ISIC_2019,test
+ISIC_0032051,BKL,5,50.0,male,anterior torso,HAM_0001947,ISIC_2019,test
+ISIC_0032053,NV,4,50.0,male,lower extremity,HAM_0005945,ISIC_2019,test
+ISIC_0032060,NV,4,50.0,male,upper extremity,HAM_0005508,ISIC_2019,test
+ISIC_0032065,NV,4,40.0,female,anterior torso,HAM_0006924,ISIC_2019,test
+ISIC_0032076,VASC,7,85.0,male,lower extremity,HAM_0005155,ISIC_2019,test
+ISIC_0032077,NV,4,30.0,female,upper extremity,HAM_0004334,ISIC_2019,test
+ISIC_0032079,MEL,0,60.0,female,anterior torso,HAM_0005555,ISIC_2019,test
+ISIC_0032098,MEL,0,35.0,female,head/neck,HAM_0006739,ISIC_2019,test
+ISIC_0032117,NV,4,55.0,female,anterior torso,HAM_0006336,ISIC_2019,test
+ISIC_0032129,BKL,5,70.0,male,anterior torso,HAM_0007571,ISIC_2019,test
+ISIC_0032133,NV,4,30.0,male,,HAM_0007104,ISIC_2019,test
+ISIC_0032134,MEL,0,70.0,female,upper extremity,HAM_0002430,ISIC_2019,test
+ISIC_0032136,NV,4,45.0,female,posterior torso,HAM_0001458,ISIC_2019,test
+ISIC_0032144,NV,4,30.0,male,lower extremity,HAM_0007176,ISIC_2019,test
+ISIC_0032148,NV,4,55.0,male,anterior torso,HAM_0000521,ISIC_2019,test
+ISIC_0032149,MEL,0,50.0,male,head/neck,HAM_0001964,ISIC_2019,test
+ISIC_0032151,NV,4,40.0,male,posterior torso,HAM_0007553,ISIC_2019,test
+ISIC_0032170,BKL,5,0.0,female,posterior torso,HAM_0004543,ISIC_2019,test
+ISIC_0032184,NV,4,70.0,female,posterior torso,HAM_0004866,ISIC_2019,test
+ISIC_0032207,MEL,0,35.0,female,upper extremity,HAM_0000513,ISIC_2019,test
+ISIC_0032211,NV,4,45.0,female,head/neck,HAM_0000041,ISIC_2019,test
+ISIC_0032214,MEL,0,70.0,male,head/neck,HAM_0007454,ISIC_2019,test
+ISIC_0032217,NV,4,45.0,female,lower extremity,HAM_0006503,ISIC_2019,test
+ISIC_0032220,MEL,0,70.0,female,posterior torso,HAM_0003521,ISIC_2019,test
+ISIC_0032221,NV,4,20.0,male,posterior torso,HAM_0000102,ISIC_2019,test
+ISIC_0032237,NV,4,50.0,male,lower extremity,HAM_0003370,ISIC_2019,test
+ISIC_0032239,NV,4,50.0,female,,HAM_0004858,ISIC_2019,test
+ISIC_0032249,BKL,5,45.0,male,lower extremity,HAM_0005834,ISIC_2019,test
+ISIC_0032250,NV,4,45.0,male,posterior torso,HAM_0005875,ISIC_2019,test
+ISIC_0032254,NV,4,45.0,male,lower extremity,HAM_0001548,ISIC_2019,test
+ISIC_0032258,MEL,0,70.0,female,posterior torso,HAM_0003521,ISIC_2019,test
+ISIC_0032263,NV,4,40.0,male,lower extremity,HAM_0001290,ISIC_2019,test
+ISIC_0032265,MEL,0,50.0,male,anterior torso,HAM_0002714,ISIC_2019,test
+ISIC_0032289,NV,4,40.0,female,anterior torso,HAM_0001782,ISIC_2019,test
+ISIC_0032292,NV,4,70.0,female,lower extremity,HAM_0003685,ISIC_2019,test
+ISIC_0032295,NV,4,45.0,female,head/neck,HAM_0006106,ISIC_2019,test
+ISIC_0032296,NV,4,40.0,female,,HAM_0006151,ISIC_2019,test
+ISIC_0032297,NV,4,75.0,male,,HAM_0004730,ISIC_2019,test
+ISIC_0032306,BKL,5,55.0,male,head/neck,HAM_0001853,ISIC_2019,test
+ISIC_0032307,BCC,1,80.0,male,head/neck,HAM_0001301,ISIC_2019,test
+ISIC_0032336,NV,4,35.0,female,lower extremity,HAM_0002460,ISIC_2019,test
+ISIC_0032356,SCC,2,60.0,male,lower extremity,HAM_0000982,ISIC_2019,test
+ISIC_0032364,NV,4,55.0,male,upper extremity,HAM_0003677,ISIC_2019,test
+ISIC_0032373,BKL,5,70.0,female,anterior torso,HAM_0001493,ISIC_2019,test
+ISIC_0032374,NV,4,50.0,female,posterior torso,HAM_0001279,ISIC_2019,test
+ISIC_0032377,NV,4,55.0,female,lower extremity,HAM_0000196,ISIC_2019,test
+ISIC_0032379,NV,4,65.0,male,upper extremity,HAM_0005522,ISIC_2019,test
+ISIC_0032381,NV,4,55.0,male,lower extremity,HAM_0004904,ISIC_2019,test
+ISIC_0032388,NV,4,5.0,male,head/neck,HAM_0000378,ISIC_2019,test
+ISIC_0032396,MEL,0,55.0,male,anterior torso,HAM_0000876,ISIC_2019,test
+ISIC_0032413,NV,4,60.0,female,,HAM_0004723,ISIC_2019,test
+ISIC_0032419,NV,4,45.0,female,,HAM_0004879,ISIC_2019,test
+ISIC_0032429,BCC,1,75.0,male,lower extremity,HAM_0005973,ISIC_2019,test
+ISIC_0032432,NV,4,30.0,male,,HAM_0001937,ISIC_2019,test
+ISIC_0032438,NV,4,45.0,female,lower extremity,HAM_0007485,ISIC_2019,test
+ISIC_0032463,BKL,5,75.0,male,lower extremity,HAM_0003326,ISIC_2019,test
+ISIC_0032476,MEL,0,60.0,male,posterior torso,HAM_0001744,ISIC_2019,test
+ISIC_0032483,NV,4,45.0,female,,HAM_0004104,ISIC_2019,test
+ISIC_0032491,NV,4,70.0,male,lower extremity,HAM_0001513,ISIC_2019,test
+ISIC_0032494,NV,4,25.0,female,,HAM_0004226,ISIC_2019,test
+ISIC_0032515,NV,4,35.0,female,lower extremity,HAM_0007415,ISIC_2019,test
+ISIC_0032524,NV,4,55.0,male,posterior torso,HAM_0004411,ISIC_2019,test
+ISIC_0032536,BCC,1,45.0,male,anterior torso,HAM_0007471,ISIC_2019,test
+ISIC_0032541,NV,4,35.0,female,lower extremity,HAM_0007415,ISIC_2019,test
+ISIC_0032550,MEL,0,45.0,male,posterior torso,HAM_0000179,ISIC_2019,test
+ISIC_0032552,MEL,0,55.0,female,lower extremity,HAM_0001105,ISIC_2019,test
+ISIC_0032554,NV,4,85.0,male,,HAM_0005641,ISIC_2019,test
+ISIC_0032561,NV,4,55.0,male,lower extremity,HAM_0005194,ISIC_2019,test
+ISIC_0032563,NV,4,45.0,male,upper extremity,HAM_0004963,ISIC_2019,test
+ISIC_0032572,NV,4,45.0,female,,HAM_0003356,ISIC_2019,test
+ISIC_0032587,NV,4,15.0,female,lower extremity,HAM_0003288,ISIC_2019,test
+ISIC_0032592,MEL,0,80.0,male,lower extremity,HAM_0006923,ISIC_2019,test
+ISIC_0032593,NV,4,30.0,female,,HAM_0004118,ISIC_2019,test
+ISIC_0032612,NV,4,10.0,female,lower extremity,HAM_0000402,ISIC_2019,test
+ISIC_0032620,NV,4,30.0,male,anterior torso,HAM_0003106,ISIC_2019,test
+ISIC_0032622,MEL,0,65.0,female,lower extremity,HAM_0000002,ISIC_2019,test
+ISIC_0032636,BKL,5,85.0,male,posterior torso,HAM_0001772,ISIC_2019,test
+ISIC_0032648,NV,4,30.0,male,anterior torso,HAM_0003106,ISIC_2019,test
+ISIC_0032656,MEL,0,80.0,male,lower extremity,HAM_0006923,ISIC_2019,test
+ISIC_0032657,NV,4,25.0,male,lower extremity,HAM_0002431,ISIC_2019,test
+ISIC_0032658,NV,4,30.0,male,posterior torso,HAM_0005717,ISIC_2019,test
+ISIC_0032665,BKL,5,80.0,male,,HAM_0002928,ISIC_2019,test
+ISIC_0032668,NV,4,40.0,male,upper extremity,HAM_0006080,ISIC_2019,test
+ISIC_0032673,NV,4,55.0,male,anterior torso,HAM_0003441,ISIC_2019,test
+ISIC_0032681,BKL,5,70.0,male,head/neck,HAM_0000208,ISIC_2019,test
+ISIC_0032683,NV,4,40.0,female,posterior torso,HAM_0005383,ISIC_2019,test
+ISIC_0032694,BKL,5,70.0,male,head/neck,HAM_0000208,ISIC_2019,test
+ISIC_0032706,NV,4,70.0,male,,HAM_0000412,ISIC_2019,test
+ISIC_0032717,NV,4,60.0,male,,HAM_0005363,ISIC_2019,test
+ISIC_0032719,BKL,5,60.0,female,head/neck,HAM_0006673,ISIC_2019,test
+ISIC_0032720,NV,4,25.0,female,posterior torso,HAM_0006295,ISIC_2019,test
+ISIC_0032721,NV,4,20.0,male,posterior torso,HAM_0001916,ISIC_2019,test
+ISIC_0032739,NV,4,70.0,male,anterior torso,HAM_0001790,ISIC_2019,test
+ISIC_0032741,BCC,1,65.0,male,head/neck,HAM_0005478,ISIC_2019,test
+ISIC_0032744,NV,4,25.0,male,,HAM_0002607,ISIC_2019,test
+ISIC_0032747,NV,4,70.0,male,anterior torso,HAM_0001040,ISIC_2019,test
+ISIC_0032760,NV,4,25.0,female,,HAM_0004226,ISIC_2019,test
+ISIC_0032781,NV,4,70.0,male,anterior torso,HAM_0001040,ISIC_2019,test
+ISIC_0032785,NV,4,45.0,male,upper extremity,HAM_0004963,ISIC_2019,test
+ISIC_0032790,MEL,0,65.0,male,posterior torso,HAM_0004754,ISIC_2019,test
+ISIC_0032803,NV,4,35.0,male,head/neck,HAM_0005571,ISIC_2019,test
+ISIC_0032814,NV,4,,,,HAM_0001366,ISIC_2019,test
+ISIC_0032825,NV,4,35.0,male,head/neck,HAM_0005571,ISIC_2019,test
+ISIC_0032829,BKL,5,40.0,female,,HAM_0003845,ISIC_2019,test
+ISIC_0032835,BKL,5,85.0,male,,HAM_0004788,ISIC_2019,test
+ISIC_0032840,MEL,0,55.0,male,lower extremity,HAM_0003679,ISIC_2019,test
+ISIC_0032871,NV,4,60.0,female,upper extremity,HAM_0005374,ISIC_2019,test
+ISIC_0032874,NV,4,70.0,male,anterior torso,HAM_0001790,ISIC_2019,test
+ISIC_0032877,BKL,5,80.0,male,head/neck,HAM_0003770,ISIC_2019,test
+ISIC_0032891,NV,4,40.0,male,upper extremity,HAM_0006080,ISIC_2019,test
+ISIC_0032893,NV,4,40.0,female,posterior torso,HAM_0005383,ISIC_2019,test
+ISIC_0032896,NV,4,15.0,female,upper extremity,HAM_0004063,ISIC_2019,test
+ISIC_0032908,NV,4,35.0,female,anterior torso,HAM_0006666,ISIC_2019,test
+ISIC_0032910,NV,4,85.0,male,lower extremity,HAM_0006882,ISIC_2019,test
+ISIC_0032931,NV,4,70.0,male,,HAM_0002553,ISIC_2019,test
+ISIC_0032935,NV,4,30.0,male,posterior torso,HAM_0004016,ISIC_2019,test
+ISIC_0032941,DF,6,50.0,male,upper extremity,HAM_0001785,ISIC_2019,test
+ISIC_0032950,NV,4,50.0,female,anterior torso,HAM_0001097,ISIC_2019,test
+ISIC_0032957,NV,4,30.0,male,upper extremity,HAM_0004272,ISIC_2019,test
+ISIC_0032960,MEL,0,50.0,male,head/neck,HAM_0000169,ISIC_2019,test
+ISIC_0032965,MEL,0,45.0,female,upper extremity,HAM_0005483,ISIC_2019,test
+ISIC_0032967,BKL,5,50.0,male,posterior torso,HAM_0000754,ISIC_2019,test
+ISIC_0032976,MEL,0,80.0,female,head/neck,HAM_0006330,ISIC_2019,test
+ISIC_0033015,NV,4,35.0,male,head/neck,HAM_0006396,ISIC_2019,test
+ISIC_0033018,NV,4,35.0,female,lower extremity,HAM_0007415,ISIC_2019,test
+ISIC_0033027,MEL,0,70.0,male,head/neck,HAM_0001174,ISIC_2019,test
+ISIC_0033030,NV,4,25.0,male,lower extremity,HAM_0002431,ISIC_2019,test
+ISIC_0033039,NV,4,40.0,female,,HAM_0004190,ISIC_2019,test
+ISIC_0033071,NV,4,45.0,male,upper extremity,HAM_0004963,ISIC_2019,test
+ISIC_0033078,NV,4,40.0,female,lower extremity,HAM_0004854,ISIC_2019,test
+ISIC_0033086,NV,4,25.0,female,posterior torso,HAM_0006295,ISIC_2019,test
+ISIC_0033097,NV,4,45.0,male,upper extremity,HAM_0003993,ISIC_2019,test
+ISIC_0033105,NV,4,45.0,female,,HAM_0003356,ISIC_2019,test
+ISIC_0033117,MEL,0,45.0,female,upper extremity,HAM_0005483,ISIC_2019,test
+ISIC_0033130,BKL,5,80.0,male,,HAM_0002928,ISIC_2019,test
+ISIC_0033151,AK,3,65.0,female,head/neck,HAM_0004282,ISIC_2019,test
+ISIC_0033152,MEL,0,65.0,female,posterior torso,HAM_0001135,ISIC_2019,test
+ISIC_0033177,NV,4,25.0,female,posterior torso,HAM_0006295,ISIC_2019,test
+ISIC_0033198,MEL,0,65.0,male,posterior torso,HAM_0004754,ISIC_2019,test
+ISIC_0033199,BKL,5,60.0,female,head/neck,HAM_0006673,ISIC_2019,test
+ISIC_0033200,BKL,5,75.0,male,lower extremity,HAM_0004555,ISIC_2019,test
+ISIC_0033237,NV,4,70.0,male,anterior torso,HAM_0001040,ISIC_2019,test
+ISIC_0033243,NV,4,30.0,male,anterior torso,HAM_0003106,ISIC_2019,test
+ISIC_0033245,MEL,0,65.0,male,posterior torso,HAM_0004754,ISIC_2019,test
+ISIC_0033259,NV,4,35.0,female,,HAM_0003535,ISIC_2019,test
+ISIC_0033264,BKL,5,85.0,male,posterior torso,HAM_0004255,ISIC_2019,test
+ISIC_0033270,BKL,5,85.0,male,posterior torso,HAM_0001772,ISIC_2019,test
+ISIC_0033274,MEL,0,80.0,female,head/neck,HAM_0006330,ISIC_2019,test
+ISIC_0033293,NV,4,35.0,female,anterior torso,HAM_0001801,ISIC_2019,test
+ISIC_0033294,NV,4,25.0,male,lower extremity,HAM_0002431,ISIC_2019,test
+ISIC_0033301,BCC,1,65.0,male,head/neck,HAM_0005478,ISIC_2019,test
+ISIC_0033303,NV,4,35.0,female,palms/soles,HAM_0005740,ISIC_2019,test
+ISIC_0033327,NV,4,60.0,female,upper extremity,HAM_0005374,ISIC_2019,test
+ISIC_0033334,NV,4,30.0,male,upper extremity,HAM_0004272,ISIC_2019,test
+ISIC_0033337,MEL,0,50.0,male,posterior torso,HAM_0005581,ISIC_2019,test
+ISIC_0033347,NV,4,40.0,male,upper extremity,HAM_0006080,ISIC_2019,test
+ISIC_0033358,AK,3,65.0,female,head/neck,HAM_0004282,ISIC_2019,test
+ISIC_0033376,NV,4,55.0,male,posterior torso,HAM_0004411,ISIC_2019,test
+ISIC_0033380,NV,4,60.0,male,anterior torso,HAM_0000262,ISIC_2019,test
+ISIC_0033387,MEL,0,55.0,female,lower extremity,HAM_0001105,ISIC_2019,test
+ISIC_0033397,BKL,5,70.0,male,posterior torso,HAM_0001384,ISIC_2019,test
+ISIC_0033403,NV,4,35.0,female,,HAM_0003535,ISIC_2019,test
+ISIC_0033414,BKL,5,70.0,male,posterior torso,HAM_0001384,ISIC_2019,test
+ISIC_0033443,NV,4,30.0,female,,HAM_0004118,ISIC_2019,test
+ISIC_0033445,NV,4,70.0,male,,HAM_0000765,ISIC_2019,test
+ISIC_0033446,BKL,5,75.0,male,lower extremity,HAM_0004555,ISIC_2019,test
+ISIC_0033480,BKL,5,85.0,male,,HAM_0004788,ISIC_2019,test
+ISIC_0033481,NV,4,40.0,female,,HAM_0004198,ISIC_2019,test
+ISIC_0033483,BCC,1,45.0,male,anterior torso,HAM_0007471,ISIC_2019,test
+ISIC_0033507,BKL,5,75.0,male,lower extremity,HAM_0006281,ISIC_2019,test
+ISIC_0033509,BKL,5,70.0,male,head/neck,HAM_0000208,ISIC_2019,test
+ISIC_0033515,NV,4,,,,HAM_0002402,ISIC_2019,test
+ISIC_0033518,MEL,0,80.0,male,upper extremity,HAM_0002952,ISIC_2019,test
+ISIC_0033520,MEL,0,55.0,male,head/neck,HAM_0006462,ISIC_2019,test
+ISIC_0033523,BKL,5,80.0,male,head/neck,HAM_0003770,ISIC_2019,test
+ISIC_0033535,NV,4,,,,HAM_0003017,ISIC_2019,test
+ISIC_0033537,NV,4,20.0,male,posterior torso,HAM_0001916,ISIC_2019,test
+ISIC_0033558,NV,4,35.0,female,palms/soles,HAM_0005740,ISIC_2019,test
+ISIC_0033570,MEL,0,55.0,male,lower extremity,HAM_0003679,ISIC_2019,test
+ISIC_0033590,NV,4,35.0,female,palms/soles,HAM_0005740,ISIC_2019,test
+ISIC_0033592,BKL,5,50.0,male,upper extremity,HAM_0003743,ISIC_2019,test
+ISIC_0033594,MEL,0,50.0,male,posterior torso,HAM_0005581,ISIC_2019,test
+ISIC_0033597,NV,4,,,,HAM_0005439,ISIC_2019,test
+ISIC_0033601,BKL,5,40.0,female,,HAM_0003845,ISIC_2019,test
+ISIC_0033626,DF,6,35.0,female,lower extremity,HAM_0006371,ISIC_2019,test
+ISIC_0033640,NV,4,65.0,male,,HAM_0002386,ISIC_2019,test
+ISIC_0033646,BKL,5,50.0,male,upper extremity,HAM_0003743,ISIC_2019,test
+ISIC_0033648,NV,4,35.0,male,head/neck,HAM_0005571,ISIC_2019,test
+ISIC_0033652,NV,4,60.0,male,,HAM_0005363,ISIC_2019,test
+ISIC_0033656,NV,4,25.0,male,,HAM_0002604,ISIC_2019,test
+ISIC_0033671,NV,4,30.0,male,anterior torso,HAM_0007562,ISIC_2019,test
+ISIC_0033684,NV,4,55.0,male,anterior torso,HAM_0003441,ISIC_2019,test
+ISIC_0033700,MEL,0,45.0,male,posterior torso,HAM_0000179,ISIC_2019,test
+ISIC_0033706,NV,4,45.0,male,upper extremity,HAM_0003993,ISIC_2019,test
+ISIC_0033708,MEL,0,50.0,male,head/neck,HAM_0000169,ISIC_2019,test
+ISIC_0033711,NV,4,30.0,male,anterior torso,HAM_0007562,ISIC_2019,test
+ISIC_0033727,NV,4,35.0,female,anterior torso,HAM_0002206,ISIC_2019,test
+ISIC_0033777,NV,4,40.0,female,lower extremity,HAM_0004854,ISIC_2019,test
+ISIC_0033780,DF,6,35.0,female,lower extremity,HAM_0006371,ISIC_2019,test
+ISIC_0033791,BKL,5,75.0,male,lower extremity,HAM_0006281,ISIC_2019,test
+ISIC_0033796,NV,4,55.0,male,posterior torso,HAM_0004411,ISIC_2019,test
+ISIC_0033808,DF,6,45.0,male,anterior torso,HAM_0003081,ISIC_2019,test
+ISIC_0033811,AK,3,65.0,female,head/neck,HAM_0004282,ISIC_2019,test
+ISIC_0033814,MEL,0,70.0,male,head/neck,HAM_0002086,ISIC_2019,test
+ISIC_0033820,MEL,0,70.0,male,head/neck,HAM_0002086,ISIC_2019,test
+ISIC_0033824,NV,4,15.0,female,lower extremity,HAM_0003288,ISIC_2019,test
+ISIC_0033829,BKL,5,,,,HAM_0006074,ISIC_2019,test
+ISIC_0033830,NV,4,15.0,female,lower extremity,HAM_0003288,ISIC_2019,test
+ISIC_0033832,NV,4,40.0,female,posterior torso,HAM_0005383,ISIC_2019,test
+ISIC_0033837,NV,4,10.0,female,lower extremity,HAM_0000402,ISIC_2019,test
+ISIC_0033839,NV,4,55.0,male,lower extremity,HAM_0005194,ISIC_2019,test
+ISIC_0033843,MEL,0,80.0,male,upper extremity,HAM_0002952,ISIC_2019,test
+ISIC_0033847,DF,6,45.0,male,anterior torso,HAM_0003081,ISIC_2019,test
+ISIC_0033848,MEL,0,65.0,female,lower extremity,HAM_0000002,ISIC_2019,test
+ISIC_0033855,BKL,5,80.0,female,posterior torso,HAM_0006157,ISIC_2019,test
+ISIC_0033860,DF,6,45.0,male,anterior torso,HAM_0003081,ISIC_2019,test
+ISIC_0033899,BKL,5,50.0,male,upper extremity,HAM_0003743,ISIC_2019,test
+ISIC_0033909,NV,4,35.0,female,anterior torso,HAM_0001801,ISIC_2019,test
+ISIC_0033916,NV,4,85.0,male,,HAM_0005641,ISIC_2019,test
+ISIC_0033919,NV,4,65.0,male,,HAM_0002386,ISIC_2019,test
+ISIC_0033927,NV,4,65.0,male,,HAM_0002386,ISIC_2019,test
+ISIC_0033928,NV,4,35.0,male,head/neck,HAM_0006396,ISIC_2019,test
+ISIC_0033935,NV,4,30.0,female,,HAM_0004118,ISIC_2019,test
+ISIC_0033944,NV,4,60.0,male,,HAM_0005363,ISIC_2019,test
+ISIC_0033952,BKL,5,85.0,male,posterior torso,HAM_0000516,ISIC_2019,test
+ISIC_0033960,NV,4,35.0,female,,HAM_0003535,ISIC_2019,test
+ISIC_0033982,NV,4,,,,HAM_0006643,ISIC_2019,test
+ISIC_0034000,MEL,0,75.0,male,posterior torso,HAM_0001793,ISIC_2019,test
+ISIC_0034014,NV,4,45.0,male,upper extremity,HAM_0003993,ISIC_2019,test
+ISIC_0034017,NV,4,50.0,female,head/neck,HAM_0000067,ISIC_2019,test
+ISIC_0034019,NV,4,,,,HAM_0000627,ISIC_2019,test
+ISIC_0034020,NV,4,35.0,female,anterior torso,HAM_0002206,ISIC_2019,test
+ISIC_0034026,BCC,1,80.0,female,head/neck,HAM_0006586,ISIC_2019,test
+ISIC_0034028,MEL,0,55.0,male,head/neck,HAM_0006462,ISIC_2019,test
+ISIC_0034039,NV,4,10.0,female,lower extremity,HAM_0000402,ISIC_2019,test
+ISIC_0034040,BKL,5,40.0,male,,HAM_0003808,ISIC_2019,test
+ISIC_0034043,NV,4,75.0,female,lower extremity,HAM_0006625,ISIC_2019,test
+ISIC_0034046,MEL,0,45.0,male,posterior torso,HAM_0000179,ISIC_2019,test
+ISIC_0034047,BCC,1,70.0,male,head/neck,HAM_0002559,ISIC_2019,test
+ISIC_0034049,MEL,0,70.0,male,posterior torso,HAM_0007589,ISIC_2019,test
+ISIC_0034055,NV,4,40.0,female,lower extremity,HAM_0004854,ISIC_2019,test
+ISIC_0034069,NV,4,55.0,male,anterior torso,HAM_0003441,ISIC_2019,test
+ISIC_0034079,NV,4,60.0,female,upper extremity,HAM_0005374,ISIC_2019,test
+ISIC_0034082,NV,4,40.0,female,,HAM_0004211,ISIC_2019,test
+ISIC_0034088,NV,4,35.0,female,anterior torso,HAM_0006666,ISIC_2019,test
+ISIC_0034113,BKL,5,70.0,male,posterior torso,HAM_0001384,ISIC_2019,test
+ISIC_0034123,BCC,1,80.0,female,head/neck,HAM_0006586,ISIC_2019,test
+ISIC_0034128,NV,4,25.0,female,,HAM_0004226,ISIC_2019,test
+ISIC_0034135,DF,6,35.0,female,lower extremity,HAM_0006371,ISIC_2019,test
+ISIC_0034151,BKL,5,60.0,male,,HAM_0006238,ISIC_2019,test
+ISIC_0034153,NV,4,50.0,female,head/neck,HAM_0000067,ISIC_2019,test
+ISIC_0034156,NV,4,50.0,female,anterior torso,HAM_0001097,ISIC_2019,test
+ISIC_0034166,NV,4,15.0,female,upper extremity,HAM_0004063,ISIC_2019,test
+ISIC_0034169,DF,6,50.0,male,upper extremity,HAM_0001785,ISIC_2019,test
+ISIC_0034175,BKL,5,80.0,male,head/neck,HAM_0003770,ISIC_2019,test
+ISIC_0034187,NV,4,15.0,male,posterior torso,HAM_0002476,ISIC_2019,test
+ISIC_0034213,NV,4,55.0,male,lower extremity,HAM_0005194,ISIC_2019,test
+ISIC_0034242,MEL,0,45.0,female,upper extremity,HAM_0005483,ISIC_2019,test
+ISIC_0034246,MEL,0,65.0,female,lower extremity,HAM_0000002,ISIC_2019,test
+ISIC_0034252,BKL,5,,,,HAM_0006074,ISIC_2019,test
+ISIC_0034259,BKL,5,75.0,male,lower extremity,HAM_0004555,ISIC_2019,test
+ISIC_0034265,NV,4,70.0,male,,HAM_0005122,ISIC_2019,test
+ISIC_0034268,NV,4,35.0,female,anterior torso,HAM_0006666,ISIC_2019,test
+ISIC_0034271,NV,4,35.0,female,posterior torso,HAM_0000443,ISIC_2019,test
+ISIC_0034283,BKL,5,,,,HAM_0007281,ISIC_2019,test
+ISIC_0034308,NV,4,30.0,male,upper extremity,HAM_0004272,ISIC_2019,test
+ISIC_0034313,MEL,0,55.0,male,lower extremity,HAM_0003679,ISIC_2019,test
+ISIC_0034315,BKL,5,50.0,male,posterior torso,HAM_0000754,ISIC_2019,test
+ISIC_0053478,AK,3,70.0,male,upper extremity,BCN_0002140,ISIC_2019,test
+ISIC_0053482,NV,4,30.0,female,lower extremity,BCN_0005484,ISIC_2019,test
+ISIC_0053483,BCC,1,75.0,male,anterior torso,BCN_0000044,ISIC_2019,test
+ISIC_0053504,BCC,1,85.0,female,lower extremity,BCN_0001106,ISIC_2019,test
+ISIC_0053539,NV,4,35.0,female,anterior torso,BCN_0001626,ISIC_2019,test
+ISIC_0053540,NV,4,40.0,female,lower extremity,BCN_0005100,ISIC_2019,test
+ISIC_0053543,BCC,1,55.0,male,anterior torso,BCN_0000063,ISIC_2019,test
+ISIC_0053556,NV,4,75.0,male,anterior torso,BCN_0004165,ISIC_2019,test
+ISIC_0053562,BKL,5,85.0,female,head/neck,BCN_0001679,ISIC_2019,test
+ISIC_0053569,BKL,5,50.0,male,anterior torso,BCN_0000480,ISIC_2019,test
+ISIC_0053582,MEL,0,55.0,male,upper extremity,BCN_0005503,ISIC_2019,test
+ISIC_0053611,MEL,0,45.0,male,upper extremity,BCN_0001603,ISIC_2019,test
+ISIC_0053615,MEL,0,80.0,female,palms/soles,BCN_0004580,ISIC_2019,test
+ISIC_0053657,AK,3,70.0,female,head/neck,BCN_0004865,ISIC_2019,test
+ISIC_0053678,BCC,1,80.0,male,lower extremity,BCN_0004923,ISIC_2019,test
+ISIC_0053700,MEL,0,45.0,female,anterior torso,BCN_0000229,ISIC_2019,test
+ISIC_0053718,NV,4,45.0,male,anterior torso,BCN_0001370,ISIC_2019,test
+ISIC_0053738,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0053760,NV,4,50.0,male,anterior torso,BCN_0002085,ISIC_2019,test
+ISIC_0053765,MEL,0,45.0,male,anterior torso,BCN_0003796,ISIC_2019,test
+ISIC_0053803,NV,4,45.0,female,upper extremity,BCN_0003359,ISIC_2019,test
+ISIC_0053809,BCC,1,35.0,male,anterior torso,BCN_0001465,ISIC_2019,test
+ISIC_0053813,BCC,1,,,head/neck,BCN_0003393,ISIC_2019,test
+ISIC_0053828,MEL,0,75.0,female,anterior torso,BCN_0003725,ISIC_2019,test
+ISIC_0053839,MEL,0,85.0,female,head/neck,BCN_0000846,ISIC_2019,test
+ISIC_0053865,BKL,5,70.0,female,head/neck,BCN_0004111,ISIC_2019,test
+ISIC_0053876,BCC,1,50.0,male,upper extremity,BCN_0000985,ISIC_2019,test
+ISIC_0053890,NV,4,30.0,female,anterior torso,BCN_0000267,ISIC_2019,test
+ISIC_0053922,NV,4,30.0,female,anterior torso,BCN_0000683,ISIC_2019,test
+ISIC_0053950,AK,3,70.0,female,head/neck,BCN_0000079,ISIC_2019,test
+ISIC_0053982,NV,4,45.0,male,anterior torso,BCN_0000645,ISIC_2019,test
+ISIC_0054019,BKL,5,85.0,male,head/neck,BCN_0003183,ISIC_2019,test
+ISIC_0054056,NV,4,50.0,male,lower extremity,BCN_0000925,ISIC_2019,test
+ISIC_0054061,MEL,0,80.0,female,palms/soles,BCN_0004580,ISIC_2019,test
+ISIC_0054089,MEL,0,45.0,male,anterior torso,BCN_0005268,ISIC_2019,test
+ISIC_0054110,MEL,0,65.0,male,anterior torso,BCN_0000048,ISIC_2019,test
+ISIC_0054111,SCC,2,80.0,male,head/neck,BCN_0005316,ISIC_2019,test
+ISIC_0054118,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0054138,MEL,0,70.0,female,anterior torso,BCN_0002675,ISIC_2019,test
+ISIC_0054151,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0054168,NV,4,75.0,male,anterior torso,BCN_0004165,ISIC_2019,test
+ISIC_0054170,BCC,1,40.0,female,anterior torso,BCN_0000272,ISIC_2019,test
+ISIC_0054192,NV,4,25.0,female,anterior torso,BCN_0000683,ISIC_2019,test
+ISIC_0054193,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0054209,AK,3,55.0,male,anterior torso,BCN_0004832,ISIC_2019,test
+ISIC_0054211,NV,4,65.0,male,anterior torso,BCN_0001474,ISIC_2019,test
+ISIC_0054265,SCC,2,75.0,female,lower extremity,BCN_0004265,ISIC_2019,test
+ISIC_0054280,NV,4,20.0,male,head/neck,BCN_0000390,ISIC_2019,test
+ISIC_0054332,MEL,0,55.0,female,head/neck,BCN_0001426,ISIC_2019,test
+ISIC_0054340,BCC,1,40.0,male,head/neck,BCN_0002590,ISIC_2019,test
+ISIC_0054341,MEL,0,55.0,male,upper extremity,BCN_0005503,ISIC_2019,test
+ISIC_0054342,SCC,2,55.0,male,head/neck,BCN_0002993,ISIC_2019,test
+ISIC_0054344,BCC,1,65.0,male,head/neck,BCN_0002161,ISIC_2019,test
+ISIC_0054347,BCC,1,80.0,female,lower extremity,BCN_0000083,ISIC_2019,test
+ISIC_0054355,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0054357,NV,4,15.0,male,lower extremity,BCN_0004789,ISIC_2019,test
+ISIC_0054385,MEL,0,85.0,female,head/neck,BCN_0000846,ISIC_2019,test
+ISIC_0054394,SCC,2,80.0,male,head/neck,BCN_0005316,ISIC_2019,test
+ISIC_0054395,MEL,0,85.0,female,head/neck,BCN_0000846,ISIC_2019,test
+ISIC_0054403,NV,4,50.0,male,anterior torso,BCN_0001653,ISIC_2019,test
+ISIC_0054414,NV,4,55.0,male,oral/genital,BCN_0002721,ISIC_2019,test
+ISIC_0054477,BCC,1,80.0,male,head/neck,BCN_0000737,ISIC_2019,test
+ISIC_0054539,BCC,1,85.0,female,anterior torso,BCN_0000933,ISIC_2019,test
+ISIC_0054554,NV,4,30.0,male,upper extremity,BCN_0000159,ISIC_2019,test
+ISIC_0054581,NV,4,45.0,male,anterior torso,BCN_0001130,ISIC_2019,test
+ISIC_0054582,NV,4,40.0,female,lower extremity,BCN_0005100,ISIC_2019,test
+ISIC_0054588,NV,4,40.0,female,lower extremity,BCN_0005100,ISIC_2019,test
+ISIC_0054595,BCC,1,65.0,male,head/neck,BCN_0000617,ISIC_2019,test
+ISIC_0054625,MEL,0,65.0,female,anterior torso,BCN_0002493,ISIC_2019,test
+ISIC_0054626,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0054676,NV,4,25.0,male,head/neck,BCN_0001914,ISIC_2019,test
+ISIC_0054683,NV,4,0.0,female,palms/soles,BCN_0002581,ISIC_2019,test
+ISIC_0054687,AK,3,75.0,female,anterior torso,BCN_0003197,ISIC_2019,test
+ISIC_0054691,MEL,0,75.0,male,anterior torso,BCN_0001883,ISIC_2019,test
+ISIC_0054708,BKL,5,60.0,male,anterior torso,BCN_0002521,ISIC_2019,test
+ISIC_0054724,BKL,5,70.0,male,anterior torso,BCN_0005454,ISIC_2019,test
+ISIC_0054767,MEL,0,85.0,male,anterior torso,BCN_0004264,ISIC_2019,test
+ISIC_0054773,BCC,1,75.0,male,head/neck,BCN_0005633,ISIC_2019,test
+ISIC_0054776,BCC,1,40.0,male,anterior torso,BCN_0004973,ISIC_2019,test
+ISIC_0054780,BKL,5,30.0,female,lower extremity,BCN_0004982,ISIC_2019,test
+ISIC_0054796,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0054826,NV,4,45.0,female,anterior torso,BCN_0003613,ISIC_2019,test
+ISIC_0054836,BCC,1,60.0,female,lower extremity,BCN_0005554,ISIC_2019,test
+ISIC_0054838,NV,4,45.0,female,lower extremity,BCN_0000447,ISIC_2019,test
+ISIC_0054840,BKL,5,85.0,male,lower extremity,BCN_0000722,ISIC_2019,test
+ISIC_0054867,NV,4,35.0,female,anterior torso,BCN_0003365,ISIC_2019,test
+ISIC_0054889,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0054914,MEL,0,65.0,female,anterior torso,BCN_0002493,ISIC_2019,test
+ISIC_0054923,NV,4,50.0,female,anterior torso,BCN_0001773,ISIC_2019,test
+ISIC_0054925,NV,4,35.0,male,lower extremity,BCN_0002767,ISIC_2019,test
+ISIC_0054932,MEL,0,75.0,male,anterior torso,BCN_0002762,ISIC_2019,test
+ISIC_0054941,MEL,0,70.0,male,anterior torso,BCN_0000627,ISIC_2019,test
+ISIC_0054956,NV,4,65.0,male,anterior torso,BCN_0005573,ISIC_2019,test
+ISIC_0054965,BKL,5,40.0,male,anterior torso,BCN_0003706,ISIC_2019,test
+ISIC_0054973,MEL,0,80.0,female,anterior torso,BCN_0003725,ISIC_2019,test
+ISIC_0054979,MEL,0,60.0,female,head/neck,BCN_0002268,ISIC_2019,test
+ISIC_0055000,BKL,5,85.0,female,head/neck,BCN_0001885,ISIC_2019,test
+ISIC_0055036,BKL,5,70.0,female,head/neck,BCN_0004111,ISIC_2019,test
+ISIC_0055038,BCC,1,60.0,female,lower extremity,BCN_0005554,ISIC_2019,test
+ISIC_0055051,MEL,0,60.0,male,head/neck,BCN_0000809,ISIC_2019,test
+ISIC_0055053,NV,4,65.0,male,lower extremity,BCN_0001716,ISIC_2019,test
+ISIC_0055058,BCC,1,50.0,female,anterior torso,BCN_0004332,ISIC_2019,test
+ISIC_0055061,NV,4,30.0,female,lower extremity,BCN_0005484,ISIC_2019,test
+ISIC_0055098,BCC,1,55.0,male,anterior torso,BCN_0003929,ISIC_2019,test
+ISIC_0055116,SCC,2,75.0,female,lower extremity,BCN_0003324,ISIC_2019,test
+ISIC_0055146,BKL,5,60.0,male,,BCN_0000115,ISIC_2019,test
+ISIC_0055155,NV,4,40.0,female,anterior torso,BCN_0005307,ISIC_2019,test
+ISIC_0055156,MEL,0,85.0,male,upper extremity,BCN_0004004,ISIC_2019,test
+ISIC_0055166,BKL,5,75.0,female,anterior torso,BCN_0002982,ISIC_2019,test
+ISIC_0055198,NV,4,35.0,male,head/neck,BCN_0001576,ISIC_2019,test
+ISIC_0055206,BCC,1,85.0,female,head/neck,BCN_0003925,ISIC_2019,test
+ISIC_0055221,BCC,1,65.0,male,head/neck,BCN_0002761,ISIC_2019,test
+ISIC_0055226,MEL,0,80.0,female,palms/soles,BCN_0005585,ISIC_2019,test
+ISIC_0055243,BCC,1,75.0,male,head/neck,BCN_0005633,ISIC_2019,test
+ISIC_0055248,NV,4,50.0,female,anterior torso,BCN_0001773,ISIC_2019,test
+ISIC_0055256,BKL,5,70.0,female,head/neck,BCN_0004111,ISIC_2019,test
+ISIC_0055291,BCC,1,60.0,female,lower extremity,BCN_0005554,ISIC_2019,test
+ISIC_0055294,NV,4,70.0,female,anterior torso,BCN_0004012,ISIC_2019,test
+ISIC_0055314,MEL,0,60.0,male,lower extremity,BCN_0001365,ISIC_2019,test
+ISIC_0055351,BCC,1,70.0,male,anterior torso,BCN_0003883,ISIC_2019,test
+ISIC_0055385,NV,4,60.0,male,head/neck,BCN_0003299,ISIC_2019,test
+ISIC_0055397,BCC,1,80.0,male,lower extremity,BCN_0001556,ISIC_2019,test
+ISIC_0055409,BCC,1,55.0,male,anterior torso,BCN_0000063,ISIC_2019,test
+ISIC_0055438,MEL,0,80.0,female,anterior torso,BCN_0003725,ISIC_2019,test
+ISIC_0055442,NV,4,55.0,female,anterior torso,BCN_0001847,ISIC_2019,test
+ISIC_0055449,SCC,2,85.0,male,lower extremity,BCN_0003720,ISIC_2019,test
+ISIC_0055460,MEL,0,70.0,male,anterior torso,BCN_0000627,ISIC_2019,test
+ISIC_0055462,MEL,0,70.0,female,anterior torso,BCN_0002675,ISIC_2019,test
+ISIC_0055465,MEL,0,85.0,male,head/neck,BCN_0003667,ISIC_2019,test
+ISIC_0055492,MEL,0,75.0,male,head/neck,BCN_0003671,ISIC_2019,test
+ISIC_0055497,BCC,1,40.0,female,head/neck,BCN_0005343,ISIC_2019,test
+ISIC_0055511,MEL,0,85.0,female,anterior torso,BCN_0002775,ISIC_2019,test
+ISIC_0055520,NV,4,50.0,male,anterior torso,BCN_0002082,ISIC_2019,test
+ISIC_0055553,NV,4,40.0,male,anterior torso,BCN_0000954,ISIC_2019,test
+ISIC_0055569,BKL,5,70.0,female,head/neck,BCN_0004111,ISIC_2019,test
+ISIC_0055600,BCC,1,70.0,female,head/neck,BCN_0001281,ISIC_2019,test
+ISIC_0055606,BCC,1,45.0,female,anterior torso,BCN_0003199,ISIC_2019,test
+ISIC_0055608,NV,4,45.0,male,anterior torso,BCN_0000645,ISIC_2019,test
+ISIC_0055636,BKL,5,30.0,male,head/neck,BCN_0001764,ISIC_2019,test
+ISIC_0055671,BCC,1,75.0,male,upper extremity,BCN_0004994,ISIC_2019,test
+ISIC_0055677,BCC,1,55.0,male,anterior torso,BCN_0005672,ISIC_2019,test
+ISIC_0055702,NV,4,25.0,female,anterior torso,BCN_0005299,ISIC_2019,test
+ISIC_0055707,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0055723,NV,4,45.0,male,anterior torso,BCN_0002202,ISIC_2019,test
+ISIC_0055745,NV,4,40.0,female,lower extremity,BCN_0002847,ISIC_2019,test
+ISIC_0055826,NV,4,65.0,male,lower extremity,BCN_0002184,ISIC_2019,test
+ISIC_0055859,MEL,0,60.0,male,lower extremity,BCN_0001365,ISIC_2019,test
+ISIC_0055887,MEL,0,45.0,female,anterior torso,BCN_0002543,ISIC_2019,test
+ISIC_0055906,NV,4,,,anterior torso,BCN_0003475,ISIC_2019,test
+ISIC_0055945,NV,4,45.0,male,lower extremity,BCN_0001645,ISIC_2019,test
+ISIC_0055950,BCC,1,60.0,female,lower extremity,BCN_0004834,ISIC_2019,test
+ISIC_0055970,NV,4,55.0,female,upper extremity,BCN_0004157,ISIC_2019,test
+ISIC_0055982,SCC,2,85.0,male,lower extremity,BCN_0003720,ISIC_2019,test
+ISIC_0055988,BKL,5,65.0,female,upper extremity,BCN_0003426,ISIC_2019,test
+ISIC_0056008,NV,4,50.0,female,anterior torso,BCN_0000561,ISIC_2019,test
+ISIC_0056024,BCC,1,60.0,male,lower extremity,BCN_0000015,ISIC_2019,test
+ISIC_0056026,NV,4,50.0,female,anterior torso,BCN_0001773,ISIC_2019,test
+ISIC_0056035,NV,4,35.0,female,lower extremity,BCN_0000208,ISIC_2019,test
+ISIC_0056041,MEL,0,35.0,female,anterior torso,BCN_0005581,ISIC_2019,test
+ISIC_0056064,NV,4,45.0,female,anterior torso,BCN_0001244,ISIC_2019,test
+ISIC_0056073,AK,3,65.0,female,lower extremity,BCN_0003544,ISIC_2019,test
+ISIC_0056129,NV,4,65.0,male,anterior torso,BCN_0000603,ISIC_2019,test
+ISIC_0056135,NV,4,40.0,female,upper extremity,BCN_0003554,ISIC_2019,test
+ISIC_0056149,BKL,5,70.0,male,anterior torso,BCN_0002114,ISIC_2019,test
+ISIC_0056150,SCC,2,55.0,male,head/neck,BCN_0002993,ISIC_2019,test
+ISIC_0056188,NV,4,30.0,female,anterior torso,BCN_0003168,ISIC_2019,test
+ISIC_0056202,MEL,0,70.0,male,anterior torso,BCN_0000627,ISIC_2019,test
+ISIC_0056266,NV,4,40.0,female,upper extremity,BCN_0003554,ISIC_2019,test
+ISIC_0056276,NV,4,45.0,male,anterior torso,BCN_0000645,ISIC_2019,test
+ISIC_0056288,NV,4,35.0,male,anterior torso,BCN_0002807,ISIC_2019,test
+ISIC_0056291,BCC,1,50.0,female,lower extremity,BCN_0003460,ISIC_2019,test
+ISIC_0056329,BKL,5,85.0,male,head/neck,BCN_0003183,ISIC_2019,test
+ISIC_0056364,MEL,0,35.0,female,anterior torso,BCN_0005581,ISIC_2019,test
+ISIC_0056421,AK,3,70.0,female,head/neck,BCN_0000079,ISIC_2019,test
+ISIC_0056428,MEL,0,70.0,male,anterior torso,BCN_0000627,ISIC_2019,test
+ISIC_0056440,MEL,0,70.0,female,anterior torso,BCN_0002675,ISIC_2019,test
+ISIC_0056441,NV,4,45.0,male,anterior torso,BCN_0002370,ISIC_2019,test
+ISIC_0056456,BKL,5,80.0,female,head/neck,BCN_0000309,ISIC_2019,test
+ISIC_0056472,NV,4,50.0,female,,BCN_0002642,ISIC_2019,test
+ISIC_0056486,BCC,1,55.0,male,anterior torso,BCN_0002437,ISIC_2019,test
+ISIC_0056493,SCC,2,50.0,female,lower extremity,BCN_0002552,ISIC_2019,test
+ISIC_0056506,NV,4,45.0,female,anterior torso,BCN_0004069,ISIC_2019,test
+ISIC_0056516,BCC,1,65.0,male,anterior torso,BCN_0005260,ISIC_2019,test
+ISIC_0056523,BKL,5,70.0,female,head/neck,BCN_0004111,ISIC_2019,test
+ISIC_0056529,AK,3,70.0,male,upper extremity,BCN_0002140,ISIC_2019,test
+ISIC_0056544,NV,4,70.0,female,head/neck,BCN_0001315,ISIC_2019,test
+ISIC_0056549,NV,4,50.0,male,anterior torso,BCN_0001653,ISIC_2019,test
+ISIC_0056563,BCC,1,45.0,male,anterior torso,BCN_0000612,ISIC_2019,test
+ISIC_0056565,NV,4,30.0,female,lower extremity,BCN_0005484,ISIC_2019,test
+ISIC_0056577,NV,4,40.0,female,anterior torso,BCN_0003276,ISIC_2019,test
+ISIC_0056578,NV,4,45.0,male,anterior torso,BCN_0002202,ISIC_2019,test
+ISIC_0056601,MEL,0,75.0,male,anterior torso,BCN_0005390,ISIC_2019,test
+ISIC_0056613,AK,3,60.0,female,head/neck,BCN_0001718,ISIC_2019,test
+ISIC_0056617,NV,4,25.0,female,anterior torso,BCN_0005299,ISIC_2019,test
+ISIC_0056638,MEL,0,55.0,female,head/neck,BCN_0001426,ISIC_2019,test
+ISIC_0056648,NV,4,15.0,male,anterior torso,BCN_0003114,ISIC_2019,test
+ISIC_0056650,BKL,5,75.0,female,head/neck,BCN_0001982,ISIC_2019,test
+ISIC_0056673,NV,4,75.0,male,lower extremity,BCN_0003470,ISIC_2019,test
+ISIC_0056677,MEL,0,70.0,male,anterior torso,BCN_0000627,ISIC_2019,test
+ISIC_0056681,BCC,1,85.0,female,anterior torso,BCN_0002520,ISIC_2019,test
+ISIC_0056691,BCC,1,80.0,female,anterior torso,BCN_0001599,ISIC_2019,test
+ISIC_0056723,MEL,0,85.0,female,head/neck,BCN_0000846,ISIC_2019,test
+ISIC_0056724,AK,3,70.0,male,upper extremity,BCN_0002140,ISIC_2019,test
+ISIC_0056743,NV,4,45.0,female,anterior torso,BCN_0003613,ISIC_2019,test
+ISIC_0056750,MEL,0,60.0,male,head/neck,BCN_0000809,ISIC_2019,test
+ISIC_0056756,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0056759,BKL,5,45.0,female,anterior torso,BCN_0001429,ISIC_2019,test
+ISIC_0056778,NV,4,50.0,male,anterior torso,BCN_0001469,ISIC_2019,test
+ISIC_0056782,NV,4,65.0,male,anterior torso,BCN_0000603,ISIC_2019,test
+ISIC_0056788,MEL,0,55.0,male,upper extremity,BCN_0005503,ISIC_2019,test
+ISIC_0056806,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0056821,SCC,2,70.0,female,anterior torso,BCN_0001200,ISIC_2019,test
+ISIC_0056845,NV,4,60.0,male,anterior torso,BCN_0004408,ISIC_2019,test
+ISIC_0056860,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0056870,BCC,1,75.0,female,head/neck,BCN_0004936,ISIC_2019,test
+ISIC_0056878,NV,4,50.0,female,anterior torso,BCN_0001925,ISIC_2019,test
+ISIC_0056923,NV,4,40.0,female,anterior torso,BCN_0003718,ISIC_2019,test
+ISIC_0056927,SCC,2,50.0,female,lower extremity,BCN_0002552,ISIC_2019,test
+ISIC_0056945,NV,4,45.0,male,anterior torso,BCN_0002440,ISIC_2019,test
+ISIC_0056951,BCC,1,55.0,female,anterior torso,BCN_0001970,ISIC_2019,test
+ISIC_0056963,BCC,1,75.0,male,head/neck,BCN_0005633,ISIC_2019,test
+ISIC_0056965,BCC,1,85.0,female,lower extremity,BCN_0001106,ISIC_2019,test
+ISIC_0056968,NV,4,45.0,male,upper extremity,BCN_0004484,ISIC_2019,test
+ISIC_0056974,MEL,0,80.0,female,palms/soles,BCN_0005585,ISIC_2019,test
+ISIC_0056980,NV,4,45.0,female,anterior torso,BCN_0001244,ISIC_2019,test
+ISIC_0056988,MEL,0,65.0,female,anterior torso,BCN_0002809,ISIC_2019,test
+ISIC_0056996,DF,6,40.0,female,lower extremity,BCN_0001869,ISIC_2019,test
+ISIC_0057032,MEL,0,80.0,female,anterior torso,BCN_0003725,ISIC_2019,test
+ISIC_0057047,NV,4,50.0,male,lower extremity,BCN_0000442,ISIC_2019,test
+ISIC_0057048,MEL,0,80.0,female,palms/soles,BCN_0004580,ISIC_2019,test
+ISIC_0057051,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0057052,AK,3,70.0,female,head/neck,BCN_0004865,ISIC_2019,test
+ISIC_0057057,BCC,1,70.0,male,anterior torso,BCN_0003883,ISIC_2019,test
+ISIC_0057063,BKL,5,70.0,female,head/neck,BCN_0004111,ISIC_2019,test
+ISIC_0057076,NV,4,20.0,male,head/neck,BCN_0000390,ISIC_2019,test
+ISIC_0057077,AK,3,60.0,male,head/neck,BCN_0004266,ISIC_2019,test
+ISIC_0057094,NV,4,50.0,male,anterior torso,BCN_0001469,ISIC_2019,test
+ISIC_0057111,BCC,1,85.0,female,lower extremity,BCN_0001106,ISIC_2019,test
+ISIC_0057112,BCC,1,45.0,female,anterior torso,BCN_0000744,ISIC_2019,test
+ISIC_0057131,SCC,2,85.0,male,lower extremity,BCN_0003720,ISIC_2019,test
+ISIC_0057135,AK,3,60.0,male,head/neck,BCN_0004266,ISIC_2019,test
+ISIC_0057140,NV,4,50.0,female,upper extremity,BCN_0002164,ISIC_2019,test
+ISIC_0057182,SCC,2,80.0,male,head/neck,BCN_0005316,ISIC_2019,test
+ISIC_0057183,NV,4,55.0,female,upper extremity,BCN_0004157,ISIC_2019,test
+ISIC_0057193,NV,4,30.0,female,anterior torso,BCN_0000683,ISIC_2019,test
+ISIC_0057198,SCC,2,70.0,female,anterior torso,BCN_0001200,ISIC_2019,test
+ISIC_0057215,NV,4,45.0,female,anterior torso,BCN_0004924,ISIC_2019,test
+ISIC_0057219,BCC,1,65.0,male,anterior torso,BCN_0002625,ISIC_2019,test
+ISIC_0057236,DF,6,40.0,male,anterior torso,BCN_0000853,ISIC_2019,test
+ISIC_0057255,BCC,1,85.0,female,head/neck,BCN_0003925,ISIC_2019,test
+ISIC_0057261,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0057286,MEL,0,55.0,male,upper extremity,BCN_0005503,ISIC_2019,test
+ISIC_0057300,BCC,1,80.0,male,anterior torso,BCN_0001710,ISIC_2019,test
+ISIC_0057329,BKL,5,75.0,male,upper extremity,BCN_0002259,ISIC_2019,test
+ISIC_0057347,BCC,1,50.0,female,anterior torso,BCN_0004332,ISIC_2019,test
+ISIC_0057352,BCC,1,65.0,female,lower extremity,BCN_0000494,ISIC_2019,test
+ISIC_0057370,MEL,0,40.0,male,anterior torso,BCN_0003468,ISIC_2019,test
+ISIC_0057371,MEL,0,45.0,male,anterior torso,BCN_0003796,ISIC_2019,test
+ISIC_0057396,NV,4,65.0,male,lower extremity,BCN_0001716,ISIC_2019,test
+ISIC_0057400,BCC,1,70.0,male,lower extremity,BCN_0001648,ISIC_2019,test
+ISIC_0057408,MEL,0,70.0,female,anterior torso,BCN_0002675,ISIC_2019,test
+ISIC_0057429,NV,4,50.0,female,anterior torso,BCN_0000561,ISIC_2019,test
+ISIC_0057453,DF,6,40.0,female,lower extremity,BCN_0001869,ISIC_2019,test
+ISIC_0057477,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0057487,NV,4,50.0,female,anterior torso,BCN_0001925,ISIC_2019,test
+ISIC_0057511,BCC,1,75.0,female,head/neck,BCN_0004778,ISIC_2019,test
+ISIC_0057516,NV,4,45.0,male,anterior torso,BCN_0002202,ISIC_2019,test
+ISIC_0057518,MEL,0,65.0,female,anterior torso,BCN_0002809,ISIC_2019,test
+ISIC_0057572,BCC,1,35.0,female,anterior torso,BCN_0002360,ISIC_2019,test
+ISIC_0057589,NV,4,40.0,female,anterior torso,BCN_0002667,ISIC_2019,test
+ISIC_0057652,NV,4,40.0,male,anterior torso,BCN_0003754,ISIC_2019,test
+ISIC_0057662,BCC,1,85.0,female,lower extremity,BCN_0001106,ISIC_2019,test
+ISIC_0057666,BCC,1,35.0,male,anterior torso,BCN_0001465,ISIC_2019,test
+ISIC_0057674,NV,4,30.0,female,anterior torso,BCN_0003168,ISIC_2019,test
+ISIC_0057680,BCC,1,65.0,female,lower extremity,BCN_0004903,ISIC_2019,test
+ISIC_0057681,NV,4,35.0,female,anterior torso,BCN_0001172,ISIC_2019,test
+ISIC_0057701,NV,4,40.0,female,anterior torso,BCN_0003718,ISIC_2019,test
+ISIC_0057734,MEL,0,85.0,female,anterior torso,BCN_0002775,ISIC_2019,test
+ISIC_0057790,NV,4,30.0,male,anterior torso,BCN_0004788,ISIC_2019,test
+ISIC_0057793,NV,4,40.0,female,anterior torso,BCN_0005307,ISIC_2019,test
+ISIC_0057798,BKL,5,75.0,male,upper extremity,BCN_0002259,ISIC_2019,test
+ISIC_0057801,BCC,1,80.0,male,anterior torso,BCN_0005284,ISIC_2019,test
+ISIC_0057803,NV,4,65.0,female,upper extremity,BCN_0004724,ISIC_2019,test
+ISIC_0057857,NV,4,55.0,female,upper extremity,BCN_0004157,ISIC_2019,test
+ISIC_0057865,SCC,2,80.0,male,head/neck,BCN_0005316,ISIC_2019,test
+ISIC_0057887,NV,4,45.0,female,anterior torso,BCN_0002228,ISIC_2019,test
+ISIC_0057890,SCC,2,80.0,male,head/neck,BCN_0005316,ISIC_2019,test
+ISIC_0057927,NV,4,25.0,male,anterior torso,BCN_0002513,ISIC_2019,test
+ISIC_0057933,BCC,1,80.0,female,head/neck,BCN_0001110,ISIC_2019,test
+ISIC_0057940,NV,4,40.0,male,anterior torso,BCN_0001759,ISIC_2019,test
+ISIC_0057953,MEL,0,80.0,female,palms/soles,BCN_0004580,ISIC_2019,test
+ISIC_0057966,NV,4,25.0,male,anterior torso,BCN_0002513,ISIC_2019,test
+ISIC_0057999,MEL,0,85.0,male,anterior torso,BCN_0004264,ISIC_2019,test
+ISIC_0058012,NV,4,50.0,female,anterior torso,BCN_0001773,ISIC_2019,test
+ISIC_0058021,MEL,0,60.0,male,lower extremity,BCN_0001365,ISIC_2019,test
+ISIC_0058065,BCC,1,65.0,female,lower extremity,BCN_0004903,ISIC_2019,test
+ISIC_0058072,NV,4,50.0,female,,BCN_0002852,ISIC_2019,test
+ISIC_0058074,SCC,2,70.0,female,anterior torso,BCN_0001200,ISIC_2019,test
+ISIC_0058075,MEL,0,80.0,male,head/neck,BCN_0004195,ISIC_2019,test
+ISIC_0058078,NV,4,45.0,male,anterior torso,BCN_0002202,ISIC_2019,test
+ISIC_0058105,NV,4,35.0,female,anterior torso,BCN_0003365,ISIC_2019,test
+ISIC_0058108,NV,4,50.0,male,anterior torso,BCN_0005544,ISIC_2019,test
+ISIC_0058130,BCC,1,45.0,female,anterior torso,BCN_0000744,ISIC_2019,test
+ISIC_0058135,MEL,0,55.0,female,lower extremity,BCN_0003347,ISIC_2019,test
+ISIC_0058141,NV,4,45.0,male,anterior torso,BCN_0000673,ISIC_2019,test
+ISIC_0058153,AK,3,85.0,male,head/neck,BCN_0001310,ISIC_2019,test
+ISIC_0058155,BCC,1,50.0,female,anterior torso,BCN_0004332,ISIC_2019,test
+ISIC_0058157,NV,4,30.0,female,lower extremity,BCN_0005274,ISIC_2019,test
+ISIC_0058166,NV,4,35.0,male,head/neck,BCN_0001576,ISIC_2019,test
+ISIC_0058188,BCC,1,70.0,male,head/neck,BCN_0003818,ISIC_2019,test
+ISIC_0058206,MEL,0,80.0,male,head/neck,BCN_0004761,ISIC_2019,test
+ISIC_0058249,MEL,0,55.0,male,upper extremity,BCN_0005503,ISIC_2019,test
+ISIC_0058272,NV,4,40.0,male,anterior torso,BCN_0001759,ISIC_2019,test
+ISIC_0058295,NV,4,50.0,female,anterior torso,BCN_0001773,ISIC_2019,test
+ISIC_0058307,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0058309,BCC,1,30.0,female,lower extremity,BCN_0004627,ISIC_2019,test
+ISIC_0058318,SCC,2,85.0,male,lower extremity,BCN_0003720,ISIC_2019,test
+ISIC_0058319,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0058321,MEL,0,45.0,female,anterior torso,BCN_0000229,ISIC_2019,test
+ISIC_0058339,BCC,1,70.0,male,upper extremity,BCN_0000840,ISIC_2019,test
+ISIC_0058341,MEL,0,85.0,male,upper extremity,BCN_0004004,ISIC_2019,test
+ISIC_0058405,NV,4,65.0,male,anterior torso,BCN_0002920,ISIC_2019,test
+ISIC_0058415,BCC,1,85.0,female,lower extremity,BCN_0001106,ISIC_2019,test
+ISIC_0058417,NV,4,25.0,male,anterior torso,BCN_0005303,ISIC_2019,test
+ISIC_0058432,MEL,0,45.0,male,anterior torso,BCN_0003796,ISIC_2019,test
+ISIC_0058439,MEL,0,45.0,female,anterior torso,BCN_0000229,ISIC_2019,test
+ISIC_0058442,DF,6,40.0,female,lower extremity,BCN_0001869,ISIC_2019,test
+ISIC_0058451,SCC,2,75.0,female,lower extremity,BCN_0003324,ISIC_2019,test
+ISIC_0058460,AK,3,55.0,male,head/neck,BCN_0001387,ISIC_2019,test
+ISIC_0058465,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0058524,BKL,5,85.0,female,head/neck,BCN_0001679,ISIC_2019,test
+ISIC_0058534,NV,4,40.0,female,anterior torso,BCN_0003718,ISIC_2019,test
+ISIC_0058540,AK,3,50.0,male,head/neck,BCN_0004233,ISIC_2019,test
+ISIC_0058561,NV,4,45.0,male,anterior torso,BCN_0003256,ISIC_2019,test
+ISIC_0058567,BCC,1,70.0,male,lower extremity,BCN_0001648,ISIC_2019,test
+ISIC_0058588,NV,4,45.0,female,upper extremity,BCN_0003359,ISIC_2019,test
+ISIC_0058593,AK,3,70.0,female,head/neck,BCN_0000079,ISIC_2019,test
+ISIC_0058603,NV,4,55.0,male,anterior torso,BCN_0000104,ISIC_2019,test
+ISIC_0058630,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0058640,AK,3,80.0,female,upper extremity,BCN_0005596,ISIC_2019,test
+ISIC_0058642,NV,4,45.0,male,anterior torso,BCN_0000162,ISIC_2019,test
+ISIC_0058657,NV,4,25.0,female,anterior torso,BCN_0004659,ISIC_2019,test
+ISIC_0058673,DF,6,45.0,male,anterior torso,BCN_0000958,ISIC_2019,test
+ISIC_0058674,NV,4,30.0,female,lower extremity,BCN_0005274,ISIC_2019,test
+ISIC_0058691,NV,4,20.0,male,head/neck,BCN_0000390,ISIC_2019,test
+ISIC_0058704,BCC,1,70.0,male,lower extremity,BCN_0001648,ISIC_2019,test
+ISIC_0058712,NV,4,50.0,male,anterior torso,BCN_0001469,ISIC_2019,test
+ISIC_0058795,NV,4,55.0,female,anterior torso,BCN_0001847,ISIC_2019,test
+ISIC_0058802,NV,4,45.0,female,anterior torso,BCN_0003613,ISIC_2019,test
+ISIC_0058824,NV,4,40.0,female,anterior torso,BCN_0005307,ISIC_2019,test
+ISIC_0058856,BKL,5,80.0,female,head/neck,BCN_0000309,ISIC_2019,test
+ISIC_0058867,BCC,1,85.0,male,head/neck,BCN_0000333,ISIC_2019,test
+ISIC_0058880,MEL,0,55.0,female,lower extremity,BCN_0003347,ISIC_2019,test
+ISIC_0058883,BCC,1,75.0,male,upper extremity,BCN_0004994,ISIC_2019,test
+ISIC_0058902,AK,3,50.0,male,head/neck,BCN_0004233,ISIC_2019,test
+ISIC_0058930,NV,4,45.0,male,anterior torso,BCN_0001370,ISIC_2019,test
+ISIC_0058938,BKL,5,70.0,male,lower extremity,BCN_0004505,ISIC_2019,test
+ISIC_0058939,AK,3,70.0,male,lower extremity,BCN_0001796,ISIC_2019,test
+ISIC_0058952,NV,4,70.0,female,anterior torso,BCN_0004012,ISIC_2019,test
+ISIC_0058991,BCC,1,55.0,female,lower extremity,BCN_0001215,ISIC_2019,test
+ISIC_0058995,BCC,1,70.0,male,lower extremity,BCN_0001648,ISIC_2019,test
+ISIC_0059017,BCC,1,45.0,male,anterior torso,BCN_0003837,ISIC_2019,test
+ISIC_0059032,AK,3,70.0,female,head/neck,BCN_0000079,ISIC_2019,test
+ISIC_0059044,NV,4,45.0,male,anterior torso,BCN_0002731,ISIC_2019,test
+ISIC_0059047,NV,4,50.0,female,upper extremity,BCN_0002164,ISIC_2019,test
+ISIC_0059052,MEL,0,75.0,male,anterior torso,BCN_0005390,ISIC_2019,test
+ISIC_0059053,BKL,5,75.0,female,head/neck,BCN_0001982,ISIC_2019,test
+ISIC_0059079,MEL,0,60.0,male,head/neck,BCN_0000809,ISIC_2019,test
+ISIC_0059088,BKL,5,65.0,female,upper extremity,BCN_0003426,ISIC_2019,test
+ISIC_0059102,SCC,2,85.0,male,head/neck,BCN_0000177,ISIC_2019,test
+ISIC_0059108,AK,3,75.0,female,anterior torso,BCN_0003197,ISIC_2019,test
+ISIC_0059118,BKL,5,75.0,male,anterior torso,BCN_0003943,ISIC_2019,test
+ISIC_0059128,BCC,1,80.0,male,anterior torso,BCN_0004840,ISIC_2019,test
+ISIC_0059140,MEL,0,75.0,male,anterior torso,BCN_0001883,ISIC_2019,test
+ISIC_0059148,MEL,0,35.0,female,anterior torso,BCN_0005581,ISIC_2019,test
+ISIC_0059162,BCC,1,80.0,male,anterior torso,BCN_0004428,ISIC_2019,test
+ISIC_0059181,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0059191,BKL,5,40.0,male,lower extremity,BCN_0003402,ISIC_2019,test
+ISIC_0059217,NV,4,50.0,female,anterior torso,BCN_0001925,ISIC_2019,test
+ISIC_0059227,BCC,1,80.0,male,head/neck,BCN_0002842,ISIC_2019,test
+ISIC_0059228,NV,4,55.0,female,anterior torso,BCN_0000713,ISIC_2019,test
+ISIC_0059236,BCC,1,85.0,female,lower extremity,BCN_0001106,ISIC_2019,test
+ISIC_0059248,MEL,0,85.0,female,anterior torso,BCN_0002775,ISIC_2019,test
+ISIC_0059285,NV,4,50.0,female,anterior torso,BCN_0001773,ISIC_2019,test
+ISIC_0059291,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0059322,NV,4,35.0,female,anterior torso,BCN_0002338,ISIC_2019,test
+ISIC_0059326,NV,4,45.0,male,anterior torso,BCN_0001370,ISIC_2019,test
+ISIC_0059329,BCC,1,75.0,male,head/neck,BCN_0005633,ISIC_2019,test
+ISIC_0059353,MEL,0,65.0,male,anterior torso,BCN_0000048,ISIC_2019,test
+ISIC_0059364,NV,4,25.0,male,lower extremity,BCN_0003897,ISIC_2019,test
+ISIC_0059382,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0059390,NV,4,30.0,female,lower extremity,BCN_0005484,ISIC_2019,test
+ISIC_0059399,NV,4,45.0,male,anterior torso,BCN_0001130,ISIC_2019,test
+ISIC_0059439,NV,4,40.0,female,anterior torso,BCN_0003718,ISIC_2019,test
+ISIC_0059453,BCC,1,75.0,female,head/neck,BCN_0004936,ISIC_2019,test
+ISIC_0059455,BKL,5,70.0,male,lower extremity,BCN_0004505,ISIC_2019,test
+ISIC_0059460,BKL,5,45.0,female,anterior torso,BCN_0005514,ISIC_2019,test
+ISIC_0059509,BCC,1,60.0,female,anterior torso,BCN_0000772,ISIC_2019,test
+ISIC_0059522,NV,4,45.0,male,anterior torso,BCN_0000673,ISIC_2019,test
+ISIC_0059525,MEL,0,55.0,female,upper extremity,BCN_0001995,ISIC_2019,test
+ISIC_0059572,AK,3,70.0,male,head/neck,BCN_0004683,ISIC_2019,test
+ISIC_0059601,MEL,0,80.0,male,head/neck,BCN_0004195,ISIC_2019,test
+ISIC_0059668,MEL,0,40.0,female,anterior torso,BCN_0004708,ISIC_2019,test
+ISIC_0059679,NV,4,15.0,male,anterior torso,BCN_0003114,ISIC_2019,test
+ISIC_0059680,BCC,1,70.0,male,head/neck,BCN_0005654,ISIC_2019,test
+ISIC_0059687,BCC,1,75.0,male,head/neck,BCN_0005633,ISIC_2019,test
+ISIC_0059700,SCC,2,50.0,female,lower extremity,BCN_0002552,ISIC_2019,test
+ISIC_0059713,NV,4,10.0,female,lower extremity,BCN_0002747,ISIC_2019,test
+ISIC_0059743,NV,4,65.0,male,anterior torso,BCN_0000603,ISIC_2019,test
+ISIC_0059761,NV,4,65.0,male,lower extremity,BCN_0004019,ISIC_2019,test
+ISIC_0059771,BCC,1,75.0,male,anterior torso,BCN_0004130,ISIC_2019,test
+ISIC_0059783,NV,4,65.0,male,anterior torso,BCN_0002920,ISIC_2019,test
+ISIC_0059796,NV,4,40.0,female,lower extremity,BCN_0003916,ISIC_2019,test
+ISIC_0059803,NV,4,45.0,male,anterior torso,BCN_0002370,ISIC_2019,test
+ISIC_0059824,NV,4,35.0,female,lower extremity,BCN_0000208,ISIC_2019,test
+ISIC_0059830,MEL,0,80.0,female,palms/soles,BCN_0005585,ISIC_2019,test
+ISIC_0059845,BCC,1,60.0,male,lower extremity,BCN_0000015,ISIC_2019,test
+ISIC_0059863,BKL,5,70.0,female,head/neck,BCN_0004111,ISIC_2019,test
+ISIC_0059865,BCC,1,35.0,female,anterior torso,BCN_0002360,ISIC_2019,test
+ISIC_0059866,MEL,0,40.0,female,anterior torso,BCN_0004708,ISIC_2019,test
+ISIC_0059868,NV,4,15.0,female,upper extremity,BCN_0004180,ISIC_2019,test
+ISIC_0059871,SCC,2,65.0,male,anterior torso,BCN_0002568,ISIC_2019,test
+ISIC_0059923,NV,4,50.0,male,anterior torso,BCN_0002082,ISIC_2019,test
+ISIC_0059938,NV,4,30.0,female,anterior torso,BCN_0000258,ISIC_2019,test
+ISIC_0059952,SCC,2,75.0,female,lower extremity,BCN_0003324,ISIC_2019,test
+ISIC_0059953,SCC,2,85.0,male,head/neck,BCN_0000177,ISIC_2019,test
+ISIC_0059967,NV,4,25.0,male,anterior torso,BCN_0005303,ISIC_2019,test
+ISIC_0059975,BKL,5,80.0,female,head/neck,BCN_0000309,ISIC_2019,test
+ISIC_0059987,MEL,0,35.0,female,anterior torso,BCN_0005581,ISIC_2019,test
+ISIC_0060017,MEL,0,85.0,female,head/neck,BCN_0000846,ISIC_2019,test
+ISIC_0060020,BCC,1,70.0,male,head/neck,BCN_0005654,ISIC_2019,test
+ISIC_0060033,MEL,0,35.0,female,anterior torso,BCN_0004753,ISIC_2019,test
+ISIC_0060054,NV,4,40.0,male,upper extremity,BCN_0004830,ISIC_2019,test
+ISIC_0060099,MEL,0,70.0,female,anterior torso,BCN_0002675,ISIC_2019,test
+ISIC_0060114,MEL,0,40.0,female,anterior torso,BCN_0004708,ISIC_2019,test
+ISIC_0060116,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0060131,SCC,2,85.0,male,head/neck,BCN_0000177,ISIC_2019,test
+ISIC_0060147,MEL,0,45.0,female,anterior torso,BCN_0003140,ISIC_2019,test
+ISIC_0060150,MEL,0,65.0,male,lower extremity,BCN_0003610,ISIC_2019,test
+ISIC_0060157,AK,3,65.0,male,anterior torso,BCN_0004795,ISIC_2019,test
+ISIC_0060158,NV,4,65.0,male,lower extremity,BCN_0002184,ISIC_2019,test
+ISIC_0060163,MEL,0,55.0,female,head/neck,BCN_0001426,ISIC_2019,test
+ISIC_0060202,BCC,1,45.0,male,anterior torso,BCN_0000256,ISIC_2019,test
+ISIC_0060219,MEL,0,80.0,female,head/neck,BCN_0002861,ISIC_2019,test
+ISIC_0060231,NV,4,30.0,male,anterior torso,BCN_0000757,ISIC_2019,test
+ISIC_0060235,AK,3,70.0,male,lower extremity,BCN_0001796,ISIC_2019,test
+ISIC_0060239,MEL,0,80.0,female,anterior torso,BCN_0003725,ISIC_2019,test
+ISIC_0060254,BCC,1,45.0,male,anterior torso,BCN_0003606,ISIC_2019,test
+ISIC_0060336,NV,4,75.0,male,lower extremity,BCN_0003470,ISIC_2019,test
+ISIC_0060357,AK,3,70.0,female,head/neck,BCN_0000079,ISIC_2019,test
+ISIC_0060358,NV,4,40.0,female,lower extremity,BCN_0005100,ISIC_2019,test
+ISIC_0060402,NV,4,40.0,female,anterior torso,BCN_0004987,ISIC_2019,test
+ISIC_0060404,AK,3,50.0,male,head/neck,BCN_0004233,ISIC_2019,test
+ISIC_0060477,NV,4,45.0,female,anterior torso,BCN_0003613,ISIC_2019,test
+ISIC_0060486,NV,4,30.0,male,anterior torso,BCN_0004788,ISIC_2019,test
+ISIC_0060488,BKL,5,85.0,male,head/neck,BCN_0003183,ISIC_2019,test
+ISIC_0060517,NV,4,50.0,male,head/neck,BCN_0000647,ISIC_2019,test
+ISIC_0060521,MEL,0,55.0,female,head/neck,BCN_0001426,ISIC_2019,test
+ISIC_0060530,NV,4,40.0,female,head/neck,BCN_0005474,ISIC_2019,test
+ISIC_0060577,MEL,0,85.0,male,head/neck,BCN_0003667,ISIC_2019,test
+ISIC_0060602,BCC,1,75.0,male,anterior torso,BCN_0000044,ISIC_2019,test
+ISIC_0060605,NV,4,20.0,male,head/neck,BCN_0000390,ISIC_2019,test
+ISIC_0060620,BKL,5,60.0,male,,BCN_0000115,ISIC_2019,test
+ISIC_0060622,BCC,1,70.0,male,anterior torso,BCN_0002349,ISIC_2019,test
+ISIC_0060623,SCC,2,75.0,female,lower extremity,BCN_0004265,ISIC_2019,test
+ISIC_0060629,MEL,0,55.0,male,upper extremity,BCN_0005503,ISIC_2019,test
+ISIC_0060672,MEL,0,75.0,male,head/neck,BCN_0003671,ISIC_2019,test
+ISIC_0060674,BKL,5,30.0,female,lower extremity,BCN_0004982,ISIC_2019,test
+ISIC_0060678,BKL,5,45.0,female,anterior torso,BCN_0005514,ISIC_2019,test
+ISIC_0060698,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0060717,MEL,0,45.0,male,anterior torso,BCN_0003796,ISIC_2019,test
+ISIC_0060731,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0060741,MEL,0,45.0,female,anterior torso,BCN_0002543,ISIC_2019,test
+ISIC_0060746,NV,4,50.0,male,anterior torso,BCN_0005544,ISIC_2019,test
+ISIC_0060748,BCC,1,65.0,male,anterior torso,BCN_0005260,ISIC_2019,test
+ISIC_0060789,BCC,1,80.0,male,head/neck,BCN_0003709,ISIC_2019,test
+ISIC_0060845,MEL,0,65.0,female,anterior torso,BCN_0002809,ISIC_2019,test
+ISIC_0060880,BCC,1,80.0,female,lower extremity,BCN_0000083,ISIC_2019,test
+ISIC_0060882,NV,4,25.0,female,anterior torso,BCN_0004659,ISIC_2019,test
+ISIC_0060887,NV,4,15.0,male,lower extremity,BCN_0004789,ISIC_2019,test
+ISIC_0060896,BCC,1,55.0,female,lower extremity,BCN_0000821,ISIC_2019,test
+ISIC_0060897,MEL,0,85.0,female,anterior torso,BCN_0002775,ISIC_2019,test
+ISIC_0060919,NV,4,50.0,female,anterior torso,BCN_0000561,ISIC_2019,test
+ISIC_0060926,AK,3,70.0,female,head/neck,BCN_0000079,ISIC_2019,test
+ISIC_0060930,NV,4,45.0,female,anterior torso,BCN_0004924,ISIC_2019,test
+ISIC_0060934,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0060937,MEL,0,35.0,female,anterior torso,BCN_0004617,ISIC_2019,test
+ISIC_0060951,NV,4,45.0,female,anterior torso,BCN_0003110,ISIC_2019,test
+ISIC_0060954,NV,4,50.0,male,anterior torso,BCN_0005544,ISIC_2019,test
+ISIC_0060972,MEL,0,70.0,male,anterior torso,BCN_0000627,ISIC_2019,test
+ISIC_0060999,MEL,0,75.0,male,anterior torso,BCN_0005390,ISIC_2019,test
+ISIC_0061000,MEL,0,70.0,female,anterior torso,BCN_0002675,ISIC_2019,test
+ISIC_0061070,MEL,0,80.0,female,head/neck,BCN_0002861,ISIC_2019,test
+ISIC_0061121,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0061159,MEL,0,65.0,female,anterior torso,BCN_0002809,ISIC_2019,test
+ISIC_0061171,BKL,5,30.0,female,lower extremity,BCN_0000569,ISIC_2019,test
+ISIC_0061195,MEL,0,85.0,female,head/neck,BCN_0000846,ISIC_2019,test
+ISIC_0061212,NV,4,75.0,male,anterior torso,BCN_0003097,ISIC_2019,test
+ISIC_0061221,NV,4,30.0,male,head/neck,BCN_0002348,ISIC_2019,test
+ISIC_0061239,BCC,1,60.0,male,lower extremity,BCN_0003222,ISIC_2019,test
+ISIC_0061273,NV,4,75.0,male,anterior torso,BCN_0003097,ISIC_2019,test
+ISIC_0061307,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0061356,BCC,1,40.0,male,head/neck,BCN_0002590,ISIC_2019,test
+ISIC_0061359,MEL,0,60.0,male,head/neck,BCN_0000809,ISIC_2019,test
+ISIC_0061381,NV,4,40.0,female,lower extremity,BCN_0002847,ISIC_2019,test
+ISIC_0061395,NV,4,55.0,female,lower extremity,BCN_0004304,ISIC_2019,test
+ISIC_0061397,BCC,1,85.0,female,anterior torso,BCN_0000933,ISIC_2019,test
+ISIC_0061405,BKL,5,70.0,female,head/neck,BCN_0004111,ISIC_2019,test
+ISIC_0061421,NV,4,25.0,female,anterior torso,BCN_0000683,ISIC_2019,test
+ISIC_0061426,BKL,5,45.0,female,anterior torso,BCN_0001429,ISIC_2019,test
+ISIC_0061456,BCC,1,60.0,male,lower extremity,BCN_0000015,ISIC_2019,test
+ISIC_0061460,NV,4,45.0,female,anterior torso,BCN_0004924,ISIC_2019,test
+ISIC_0061474,NV,4,50.0,female,,BCN_0002642,ISIC_2019,test
+ISIC_0061478,NV,4,10.0,female,lower extremity,BCN_0002747,ISIC_2019,test
+ISIC_0061491,MEL,0,60.0,female,head/neck,BCN_0002268,ISIC_2019,test
+ISIC_0061500,NV,4,50.0,male,anterior torso,BCN_0001039,ISIC_2019,test
+ISIC_0061525,NV,4,40.0,female,lower extremity,BCN_0005100,ISIC_2019,test
+ISIC_0061540,NV,4,15.0,female,upper extremity,BCN_0004180,ISIC_2019,test
+ISIC_0061550,BKL,5,50.0,female,lower extremity,BCN_0001701,ISIC_2019,test
+ISIC_0061565,NV,4,50.0,female,anterior torso,BCN_0001773,ISIC_2019,test
+ISIC_0061612,NV,4,0.0,female,palms/soles,BCN_0002581,ISIC_2019,test
+ISIC_0061639,NV,4,20.0,male,head/neck,BCN_0000390,ISIC_2019,test
+ISIC_0061661,BCC,1,85.0,female,lower extremity,BCN_0001106,ISIC_2019,test
+ISIC_0061701,MEL,0,65.0,female,anterior torso,BCN_0002809,ISIC_2019,test
+ISIC_0061704,BCC,1,55.0,female,lower extremity,BCN_0000821,ISIC_2019,test
+ISIC_0061708,BKL,5,80.0,female,head/neck,BCN_0000309,ISIC_2019,test
+ISIC_0061716,NV,4,35.0,female,head/neck,BCN_0004030,ISIC_2019,test
+ISIC_0061747,BKL,5,50.0,male,anterior torso,BCN_0000480,ISIC_2019,test
+ISIC_0061807,NV,4,45.0,female,palms/soles,BCN_0002213,ISIC_2019,test
+ISIC_0061812,MEL,0,65.0,female,anterior torso,BCN_0002493,ISIC_2019,test
+ISIC_0061844,BKL,5,75.0,female,anterior torso,BCN_0002982,ISIC_2019,test
+ISIC_0061874,BCC,1,85.0,female,lower extremity,BCN_0001106,ISIC_2019,test
+ISIC_0061878,VASC,7,45.0,male,head/neck,BCN_0002688,ISIC_2019,test
+ISIC_0061879,BKL,5,40.0,male,anterior torso,BCN_0004569,ISIC_2019,test
+ISIC_0061896,SCC,2,50.0,female,lower extremity,BCN_0002552,ISIC_2019,test
+ISIC_0061903,NV,4,35.0,male,lower extremity,BCN_0002767,ISIC_2019,test
+ISIC_0061913,NV,4,35.0,female,lower extremity,BCN_0000208,ISIC_2019,test
+ISIC_0061923,BCC,1,85.0,male,upper extremity,BCN_0002052,ISIC_2019,test
+ISIC_0061963,NV,4,45.0,female,anterior torso,BCN_0004924,ISIC_2019,test
+ISIC_0061971,MEL,0,75.0,male,head/neck,BCN_0003671,ISIC_2019,test
+ISIC_0061972,NV,4,65.0,male,anterior torso,BCN_0002920,ISIC_2019,test
+ISIC_0061978,BKL,5,70.0,male,lower extremity,BCN_0004505,ISIC_2019,test
+ISIC_0062007,BCC,1,60.0,male,anterior torso,BCN_0003330,ISIC_2019,test
+ISIC_0062014,NV,4,30.0,male,anterior torso,BCN_0000757,ISIC_2019,test
+ISIC_0062016,MEL,0,75.0,female,palms/soles,BCN_0002631,ISIC_2019,test
+ISIC_0062029,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0062033,BCC,1,80.0,male,head/neck,BCN_0003889,ISIC_2019,test
+ISIC_0062042,MEL,0,75.0,male,anterior torso,BCN_0005390,ISIC_2019,test
+ISIC_0062052,BCC,1,70.0,male,anterior torso,BCN_0004787,ISIC_2019,test
+ISIC_0062058,MEL,0,60.0,male,anterior torso,BCN_0003083,ISIC_2019,test
+ISIC_0062077,MEL,0,55.0,female,upper extremity,BCN_0001995,ISIC_2019,test
+ISIC_0062088,NV,4,55.0,female,anterior torso,BCN_0000713,ISIC_2019,test
+ISIC_0062099,MEL,0,45.0,female,anterior torso,BCN_0000229,ISIC_2019,test
+ISIC_0062112,MEL,0,70.0,female,anterior torso,BCN_0002675,ISIC_2019,test
+ISIC_0062114,MEL,0,40.0,female,anterior torso,BCN_0004708,ISIC_2019,test
+ISIC_0062116,AK,3,75.0,female,lower extremity,BCN_0002637,ISIC_2019,test
+ISIC_0062133,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0062153,NV,4,40.0,female,lower extremity,BCN_0002847,ISIC_2019,test
+ISIC_0062171,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0062197,NV,4,45.0,female,anterior torso,BCN_0002228,ISIC_2019,test
+ISIC_0062208,MEL,0,65.0,male,lower extremity,BCN_0003610,ISIC_2019,test
+ISIC_0062236,BCC,1,80.0,male,anterior torso,BCN_0005284,ISIC_2019,test
+ISIC_0062240,BCC,1,70.0,male,head/neck,BCN_0003818,ISIC_2019,test
+ISIC_0062245,AK,3,60.0,female,head/neck,BCN_0001718,ISIC_2019,test
+ISIC_0062281,BCC,1,55.0,female,anterior torso,BCN_0001970,ISIC_2019,test
+ISIC_0062305,AK,3,80.0,female,head/neck,BCN_0000184,ISIC_2019,test
+ISIC_0062339,MEL,0,70.0,female,anterior torso,BCN_0002675,ISIC_2019,test
+ISIC_0062346,AK,3,70.0,female,head/neck,BCN_0004913,ISIC_2019,test
+ISIC_0062349,BCC,1,85.0,male,anterior torso,BCN_0005098,ISIC_2019,test
+ISIC_0062355,BCC,1,70.0,male,lower extremity,BCN_0001648,ISIC_2019,test
+ISIC_0062447,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0062474,MEL,0,70.0,female,anterior torso,BCN_0002675,ISIC_2019,test
+ISIC_0062505,MEL,0,30.0,male,anterior torso,BCN_0001096,ISIC_2019,test
+ISIC_0062531,MEL,0,75.0,male,anterior torso,BCN_0001883,ISIC_2019,test
+ISIC_0062588,BCC,1,75.0,female,head/neck,BCN_0004936,ISIC_2019,test
+ISIC_0062591,NV,4,35.0,female,anterior torso,BCN_0001172,ISIC_2019,test
+ISIC_0062609,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0062649,MEL,0,60.0,female,upper extremity,BCN_0001995,ISIC_2019,test
+ISIC_0062656,NV,4,45.0,male,upper extremity,BCN_0001356,ISIC_2019,test
+ISIC_0062661,SCC,2,75.0,male,head/neck,BCN_0000395,ISIC_2019,test
+ISIC_0062677,NV,4,35.0,male,anterior torso,BCN_0002807,ISIC_2019,test
+ISIC_0062684,MEL,0,60.0,female,head/neck,BCN_0002268,ISIC_2019,test
+ISIC_0062692,AK,3,60.0,male,head/neck,BCN_0004266,ISIC_2019,test
+ISIC_0062731,NV,4,40.0,female,anterior torso,BCN_0003276,ISIC_2019,test
+ISIC_0062740,NV,4,25.0,male,lower extremity,BCN_0003897,ISIC_2019,test
+ISIC_0062750,NV,4,55.0,female,lower extremity,BCN_0004304,ISIC_2019,test
+ISIC_0062762,MEL,0,55.0,female,lower extremity,BCN_0003347,ISIC_2019,test
+ISIC_0062766,AK,3,70.0,female,head/neck,BCN_0000079,ISIC_2019,test
+ISIC_0062778,NV,4,40.0,female,anterior torso,BCN_0005307,ISIC_2019,test
+ISIC_0062792,MEL,0,85.0,female,head/neck,BCN_0000846,ISIC_2019,test
+ISIC_0062812,NV,4,45.0,male,anterior torso,BCN_0002370,ISIC_2019,test
+ISIC_0062822,NV,4,45.0,male,upper extremity,BCN_0001356,ISIC_2019,test
+ISIC_0062842,NV,4,25.0,female,anterior torso,BCN_0005299,ISIC_2019,test
+ISIC_0062844,MEL,0,65.0,female,anterior torso,BCN_0002809,ISIC_2019,test
+ISIC_0062861,NV,4,50.0,male,anterior torso,BCN_0005544,ISIC_2019,test
+ISIC_0062878,AK,3,55.0,male,head/neck,BCN_0001387,ISIC_2019,test
+ISIC_0062891,MEL,0,35.0,female,anterior torso,BCN_0004617,ISIC_2019,test
+ISIC_0062892,NV,4,45.0,female,anterior torso,BCN_0002228,ISIC_2019,test
+ISIC_0062894,NV,4,45.0,female,anterior torso,BCN_0003613,ISIC_2019,test
+ISIC_0062902,BCC,1,85.0,female,lower extremity,BCN_0001106,ISIC_2019,test
+ISIC_0062915,BCC,1,40.0,female,anterior torso,BCN_0000272,ISIC_2019,test
+ISIC_0062917,NV,4,45.0,male,lower extremity,BCN_0001645,ISIC_2019,test
+ISIC_0062919,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0062929,BCC,1,80.0,male,head/neck,BCN_0000737,ISIC_2019,test
+ISIC_0062948,MEL,0,65.0,female,anterior torso,BCN_0002809,ISIC_2019,test
+ISIC_0062951,SCC,2,75.0,male,head/neck,BCN_0000395,ISIC_2019,test
+ISIC_0062956,BCC,1,50.0,female,lower extremity,BCN_0003460,ISIC_2019,test
+ISIC_0062979,NV,4,35.0,male,lower extremity,BCN_0002767,ISIC_2019,test
+ISIC_0062994,MEL,0,60.0,male,anterior torso,BCN_0003083,ISIC_2019,test
+ISIC_0063025,BCC,1,85.0,female,anterior torso,BCN_0000933,ISIC_2019,test
+ISIC_0063036,BCC,1,80.0,female,lower extremity,BCN_0001174,ISIC_2019,test
+ISIC_0063039,DF,6,45.0,male,anterior torso,BCN_0000958,ISIC_2019,test
+ISIC_0063047,SCC,2,50.0,female,lower extremity,BCN_0002552,ISIC_2019,test
+ISIC_0063051,NV,4,45.0,male,anterior torso,BCN_0002370,ISIC_2019,test
+ISIC_0063062,NV,4,25.0,female,anterior torso,BCN_0004290,ISIC_2019,test
+ISIC_0063088,NV,4,65.0,male,anterior torso,BCN_0001474,ISIC_2019,test
+ISIC_0063102,MEL,0,60.0,female,upper extremity,BCN_0000339,ISIC_2019,test
+ISIC_0063123,NV,4,50.0,male,anterior torso,BCN_0001469,ISIC_2019,test
+ISIC_0063158,BCC,1,70.0,male,anterior torso,BCN_0005480,ISIC_2019,test
+ISIC_0063166,BCC,1,65.0,male,anterior torso,BCN_0002625,ISIC_2019,test
+ISIC_0063168,MEL,0,45.0,female,anterior torso,BCN_0000229,ISIC_2019,test
+ISIC_0063174,MEL,0,80.0,female,head/neck,BCN_0002861,ISIC_2019,test
+ISIC_0063179,NV,4,65.0,male,upper extremity,BCN_0001155,ISIC_2019,test
+ISIC_0063227,BCC,1,45.0,male,anterior torso,BCN_0000256,ISIC_2019,test
+ISIC_0063233,MEL,0,75.0,male,anterior torso,BCN_0000389,ISIC_2019,test
+ISIC_0063234,MEL,0,65.0,female,anterior torso,BCN_0002493,ISIC_2019,test
+ISIC_0063270,BCC,1,85.0,female,head/neck,BCN_0003925,ISIC_2019,test
+ISIC_0063275,SCC,2,85.0,male,head/neck,BCN_0000177,ISIC_2019,test
+ISIC_0063301,BCC,1,85.0,female,lower extremity,BCN_0001106,ISIC_2019,test
+ISIC_0063309,NV,4,25.0,male,head/neck,BCN_0001914,ISIC_2019,test
+ISIC_0063327,NV,4,50.0,male,anterior torso,BCN_0001469,ISIC_2019,test
+ISIC_0063363,SCC,2,65.0,male,anterior torso,BCN_0002568,ISIC_2019,test
+ISIC_0063374,NV,4,30.0,male,anterior torso,BCN_0000757,ISIC_2019,test
+ISIC_0063406,BCC,1,80.0,male,anterior torso,BCN_0001710,ISIC_2019,test
+ISIC_0063412,NV,4,35.0,female,upper extremity,BCN_0001633,ISIC_2019,test
+ISIC_0063416,BCC,1,80.0,male,lower extremity,BCN_0001753,ISIC_2019,test
+ISIC_0063434,NV,4,35.0,female,upper extremity,BCN_0001633,ISIC_2019,test
+ISIC_0063472,NV,4,50.0,male,head/neck,BCN_0000647,ISIC_2019,test
+ISIC_0063473,NV,4,45.0,female,anterior torso,BCN_0003110,ISIC_2019,test
+ISIC_0063495,NV,4,35.0,female,lower extremity,BCN_0000208,ISIC_2019,test
+ISIC_0063516,NV,4,50.0,male,anterior torso,BCN_0001653,ISIC_2019,test
+ISIC_0063529,BCC,1,80.0,female,anterior torso,BCN_0001599,ISIC_2019,test
+ISIC_0063537,MEL,0,35.0,female,anterior torso,BCN_0005581,ISIC_2019,test
+ISIC_0063572,BCC,1,70.0,male,upper extremity,BCN_0000840,ISIC_2019,test
+ISIC_0063575,BCC,1,60.0,female,lower extremity,BCN_0005554,ISIC_2019,test
+ISIC_0063586,BCC,1,60.0,female,lower extremity,BCN_0002441,ISIC_2019,test
+ISIC_0063613,NV,4,25.0,male,anterior torso,BCN_0003142,ISIC_2019,test
+ISIC_0063668,BCC,1,45.0,male,anterior torso,BCN_0003837,ISIC_2019,test
+ISIC_0063670,NV,4,25.0,female,anterior torso,BCN_0000683,ISIC_2019,test
+ISIC_0063674,AK,3,70.0,male,head/neck,BCN_0000257,ISIC_2019,test
+ISIC_0063687,MEL,0,70.0,female,anterior torso,BCN_0002675,ISIC_2019,test
+ISIC_0063701,VASC,7,45.0,male,head/neck,BCN_0002688,ISIC_2019,test
+ISIC_0063756,BCC,1,60.0,male,lower extremity,BCN_0003222,ISIC_2019,test
+ISIC_0063757,MEL,0,80.0,male,head/neck,BCN_0004761,ISIC_2019,test
+ISIC_0063764,NV,4,50.0,male,anterior torso,BCN_0001469,ISIC_2019,test
+ISIC_0063765,NV,4,40.0,female,anterior torso,BCN_0003970,ISIC_2019,test
+ISIC_0063784,NV,4,40.0,male,anterior torso,BCN_0001759,ISIC_2019,test
+ISIC_0063792,MEL,0,80.0,female,head/neck,BCN_0002861,ISIC_2019,test
+ISIC_0063801,NV,4,45.0,female,anterior torso,BCN_0004924,ISIC_2019,test
+ISIC_0063810,BKL,5,60.0,female,anterior torso,BCN_0001150,ISIC_2019,test
+ISIC_0063843,NV,4,45.0,female,anterior torso,BCN_0003613,ISIC_2019,test
+ISIC_0063853,NV,4,25.0,male,anterior torso,BCN_0003142,ISIC_2019,test
+ISIC_0063869,NV,4,50.0,female,anterior torso,BCN_0001773,ISIC_2019,test
+ISIC_0063895,NV,4,50.0,male,lower extremity,BCN_0004465,ISIC_2019,test
+ISIC_0063950,MEL,0,80.0,female,palms/soles,BCN_0004580,ISIC_2019,test
+ISIC_0063965,NV,4,25.0,female,anterior torso,BCN_0000683,ISIC_2019,test
+ISIC_0064038,BCC,1,85.0,female,anterior torso,BCN_0000933,ISIC_2019,test
+ISIC_0064044,NV,4,55.0,female,lower extremity,BCN_0000472,ISIC_2019,test
+ISIC_0064075,BCC,1,60.0,male,lower extremity,BCN_0003222,ISIC_2019,test
+ISIC_0064079,MEL,0,45.0,female,anterior torso,BCN_0000229,ISIC_2019,test
+ISIC_0064084,NV,4,50.0,female,anterior torso,BCN_0001773,ISIC_2019,test
+ISIC_0064089,MEL,0,60.0,female,head/neck,BCN_0002268,ISIC_2019,test
+ISIC_0064108,NV,4,40.0,female,lower extremity,BCN_0005100,ISIC_2019,test
+ISIC_0064120,MEL,0,70.0,male,anterior torso,BCN_0000627,ISIC_2019,test
+ISIC_0064134,MEL,0,80.0,female,palms/soles,BCN_0005585,ISIC_2019,test
+ISIC_0064138,NV,4,40.0,female,upper extremity,BCN_0003554,ISIC_2019,test
+ISIC_0064139,NV,4,50.0,male,lower extremity,BCN_0004465,ISIC_2019,test
+ISIC_0064141,MEL,0,75.0,female,palms/soles,BCN_0002631,ISIC_2019,test
+ISIC_0064145,NV,4,50.0,male,head/neck,BCN_0000647,ISIC_2019,test
+ISIC_0064148,BCC,1,40.0,male,head/neck,BCN_0002590,ISIC_2019,test
+ISIC_0064162,BCC,1,80.0,male,head/neck,BCN_0003889,ISIC_2019,test
+ISIC_0064195,MEL,0,80.0,female,head/neck,BCN_0002861,ISIC_2019,test
+ISIC_0064212,MEL,0,60.0,female,head/neck,BCN_0002268,ISIC_2019,test
+ISIC_0064220,NV,4,70.0,female,anterior torso,BCN_0004012,ISIC_2019,test
+ISIC_0064233,BCC,1,80.0,female,lower extremity,BCN_0000083,ISIC_2019,test
+ISIC_0064275,NV,4,45.0,male,anterior torso,BCN_0001370,ISIC_2019,test
+ISIC_0064308,NV,4,45.0,female,anterior torso,BCN_0003613,ISIC_2019,test
+ISIC_0064330,AK,3,80.0,female,upper extremity,BCN_0005596,ISIC_2019,test
+ISIC_0064389,NV,4,30.0,male,upper extremity,BCN_0000159,ISIC_2019,test
+ISIC_0064393,MEL,0,65.0,male,lower extremity,BCN_0003610,ISIC_2019,test
+ISIC_0064399,BCC,1,45.0,female,anterior torso,BCN_0000744,ISIC_2019,test
+ISIC_0064412,NV,4,25.0,female,anterior torso,BCN_0000683,ISIC_2019,test
+ISIC_0064450,BCC,1,85.0,female,head/neck,BCN_0003925,ISIC_2019,test
+ISIC_0064460,BCC,1,85.0,female,head/neck,BCN_0003925,ISIC_2019,test
+ISIC_0064471,NV,4,55.0,female,anterior torso,BCN_0000713,ISIC_2019,test
+ISIC_0064489,NV,4,50.0,male,head/neck,BCN_0000647,ISIC_2019,test
+ISIC_0064503,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0064567,BKL,5,85.0,female,head/neck,BCN_0001885,ISIC_2019,test
+ISIC_0064575,MEL,0,65.0,female,anterior torso,BCN_0002809,ISIC_2019,test
+ISIC_0064599,BCC,1,70.0,male,lower extremity,BCN_0001648,ISIC_2019,test
+ISIC_0064606,MEL,0,45.0,female,anterior torso,BCN_0000229,ISIC_2019,test
+ISIC_0064623,MEL,0,40.0,female,anterior torso,BCN_0004708,ISIC_2019,test
+ISIC_0064643,NV,4,40.0,male,anterior torso,BCN_0004784,ISIC_2019,test
+ISIC_0064646,MEL,0,85.0,female,head/neck,BCN_0000846,ISIC_2019,test
+ISIC_0064654,BKL,5,70.0,male,anterior torso,BCN_0000963,ISIC_2019,test
+ISIC_0064693,MEL,0,80.0,female,head/neck,BCN_0002861,ISIC_2019,test
+ISIC_0064697,NV,4,30.0,female,anterior torso,BCN_0000683,ISIC_2019,test
+ISIC_0064768,NV,4,45.0,female,anterior torso,BCN_0003613,ISIC_2019,test
+ISIC_0064799,NV,4,65.0,female,upper extremity,BCN_0004724,ISIC_2019,test
+ISIC_0064808,NV,4,80.0,male,anterior torso,BCN_0002125,ISIC_2019,test
+ISIC_0064817,BKL,5,45.0,female,anterior torso,BCN_0001429,ISIC_2019,test
+ISIC_0064821,MEL,0,55.0,male,upper extremity,BCN_0005503,ISIC_2019,test
+ISIC_0064836,MEL,0,75.0,male,anterior torso,BCN_0000389,ISIC_2019,test
+ISIC_0064851,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0064882,NV,4,30.0,female,anterior torso,BCN_0000258,ISIC_2019,test
+ISIC_0064883,BKL,5,40.0,male,anterior torso,BCN_0003706,ISIC_2019,test
+ISIC_0064908,NV,4,35.0,female,anterior torso,BCN_0004932,ISIC_2019,test
+ISIC_0064922,NV,4,45.0,male,lower extremity,BCN_0001645,ISIC_2019,test
+ISIC_0065003,BKL,5,85.0,male,head/neck,BCN_0003183,ISIC_2019,test
+ISIC_0065023,MEL,0,55.0,female,lower extremity,BCN_0003347,ISIC_2019,test
+ISIC_0065031,BCC,1,65.0,male,head/neck,BCN_0002761,ISIC_2019,test
+ISIC_0065034,NV,4,45.0,female,anterior torso,BCN_0003613,ISIC_2019,test
+ISIC_0065039,MEL,0,45.0,female,anterior torso,BCN_0002543,ISIC_2019,test
+ISIC_0065044,BCC,1,65.0,female,lower extremity,BCN_0000494,ISIC_2019,test
+ISIC_0065049,BCC,1,70.0,female,head/neck,BCN_0001281,ISIC_2019,test
+ISIC_0065058,NV,4,45.0,male,anterior torso,BCN_0004968,ISIC_2019,test
+ISIC_0065074,NV,4,35.0,female,anterior torso,BCN_0001626,ISIC_2019,test
+ISIC_0065091,MEL,0,80.0,female,head/neck,BCN_0002861,ISIC_2019,test
+ISIC_0065105,NV,4,25.0,male,anterior torso,BCN_0003142,ISIC_2019,test
+ISIC_0065117,NV,4,25.0,male,head/neck,BCN_0001914,ISIC_2019,test
+ISIC_0065174,BCC,1,80.0,male,head/neck,BCN_0003889,ISIC_2019,test
+ISIC_0065181,MEL,0,55.0,female,head/neck,BCN_0001426,ISIC_2019,test
+ISIC_0065186,MEL,0,80.0,female,palms/soles,BCN_0005585,ISIC_2019,test
+ISIC_0065208,NV,4,45.0,female,anterior torso,BCN_0004924,ISIC_2019,test
+ISIC_0065210,MEL,0,80.0,female,head/neck,BCN_0002861,ISIC_2019,test
+ISIC_0065212,BCC,1,65.0,female,lower extremity,BCN_0004903,ISIC_2019,test
+ISIC_0065273,NV,4,30.0,male,upper extremity,BCN_0000159,ISIC_2019,test
+ISIC_0065277,NV,4,45.0,male,anterior torso,BCN_0003256,ISIC_2019,test
+ISIC_0065290,NV,4,40.0,female,anterior torso,BCN_0003718,ISIC_2019,test
+ISIC_0065293,BCC,1,60.0,female,anterior torso,BCN_0000772,ISIC_2019,test
+ISIC_0065294,NV,4,75.0,male,lower extremity,BCN_0003470,ISIC_2019,test
+ISIC_0065307,MEL,0,85.0,female,anterior torso,BCN_0002775,ISIC_2019,test
+ISIC_0065339,NV,4,45.0,male,anterior torso,BCN_0002731,ISIC_2019,test
+ISIC_0065341,MEL,0,35.0,female,anterior torso,BCN_0005581,ISIC_2019,test
+ISIC_0065345,BCC,1,80.0,male,head/neck,BCN_0003709,ISIC_2019,test
+ISIC_0065380,NV,4,35.0,male,anterior torso,BCN_0002807,ISIC_2019,test
+ISIC_0065399,BKL,5,75.0,female,anterior torso,BCN_0002157,ISIC_2019,test
+ISIC_0065428,BCC,1,80.0,male,anterior torso,BCN_0004428,ISIC_2019,test
+ISIC_0065441,NV,4,45.0,male,upper extremity,BCN_0001356,ISIC_2019,test
+ISIC_0065447,BCC,1,70.0,female,lower extremity,BCN_0004675,ISIC_2019,test
+ISIC_0065506,NV,4,50.0,male,lower extremity,BCN_0000925,ISIC_2019,test
+ISIC_0065538,AK,3,85.0,male,head/neck,BCN_0001310,ISIC_2019,test
+ISIC_0065546,BCC,1,50.0,male,upper extremity,BCN_0000985,ISIC_2019,test
+ISIC_0065567,BCC,1,75.0,male,head/neck,BCN_0005633,ISIC_2019,test
+ISIC_0065589,BCC,1,80.0,male,lower extremity,BCN_0001753,ISIC_2019,test
+ISIC_0065616,NV,4,65.0,male,anterior torso,BCN_0005573,ISIC_2019,test
+ISIC_0065619,NV,4,50.0,male,head/neck,BCN_0000647,ISIC_2019,test
+ISIC_0065623,NV,4,45.0,female,anterior torso,BCN_0004924,ISIC_2019,test
+ISIC_0065640,NV,4,45.0,male,upper extremity,BCN_0001356,ISIC_2019,test
+ISIC_0065649,BCC,1,65.0,male,head/neck,BCN_0002161,ISIC_2019,test
+ISIC_0065661,AK,3,85.0,male,head/neck,BCN_0004726,ISIC_2019,test
+ISIC_0065767,MEL,0,85.0,male,head/neck,BCN_0003667,ISIC_2019,test
+ISIC_0065772,BKL,5,80.0,female,head/neck,BCN_0000309,ISIC_2019,test
+ISIC_0065779,NV,4,10.0,female,lower extremity,BCN_0002747,ISIC_2019,test
+ISIC_0065806,MEL,0,85.0,female,anterior torso,BCN_0002775,ISIC_2019,test
+ISIC_0065808,NV,4,45.0,male,anterior torso,BCN_0002202,ISIC_2019,test
+ISIC_0065836,NV,4,30.0,male,anterior torso,BCN_0000757,ISIC_2019,test
+ISIC_0065837,NV,4,50.0,female,,BCN_0002642,ISIC_2019,test
+ISIC_0065843,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0065853,MEL,0,55.0,female,lower extremity,BCN_0003347,ISIC_2019,test
+ISIC_0065856,BCC,1,50.0,male,head/neck,BCN_0002303,ISIC_2019,test
+ISIC_0065859,BKL,5,45.0,female,anterior torso,BCN_0001429,ISIC_2019,test
+ISIC_0065927,MEL,0,35.0,female,anterior torso,BCN_0005581,ISIC_2019,test
+ISIC_0065935,BKL,5,50.0,female,lower extremity,BCN_0001701,ISIC_2019,test
+ISIC_0065940,NV,4,15.0,female,upper extremity,BCN_0004180,ISIC_2019,test
+ISIC_0065947,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0065960,AK,3,60.0,male,head/neck,BCN_0004266,ISIC_2019,test
+ISIC_0065968,NV,4,45.0,male,anterior torso,BCN_0001370,ISIC_2019,test
+ISIC_0065987,NV,4,65.0,female,upper extremity,BCN_0004724,ISIC_2019,test
+ISIC_0065992,AK,3,70.0,female,head/neck,BCN_0000079,ISIC_2019,test
+ISIC_0065995,NV,4,30.0,female,anterior torso,BCN_0000683,ISIC_2019,test
+ISIC_0066046,BKL,5,85.0,female,head/neck,BCN_0001679,ISIC_2019,test
+ISIC_0066051,BCC,1,80.0,male,anterior torso,BCN_0001546,ISIC_2019,test
+ISIC_0066068,NV,4,30.0,male,anterior torso,BCN_0004788,ISIC_2019,test
+ISIC_0066090,BCC,1,60.0,female,lower extremity,BCN_0002441,ISIC_2019,test
+ISIC_0066097,VASC,7,45.0,male,head/neck,BCN_0002688,ISIC_2019,test
+ISIC_0066099,NV,4,40.0,male,anterior torso,BCN_0004784,ISIC_2019,test
+ISIC_0066113,NV,4,10.0,female,lower extremity,BCN_0002747,ISIC_2019,test
+ISIC_0066138,BKL,5,60.0,male,anterior torso,BCN_0002521,ISIC_2019,test
+ISIC_0066209,MEL,0,60.0,female,upper extremity,BCN_0001995,ISIC_2019,test
+ISIC_0066220,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0066239,DF,6,60.0,female,lower extremity,BCN_0004500,ISIC_2019,test
+ISIC_0066282,BCC,1,70.0,male,upper extremity,BCN_0000840,ISIC_2019,test
+ISIC_0066301,BCC,1,75.0,male,head/neck,BCN_0005633,ISIC_2019,test
+ISIC_0066312,NV,4,35.0,female,anterior torso,BCN_0001172,ISIC_2019,test
+ISIC_0066321,NV,4,15.0,male,lower extremity,BCN_0004789,ISIC_2019,test
+ISIC_0066336,MEL,0,75.0,male,anterior torso,BCN_0000389,ISIC_2019,test
+ISIC_0066340,BCC,1,80.0,male,head/neck,BCN_0003889,ISIC_2019,test
+ISIC_0066346,NV,4,65.0,female,upper extremity,BCN_0004724,ISIC_2019,test
+ISIC_0066391,AK,3,80.0,female,head/neck,BCN_0000184,ISIC_2019,test
+ISIC_0066407,MEL,0,45.0,male,anterior torso,BCN_0005268,ISIC_2019,test
+ISIC_0066414,BCC,1,75.0,male,head/neck,BCN_0005633,ISIC_2019,test
+ISIC_0066434,NV,4,40.0,female,lower extremity,BCN_0005100,ISIC_2019,test
+ISIC_0066448,MEL,0,80.0,female,head/neck,BCN_0002861,ISIC_2019,test
+ISIC_0066481,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0066503,NV,4,40.0,female,lower extremity,BCN_0005100,ISIC_2019,test
+ISIC_0066506,MEL,0,85.0,female,anterior torso,BCN_0002775,ISIC_2019,test
+ISIC_0066508,NV,4,35.0,female,lower extremity,BCN_0000208,ISIC_2019,test
+ISIC_0066555,BCC,1,70.0,male,lower extremity,BCN_0001648,ISIC_2019,test
+ISIC_0066586,AK,3,70.0,female,head/neck,BCN_0000079,ISIC_2019,test
+ISIC_0066595,AK,3,80.0,female,head/neck,BCN_0000184,ISIC_2019,test
+ISIC_0066613,MEL,0,80.0,female,palms/soles,BCN_0005585,ISIC_2019,test
+ISIC_0066731,BKL,5,40.0,male,lower extremity,BCN_0003402,ISIC_2019,test
+ISIC_0066742,NV,4,40.0,male,anterior torso,BCN_0000720,ISIC_2019,test
+ISIC_0066743,BCC,1,45.0,male,anterior torso,BCN_0003837,ISIC_2019,test
+ISIC_0066772,NV,4,60.0,male,anterior torso,BCN_0004408,ISIC_2019,test
+ISIC_0066773,BKL,5,80.0,male,upper extremity,BCN_0005588,ISIC_2019,test
+ISIC_0066786,AK,3,65.0,male,anterior torso,BCN_0004795,ISIC_2019,test
+ISIC_0066814,NV,4,65.0,male,anterior torso,BCN_0001474,ISIC_2019,test
+ISIC_0066845,MEL,0,65.0,female,anterior torso,BCN_0002493,ISIC_2019,test
+ISIC_0066855,MEL,0,75.0,female,anterior torso,BCN_0003725,ISIC_2019,test
+ISIC_0066862,NV,4,45.0,female,anterior torso,BCN_0003613,ISIC_2019,test
+ISIC_0066876,NV,4,35.0,female,anterior torso,BCN_0001172,ISIC_2019,test
+ISIC_0066878,MEL,0,55.0,female,head/neck,BCN_0001426,ISIC_2019,test
+ISIC_0066895,AK,3,70.0,male,upper extremity,BCN_0002140,ISIC_2019,test
+ISIC_0066913,AK,3,80.0,female,head/neck,BCN_0000184,ISIC_2019,test
+ISIC_0066914,BKL,5,75.0,male,anterior torso,BCN_0003943,ISIC_2019,test
+ISIC_0066915,NV,4,50.0,female,upper extremity,BCN_0002164,ISIC_2019,test
+ISIC_0066952,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0066954,BCC,1,35.0,female,anterior torso,BCN_0001557,ISIC_2019,test
+ISIC_0066960,BCC,1,35.0,female,anterior torso,BCN_0001557,ISIC_2019,test
+ISIC_0067005,MEL,0,80.0,female,palms/soles,BCN_0005585,ISIC_2019,test
+ISIC_0067017,NV,4,45.0,female,anterior torso,BCN_0004924,ISIC_2019,test
+ISIC_0067021,BCC,1,65.0,female,lower extremity,BCN_0004903,ISIC_2019,test
+ISIC_0067044,SCC,2,80.0,female,upper extremity,BCN_0001439,ISIC_2019,test
+ISIC_0067055,BCC,1,85.0,male,upper extremity,BCN_0003149,ISIC_2019,test
+ISIC_0067087,BCC,1,70.0,male,anterior torso,BCN_0004787,ISIC_2019,test
+ISIC_0067098,BCC,1,65.0,female,upper extremity,BCN_0001908,ISIC_2019,test
+ISIC_0067102,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0067106,BCC,1,70.0,female,head/neck,BCN_0001281,ISIC_2019,test
+ISIC_0067146,BCC,1,75.0,male,upper extremity,BCN_0004994,ISIC_2019,test
+ISIC_0067156,NV,4,15.0,male,lower extremity,BCN_0004789,ISIC_2019,test
+ISIC_0067161,NV,4,0.0,female,palms/soles,BCN_0002581,ISIC_2019,test
+ISIC_0067168,NV,4,40.0,male,anterior torso,BCN_0000954,ISIC_2019,test
+ISIC_0067173,NV,4,50.0,male,anterior torso,BCN_0002082,ISIC_2019,test
+ISIC_0067175,BCC,1,45.0,male,anterior torso,BCN_0000256,ISIC_2019,test
+ISIC_0067177,AK,3,75.0,female,lower extremity,BCN_0002637,ISIC_2019,test
+ISIC_0067198,BCC,1,55.0,male,anterior torso,BCN_0002437,ISIC_2019,test
+ISIC_0067200,MEL,0,65.0,male,lower extremity,BCN_0003610,ISIC_2019,test
+ISIC_0067204,AK,3,55.0,male,anterior torso,BCN_0004832,ISIC_2019,test
+ISIC_0067243,MEL,0,80.0,female,head/neck,BCN_0002861,ISIC_2019,test
+ISIC_0067257,NV,4,40.0,male,anterior torso,BCN_0003754,ISIC_2019,test
+ISIC_0067258,BKL,5,80.0,male,upper extremity,BCN_0005588,ISIC_2019,test
+ISIC_0067278,BCC,1,65.0,female,lower extremity,BCN_0004903,ISIC_2019,test
+ISIC_0067281,BCC,1,55.0,male,anterior torso,BCN_0005672,ISIC_2019,test
+ISIC_0067317,MEL,0,45.0,female,anterior torso,BCN_0003140,ISIC_2019,test
+ISIC_0067335,MEL,0,75.0,male,head/neck,BCN_0003671,ISIC_2019,test
+ISIC_0067347,MEL,0,65.0,female,anterior torso,BCN_0002809,ISIC_2019,test
+ISIC_0067355,VASC,7,70.0,male,anterior torso,BCN_0005043,ISIC_2019,test
+ISIC_0067357,BCC,1,85.0,female,anterior torso,BCN_0002520,ISIC_2019,test
+ISIC_0067394,AK,3,70.0,male,head/neck,BCN_0004683,ISIC_2019,test
+ISIC_0067409,BCC,1,85.0,female,lower extremity,BCN_0001106,ISIC_2019,test
+ISIC_0067424,NV,4,50.0,male,anterior torso,BCN_0005544,ISIC_2019,test
+ISIC_0067425,AK,3,70.0,female,head/neck,BCN_0000079,ISIC_2019,test
+ISIC_0067429,BCC,1,85.0,female,lower extremity,BCN_0001106,ISIC_2019,test
+ISIC_0067457,NV,4,65.0,female,upper extremity,BCN_0004724,ISIC_2019,test
+ISIC_0067492,BCC,1,60.0,female,anterior torso,BCN_0000772,ISIC_2019,test
+ISIC_0067506,NV,4,50.0,male,head/neck,BCN_0000647,ISIC_2019,test
+ISIC_0067569,NV,4,50.0,female,anterior torso,BCN_0001773,ISIC_2019,test
+ISIC_0067573,NV,4,40.0,female,anterior torso,BCN_0005307,ISIC_2019,test
+ISIC_0067582,BKL,5,30.0,female,lower extremity,BCN_0004982,ISIC_2019,test
+ISIC_0067589,DF,6,40.0,male,anterior torso,BCN_0000853,ISIC_2019,test
+ISIC_0067603,NV,4,55.0,female,lower extremity,BCN_0000472,ISIC_2019,test
+ISIC_0067647,AK,3,65.0,female,lower extremity,BCN_0003544,ISIC_2019,test
+ISIC_0067649,NV,4,35.0,female,head/neck,BCN_0004030,ISIC_2019,test
+ISIC_0067691,NV,4,45.0,male,upper extremity,BCN_0001356,ISIC_2019,test
+ISIC_0067734,BKL,5,75.0,male,upper extremity,BCN_0002259,ISIC_2019,test
+ISIC_0067743,MEL,0,75.0,male,anterior torso,BCN_0001883,ISIC_2019,test
+ISIC_0067751,NV,4,45.0,male,lower extremity,BCN_0001645,ISIC_2019,test
+ISIC_0067763,NV,4,15.0,male,anterior torso,BCN_0003114,ISIC_2019,test
+ISIC_0067789,MEL,0,55.0,female,lower extremity,BCN_0003347,ISIC_2019,test
+ISIC_0067799,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0067814,BCC,1,80.0,female,head/neck,BCN_0001110,ISIC_2019,test
+ISIC_0067819,BCC,1,80.0,male,lower extremity,BCN_0001556,ISIC_2019,test
+ISIC_0067831,MEL,0,80.0,female,palms/soles,BCN_0005585,ISIC_2019,test
+ISIC_0067858,NV,4,75.0,male,anterior torso,BCN_0003097,ISIC_2019,test
+ISIC_0067892,BCC,1,80.0,female,lower extremity,BCN_0000083,ISIC_2019,test
+ISIC_0067893,MEL,0,75.0,male,anterior torso,BCN_0000389,ISIC_2019,test
+ISIC_0067905,MEL,0,80.0,female,anterior torso,BCN_0003725,ISIC_2019,test
+ISIC_0067910,BCC,1,85.0,female,lower extremity,BCN_0001106,ISIC_2019,test
+ISIC_0067945,AK,3,65.0,female,lower extremity,BCN_0003544,ISIC_2019,test
+ISIC_0067946,NV,4,45.0,male,anterior torso,BCN_0001370,ISIC_2019,test
+ISIC_0067953,MEL,0,75.0,female,lower extremity,BCN_0002073,ISIC_2019,test
+ISIC_0067970,NV,4,40.0,female,head/neck,BCN_0005474,ISIC_2019,test
+ISIC_0067993,BCC,1,65.0,male,head/neck,BCN_0002761,ISIC_2019,test
+ISIC_0067995,NV,4,45.0,female,anterior torso,BCN_0003613,ISIC_2019,test
+ISIC_0068064,MEL,0,80.0,female,palms/soles,BCN_0005585,ISIC_2019,test
+ISIC_0068080,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0068091,NV,4,50.0,female,anterior torso,BCN_0001773,ISIC_2019,test
+ISIC_0068098,NV,4,65.0,male,lower extremity,BCN_0001716,ISIC_2019,test
+ISIC_0068161,BCC,1,75.0,female,head/neck,BCN_0004778,ISIC_2019,test
+ISIC_0068174,NV,4,25.0,female,anterior torso,BCN_0004659,ISIC_2019,test
+ISIC_0068180,NV,4,5.0,female,upper extremity,BCN_0001271,ISIC_2019,test
+ISIC_0068186,BCC,1,80.0,male,anterior torso,BCN_0001710,ISIC_2019,test
+ISIC_0068210,NV,4,10.0,male,upper extremity,BCN_0004298,ISIC_2019,test
+ISIC_0068223,NV,4,50.0,male,anterior torso,BCN_0001653,ISIC_2019,test
+ISIC_0068225,NV,4,30.0,female,anterior torso,BCN_0000258,ISIC_2019,test
+ISIC_0068227,MEL,0,85.0,female,anterior torso,BCN_0002775,ISIC_2019,test
+ISIC_0068230,NV,4,20.0,male,head/neck,BCN_0000390,ISIC_2019,test
+ISIC_0068252,MEL,0,45.0,male,anterior torso,BCN_0003796,ISIC_2019,test
+ISIC_0068255,MEL,0,45.0,male,lower extremity,BCN_0000278,ISIC_2019,test
+ISIC_0068259,NV,4,45.0,female,anterior torso,BCN_0004924,ISIC_2019,test
+ISIC_0068271,NV,4,75.0,male,lower extremity,BCN_0003470,ISIC_2019,test
+ISIC_0068272,NV,4,45.0,female,anterior torso,BCN_0004924,ISIC_2019,test
+ISIC_0068273,MEL,0,65.0,male,lower extremity,BCN_0003610,ISIC_2019,test
+ISIC_0068339,BCC,1,85.0,male,upper extremity,BCN_0003657,ISIC_2019,test
+ISIC_0068350,BKL,5,60.0,female,anterior torso,BCN_0001150,ISIC_2019,test
+ISIC_0068354,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0068373,BCC,1,60.0,male,lower extremity,BCN_0003222,ISIC_2019,test
+ISIC_0068374,NV,4,15.0,male,lower extremity,BCN_0004789,ISIC_2019,test
+ISIC_0068383,MEL,0,70.0,male,anterior torso,BCN_0000627,ISIC_2019,test
+ISIC_0068385,MEL,0,85.0,female,anterior torso,BCN_0002775,ISIC_2019,test
+ISIC_0068386,NV,4,30.0,male,anterior torso,BCN_0002606,ISIC_2019,test
+ISIC_0068391,NV,4,40.0,male,anterior torso,BCN_0000281,ISIC_2019,test
+ISIC_0068392,BCC,1,60.0,female,lower extremity,BCN_0002441,ISIC_2019,test
+ISIC_0068420,MEL,0,75.0,male,anterior torso,BCN_0002762,ISIC_2019,test
+ISIC_0068458,NV,4,55.0,male,oral/genital,BCN_0002721,ISIC_2019,test
+ISIC_0068473,NV,4,50.0,male,anterior torso,BCN_0002082,ISIC_2019,test
+ISIC_0068481,SCC,2,75.0,female,lower extremity,BCN_0003324,ISIC_2019,test
+ISIC_0068491,NV,4,45.0,male,anterior torso,BCN_0002440,ISIC_2019,test
+ISIC_0068496,SCC,2,75.0,male,head/neck,BCN_0000395,ISIC_2019,test
+ISIC_0068533,BKL,5,85.0,female,head/neck,BCN_0001885,ISIC_2019,test
+ISIC_0068536,BCC,1,65.0,male,anterior torso,BCN_0005260,ISIC_2019,test
+ISIC_0068546,AK,3,70.0,female,head/neck,BCN_0004913,ISIC_2019,test
+ISIC_0068555,MEL,0,75.0,male,anterior torso,BCN_0001883,ISIC_2019,test
+ISIC_0068561,NV,4,80.0,female,head/neck,BCN_0002563,ISIC_2019,test
+ISIC_0068577,BKL,5,85.0,female,head/neck,BCN_0001679,ISIC_2019,test
+ISIC_0068595,NV,4,45.0,male,anterior torso,BCN_0002202,ISIC_2019,test
+ISIC_0068602,NV,4,30.0,male,anterior torso,BCN_0002606,ISIC_2019,test
+ISIC_0068639,BCC,1,75.0,male,anterior torso,BCN_0004130,ISIC_2019,test
+ISIC_0068652,NV,4,25.0,male,anterior torso,BCN_0005303,ISIC_2019,test
+ISIC_0068667,BCC,1,80.0,female,lower extremity,BCN_0001174,ISIC_2019,test
+ISIC_0068668,NV,4,40.0,female,anterior torso,BCN_0003718,ISIC_2019,test
+ISIC_0068671,NV,4,45.0,female,anterior torso,BCN_0004924,ISIC_2019,test
+ISIC_0068693,NV,4,65.0,male,lower extremity,BCN_0004019,ISIC_2019,test
+ISIC_0068697,NV,4,60.0,male,anterior torso,BCN_0003892,ISIC_2019,test
+ISIC_0068713,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0068716,BCC,1,50.0,female,anterior torso,BCN_0004332,ISIC_2019,test
+ISIC_0068726,NV,4,80.0,female,head/neck,BCN_0002563,ISIC_2019,test
+ISIC_0068727,MEL,0,75.0,male,anterior torso,BCN_0000389,ISIC_2019,test
+ISIC_0068756,SCC,2,55.0,female,lower extremity,BCN_0005683,ISIC_2019,test
+ISIC_0068779,SCC,2,75.0,female,lower extremity,BCN_0003324,ISIC_2019,test
+ISIC_0068786,BCC,1,85.0,female,head/neck,BCN_0003925,ISIC_2019,test
+ISIC_0068794,BKL,5,50.0,male,anterior torso,BCN_0000630,ISIC_2019,test
+ISIC_0068814,NV,4,45.0,female,anterior torso,BCN_0003613,ISIC_2019,test
+ISIC_0068829,NV,4,55.0,female,anterior torso,BCN_0001847,ISIC_2019,test
+ISIC_0068847,MEL,0,75.0,male,anterior torso,BCN_0001883,ISIC_2019,test
+ISIC_0068853,NV,4,40.0,female,head/neck,BCN_0005474,ISIC_2019,test
+ISIC_0068856,BCC,1,70.0,male,anterior torso,BCN_0002349,ISIC_2019,test
+ISIC_0068877,VASC,7,70.0,male,anterior torso,BCN_0005043,ISIC_2019,test
+ISIC_0068882,MEL,0,45.0,male,anterior torso,BCN_0003796,ISIC_2019,test
+ISIC_0068916,NV,4,40.0,male,upper extremity,BCN_0004830,ISIC_2019,test
+ISIC_0068927,NV,4,35.0,female,anterior torso,BCN_0002832,ISIC_2019,test
+ISIC_0068931,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0068948,NV,4,25.0,male,anterior torso,BCN_0005303,ISIC_2019,test
+ISIC_0068959,NV,4,30.0,male,head/neck,BCN_0002348,ISIC_2019,test
+ISIC_0069026,NV,4,50.0,male,anterior torso,BCN_0002082,ISIC_2019,test
+ISIC_0069059,MEL,0,75.0,female,lower extremity,BCN_0002073,ISIC_2019,test
+ISIC_0069065,MEL,0,80.0,female,palms/soles,BCN_0005585,ISIC_2019,test
+ISIC_0069080,NV,4,45.0,male,anterior torso,BCN_0000162,ISIC_2019,test
+ISIC_0069092,BCC,1,40.0,male,anterior torso,BCN_0004973,ISIC_2019,test
+ISIC_0069136,NV,4,30.0,female,lower extremity,BCN_0005484,ISIC_2019,test
+ISIC_0069137,NV,4,40.0,male,anterior torso,BCN_0000281,ISIC_2019,test
+ISIC_0069161,BCC,1,35.0,female,anterior torso,BCN_0002360,ISIC_2019,test
+ISIC_0069163,BCC,1,55.0,male,anterior torso,BCN_0002437,ISIC_2019,test
+ISIC_0069185,BCC,1,40.0,female,anterior torso,BCN_0000272,ISIC_2019,test
+ISIC_0069221,BKL,5,30.0,female,lower extremity,BCN_0000569,ISIC_2019,test
+ISIC_0069222,NV,4,10.0,male,upper extremity,BCN_0004298,ISIC_2019,test
+ISIC_0069227,NV,4,50.0,male,anterior torso,BCN_0001039,ISIC_2019,test
+ISIC_0069253,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0069254,MEL,0,55.0,female,head/neck,BCN_0001426,ISIC_2019,test
+ISIC_0069295,BCC,1,60.0,female,lower extremity,BCN_0002441,ISIC_2019,test
+ISIC_0069300,BCC,1,80.0,female,head/neck,BCN_0000573,ISIC_2019,test
+ISIC_0069312,BKL,5,65.0,female,upper extremity,BCN_0003426,ISIC_2019,test
+ISIC_0069343,NV,4,40.0,male,anterior torso,BCN_0003754,ISIC_2019,test
+ISIC_0069379,NV,4,50.0,male,lower extremity,BCN_0000925,ISIC_2019,test
+ISIC_0069380,MEL,0,85.0,female,head/neck,BCN_0000846,ISIC_2019,test
+ISIC_0069382,BCC,1,75.0,male,head/neck,BCN_0005633,ISIC_2019,test
+ISIC_0069394,NV,4,15.0,male,lower extremity,BCN_0004789,ISIC_2019,test
+ISIC_0069401,BKL,5,75.0,female,head/neck,BCN_0001982,ISIC_2019,test
+ISIC_0069403,NV,4,45.0,male,upper extremity,BCN_0001356,ISIC_2019,test
+ISIC_0069414,NV,4,25.0,female,anterior torso,BCN_0005299,ISIC_2019,test
+ISIC_0069458,BCC,1,85.0,male,anterior torso,BCN_0005098,ISIC_2019,test
+ISIC_0069459,MEL,0,45.0,male,anterior torso,BCN_0003796,ISIC_2019,test
+ISIC_0069522,BCC,1,85.0,female,anterior torso,BCN_0002520,ISIC_2019,test
+ISIC_0069545,NV,4,55.0,female,anterior torso,BCN_0001847,ISIC_2019,test
+ISIC_0069553,BCC,1,35.0,female,anterior torso,BCN_0002360,ISIC_2019,test
+ISIC_0069562,NV,4,35.0,female,anterior torso,BCN_0001172,ISIC_2019,test
+ISIC_0069583,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0069585,BKL,5,70.0,male,anterior torso,BCN_0000963,ISIC_2019,test
+ISIC_0069608,NV,4,40.0,female,anterior torso,BCN_0003970,ISIC_2019,test
+ISIC_0069611,NV,4,65.0,female,upper extremity,BCN_0004724,ISIC_2019,test
+ISIC_0069641,NV,4,20.0,male,head/neck,BCN_0000390,ISIC_2019,test
+ISIC_0069652,BCC,1,75.0,male,head/neck,BCN_0005633,ISIC_2019,test
+ISIC_0069679,BCC,1,60.0,male,lower extremity,BCN_0003222,ISIC_2019,test
+ISIC_0069695,SCC,2,85.0,male,lower extremity,BCN_0003720,ISIC_2019,test
+ISIC_0069703,BCC,1,40.0,female,head/neck,BCN_0005343,ISIC_2019,test
+ISIC_0069715,BCC,1,60.0,male,lower extremity,BCN_0003222,ISIC_2019,test
+ISIC_0069734,BCC,1,50.0,female,anterior torso,BCN_0005322,ISIC_2019,test
+ISIC_0069738,NV,4,40.0,female,anterior torso,BCN_0004987,ISIC_2019,test
+ISIC_0069743,MEL,0,30.0,male,anterior torso,BCN_0001096,ISIC_2019,test
+ISIC_0069753,MEL,0,55.0,female,head/neck,BCN_0001426,ISIC_2019,test
+ISIC_0069754,BCC,1,35.0,female,anterior torso,BCN_0002360,ISIC_2019,test
+ISIC_0069781,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0069790,BKL,5,40.0,male,lower extremity,BCN_0003402,ISIC_2019,test
+ISIC_0069831,BCC,1,85.0,male,head/neck,BCN_0000333,ISIC_2019,test
+ISIC_0069840,BCC,1,55.0,female,lower extremity,BCN_0001215,ISIC_2019,test
+ISIC_0069842,NV,4,55.0,male,anterior torso,BCN_0000104,ISIC_2019,test
+ISIC_0069862,NV,4,85.0,female,lower extremity,BCN_0001486,ISIC_2019,test
+ISIC_0069882,NV,4,15.0,female,upper extremity,BCN_0004180,ISIC_2019,test
+ISIC_0069888,BCC,1,65.0,female,lower extremity,BCN_0004903,ISIC_2019,test
+ISIC_0069910,NV,4,50.0,female,,BCN_0002642,ISIC_2019,test
+ISIC_0069919,NV,4,45.0,female,anterior torso,BCN_0003613,ISIC_2019,test
+ISIC_0069924,NV,4,50.0,male,anterior torso,BCN_0005544,ISIC_2019,test
+ISIC_0069937,NV,4,45.0,female,anterior torso,BCN_0001244,ISIC_2019,test
+ISIC_0069943,SCC,2,75.0,female,lower extremity,BCN_0004265,ISIC_2019,test
+ISIC_0069972,BCC,1,80.0,male,head/neck,BCN_0003889,ISIC_2019,test
+ISIC_0069985,NV,4,45.0,male,anterior torso,BCN_0004334,ISIC_2019,test
+ISIC_0069998,BKL,5,85.0,female,head/neck,BCN_0001885,ISIC_2019,test
+ISIC_0070027,BCC,1,65.0,male,head/neck,BCN_0002161,ISIC_2019,test
+ISIC_0070044,NV,4,45.0,male,upper extremity,BCN_0001356,ISIC_2019,test
+ISIC_0070053,BCC,1,75.0,male,head/neck,BCN_0005633,ISIC_2019,test
+ISIC_0070073,BKL,5,45.0,female,anterior torso,BCN_0005514,ISIC_2019,test
+ISIC_0070102,BCC,1,80.0,male,head/neck,BCN_0003889,ISIC_2019,test
+ISIC_0070140,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0070146,BCC,1,85.0,male,upper extremity,BCN_0003657,ISIC_2019,test
+ISIC_0070151,BCC,1,80.0,male,head/neck,BCN_0001593,ISIC_2019,test
+ISIC_0070165,BCC,1,45.0,male,anterior torso,BCN_0003606,ISIC_2019,test
+ISIC_0070207,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0070219,BKL,5,85.0,male,lower extremity,BCN_0000722,ISIC_2019,test
+ISIC_0070225,NV,4,40.0,male,upper extremity,BCN_0004830,ISIC_2019,test
+ISIC_0070233,BCC,1,70.0,male,lower extremity,BCN_0001648,ISIC_2019,test
+ISIC_0070237,BCC,1,40.0,female,lower extremity,BCN_0002768,ISIC_2019,test
+ISIC_0070241,BKL,5,55.0,female,lower extremity,BCN_0005213,ISIC_2019,test
+ISIC_0070244,NV,4,25.0,male,lower extremity,BCN_0003897,ISIC_2019,test
+ISIC_0070264,BCC,1,65.0,male,upper extremity,BCN_0003956,ISIC_2019,test
+ISIC_0070266,BCC,1,30.0,female,lower extremity,BCN_0000053,ISIC_2019,test
+ISIC_0070267,NV,4,20.0,male,head/neck,BCN_0000390,ISIC_2019,test
+ISIC_0070271,NV,4,65.0,male,anterior torso,BCN_0001474,ISIC_2019,test
+ISIC_0070297,AK,3,55.0,male,head/neck,BCN_0001387,ISIC_2019,test
+ISIC_0070313,MEL,0,85.0,male,upper extremity,BCN_0004004,ISIC_2019,test
+ISIC_0070316,MEL,0,85.0,male,head/neck,BCN_0003667,ISIC_2019,test
+ISIC_0070344,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0070364,MEL,0,85.0,female,head/neck,BCN_0000846,ISIC_2019,test
+ISIC_0070380,MEL,0,55.0,female,lower extremity,BCN_0003347,ISIC_2019,test
+ISIC_0070390,BCC,1,80.0,male,lower extremity,BCN_0004923,ISIC_2019,test
+ISIC_0070395,NV,4,45.0,male,anterior torso,BCN_0002731,ISIC_2019,test
+ISIC_0070438,NV,4,65.0,male,lower extremity,BCN_0001716,ISIC_2019,test
+ISIC_0070448,BKL,5,50.0,male,anterior torso,BCN_0000480,ISIC_2019,test
+ISIC_0070461,BCC,1,55.0,female,lower extremity,BCN_0001215,ISIC_2019,test
+ISIC_0070472,BCC,1,70.0,male,head/neck,BCN_0003818,ISIC_2019,test
+ISIC_0070483,SCC,2,80.0,male,head/neck,BCN_0005316,ISIC_2019,test
+ISIC_0070492,BCC,1,60.0,female,anterior torso,BCN_0000772,ISIC_2019,test
+ISIC_0070513,NV,4,15.0,male,lower extremity,BCN_0004789,ISIC_2019,test
+ISIC_0070532,BCC,1,60.0,female,lower extremity,BCN_0005554,ISIC_2019,test
+ISIC_0070554,NV,4,50.0,male,head/neck,BCN_0000647,ISIC_2019,test
+ISIC_0070571,NV,4,45.0,male,anterior torso,BCN_0002440,ISIC_2019,test
+ISIC_0070577,NV,4,85.0,female,lower extremity,BCN_0001486,ISIC_2019,test
+ISIC_0070581,MEL,0,65.0,female,anterior torso,BCN_0002809,ISIC_2019,test
+ISIC_0070643,AK,3,70.0,female,head/neck,BCN_0000079,ISIC_2019,test
+ISIC_0070679,NV,4,20.0,male,head/neck,BCN_0000390,ISIC_2019,test
+ISIC_0070688,BKL,5,40.0,male,anterior torso,BCN_0004569,ISIC_2019,test
+ISIC_0070707,NV,4,60.0,female,upper extremity,BCN_0000457,ISIC_2019,test
+ISIC_0070713,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0070720,NV,4,75.0,male,anterior torso,BCN_0004165,ISIC_2019,test
+ISIC_0070737,AK,3,70.0,female,head/neck,BCN_0004865,ISIC_2019,test
+ISIC_0070738,MEL,0,70.0,female,anterior torso,BCN_0002675,ISIC_2019,test
+ISIC_0070743,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0070748,BCC,1,65.0,male,anterior torso,BCN_0005260,ISIC_2019,test
+ISIC_0070765,NV,4,50.0,male,lower extremity,BCN_0004465,ISIC_2019,test
+ISIC_0070784,MEL,0,45.0,female,anterior torso,BCN_0000229,ISIC_2019,test
+ISIC_0070791,BCC,1,80.0,male,anterior torso,BCN_0001546,ISIC_2019,test
+ISIC_0070798,BCC,1,70.0,male,anterior torso,BCN_0005480,ISIC_2019,test
+ISIC_0070809,MEL,0,60.0,male,anterior torso,BCN_0003083,ISIC_2019,test
+ISIC_0070812,BKL,5,85.0,female,head/neck,BCN_0001679,ISIC_2019,test
+ISIC_0070819,NV,4,30.0,male,head/neck,BCN_0002348,ISIC_2019,test
+ISIC_0070822,MEL,0,65.0,male,lower extremity,BCN_0003610,ISIC_2019,test
+ISIC_0070824,BCC,1,80.0,male,anterior torso,BCN_0004840,ISIC_2019,test
+ISIC_0070856,MEL,0,80.0,female,anterior torso,BCN_0003196,ISIC_2019,test
+ISIC_0070859,BKL,5,70.0,male,anterior torso,BCN_0005454,ISIC_2019,test
+ISIC_0070864,NV,4,40.0,female,anterior torso,BCN_0005307,ISIC_2019,test
+ISIC_0070877,AK,3,70.0,female,head/neck,BCN_0000079,ISIC_2019,test
+ISIC_0070880,BCC,1,70.0,male,anterior torso,BCN_0005480,ISIC_2019,test
+ISIC_0070885,NV,4,10.0,female,lower extremity,BCN_0002747,ISIC_2019,test
+ISIC_0070901,BCC,1,70.0,female,head/neck,BCN_0001281,ISIC_2019,test
+ISIC_0070923,NV,4,25.0,female,anterior torso,BCN_0004290,ISIC_2019,test
+ISIC_0070935,BCC,1,85.0,female,lower extremity,BCN_0001106,ISIC_2019,test
+ISIC_0070959,MEL,0,70.0,female,anterior torso,BCN_0002675,ISIC_2019,test
+ISIC_0070961,MEL,0,80.0,female,anterior torso,BCN_0003725,ISIC_2019,test
+ISIC_0071008,BCC,1,45.0,male,anterior torso,BCN_0000612,ISIC_2019,test
+ISIC_0071020,AK,3,80.0,female,upper extremity,BCN_0005596,ISIC_2019,test
+ISIC_0071026,NV,4,45.0,male,anterior torso,BCN_0000673,ISIC_2019,test
+ISIC_0071030,BCC,1,65.0,male,upper extremity,BCN_0003956,ISIC_2019,test
+ISIC_0071042,NV,4,0.0,female,palms/soles,BCN_0002581,ISIC_2019,test
+ISIC_0071045,MEL,0,40.0,female,anterior torso,BCN_0004708,ISIC_2019,test
+ISIC_0071048,MEL,0,75.0,male,anterior torso,BCN_0001883,ISIC_2019,test
+ISIC_0071066,NV,4,45.0,male,lower extremity,BCN_0001645,ISIC_2019,test
+ISIC_0071156,BCC,1,60.0,male,anterior torso,BCN_0003810,ISIC_2019,test
+ISIC_0071186,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0071245,MEL,0,45.0,male,lower extremity,BCN_0000278,ISIC_2019,test
+ISIC_0071257,MEL,0,35.0,female,anterior torso,BCN_0005581,ISIC_2019,test
+ISIC_0071277,NV,4,15.0,male,anterior torso,BCN_0003114,ISIC_2019,test
+ISIC_0071335,MEL,0,60.0,female,palms/soles,BCN_0003403,ISIC_2019,test
+ISIC_0071386,NV,4,45.0,male,anterior torso,BCN_0001370,ISIC_2019,test
+ISIC_0071397,BCC,1,85.0,female,lower extremity,BCN_0001106,ISIC_2019,test
+ISIC_0071399,BKL,5,70.0,female,head/neck,BCN_0004111,ISIC_2019,test
+ISIC_0071423,AK,3,55.0,male,head/neck,BCN_0001387,ISIC_2019,test
+ISIC_0071441,BCC,1,80.0,female,head/neck,BCN_0001110,ISIC_2019,test
+ISIC_0071464,NV,4,40.0,male,anterior torso,BCN_0004784,ISIC_2019,test
+ISIC_0071481,NV,4,50.0,female,upper extremity,BCN_0002164,ISIC_2019,test
+ISIC_0071486,NV,4,45.0,male,upper extremity,BCN_0004484,ISIC_2019,test
+ISIC_0071493,NV,4,35.0,female,anterior torso,BCN_0004932,ISIC_2019,test
+ISIC_0071498,NV,4,45.0,female,anterior torso,BCN_0004924,ISIC_2019,test
+ISIC_0071505,NV,4,40.0,female,anterior torso,BCN_0005307,ISIC_2019,test
+ISIC_0071507,NV,4,25.0,male,anterior torso,BCN_0002513,ISIC_2019,test
+ISIC_0071535,AK,3,70.0,female,head/neck,BCN_0000079,ISIC_2019,test
+ISIC_0071554,NV,4,50.0,female,palms/soles,BCN_0002126,ISIC_2019,test
+ISIC_0071557,VASC,7,70.0,male,anterior torso,BCN_0005043,ISIC_2019,test
+ISIC_0071604,BCC,1,35.0,female,anterior torso,BCN_0001557,ISIC_2019,test
+ISIC_0071606,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0071629,BKL,5,30.0,female,lower extremity,BCN_0004982,ISIC_2019,test
+ISIC_0071641,NV,4,50.0,male,lower extremity,BCN_0000442,ISIC_2019,test
+ISIC_0071646,BCC,1,85.0,male,anterior torso,BCN_0005098,ISIC_2019,test
+ISIC_0071666,MEL,0,35.0,female,anterior torso,BCN_0005581,ISIC_2019,test
+ISIC_0071683,BKL,5,75.0,female,head/neck,BCN_0001982,ISIC_2019,test
+ISIC_0071691,NV,4,80.0,female,head/neck,BCN_0002563,ISIC_2019,test
+ISIC_0071718,NV,4,50.0,male,anterior torso,BCN_0002082,ISIC_2019,test
+ISIC_0071758,BCC,1,60.0,female,lower extremity,BCN_0005554,ISIC_2019,test
+ISIC_0071793,BKL,5,85.0,female,head/neck,BCN_0002404,ISIC_2019,test
+ISIC_0071794,BCC,1,70.0,female,lower extremity,BCN_0004675,ISIC_2019,test
+ISIC_0071814,NV,4,75.0,male,lower extremity,BCN_0003470,ISIC_2019,test
+ISIC_0071817,SCC,2,55.0,female,lower extremity,BCN_0005683,ISIC_2019,test
+ISIC_0071831,BKL,5,40.0,male,anterior torso,BCN_0004569,ISIC_2019,test
+ISIC_0071859,BCC,1,55.0,male,anterior torso,BCN_0002437,ISIC_2019,test
+ISIC_0071860,NV,4,35.0,female,anterior torso,BCN_0001626,ISIC_2019,test
+ISIC_0071865,MEL,0,40.0,male,anterior torso,BCN_0003468,ISIC_2019,test
+ISIC_0071872,NV,4,60.0,male,head/neck,BCN_0003299,ISIC_2019,test
+ISIC_0071882,BCC,1,85.0,female,anterior torso,BCN_0002520,ISIC_2019,test
+ISIC_0071887,SCC,2,55.0,female,lower extremity,BCN_0005683,ISIC_2019,test
+ISIC_0071909,NV,4,45.0,male,anterior torso,BCN_0004968,ISIC_2019,test
+ISIC_0071917,BCC,1,80.0,female,head/neck,BCN_0000573,ISIC_2019,test
+ISIC_0071947,NV,4,80.0,female,anterior torso,BCN_0003588,ISIC_2019,test
+ISIC_0071950,MEL,0,40.0,female,anterior torso,BCN_0004708,ISIC_2019,test
+ISIC_0071957,MEL,0,45.0,male,upper extremity,BCN_0001603,ISIC_2019,test
+ISIC_0071967,BCC,1,80.0,female,lower extremity,BCN_0000083,ISIC_2019,test
+ISIC_0071968,BCC,1,60.0,male,anterior torso,BCN_0003810,ISIC_2019,test
+ISIC_0071986,NV,4,40.0,female,head/neck,BCN_0005474,ISIC_2019,test
+ISIC_0072036,NV,4,40.0,female,anterior torso,BCN_0005307,ISIC_2019,test
+ISIC_0072043,NV,4,50.0,female,anterior torso,BCN_0001925,ISIC_2019,test
+ISIC_0072063,MEL,0,55.0,female,lower extremity,BCN_0003347,ISIC_2019,test
+ISIC_0072077,MEL,0,45.0,female,anterior torso,BCN_0000229,ISIC_2019,test
+ISIC_0072095,NV,4,40.0,female,lower extremity,BCN_0003916,ISIC_2019,test
+ISIC_0072101,MEL,0,65.0,male,lower extremity,BCN_0003610,ISIC_2019,test
+ISIC_0072114,SCC,2,80.0,female,upper extremity,BCN_0001439,ISIC_2019,test
+ISIC_0072129,BCC,1,55.0,male,anterior torso,BCN_0003929,ISIC_2019,test
+ISIC_0072151,MEL,0,60.0,female,upper extremity,BCN_0000339,ISIC_2019,test
+ISIC_0072164,NV,4,45.0,male,upper extremity,BCN_0001356,ISIC_2019,test
+ISIC_0072173,MEL,0,75.0,male,anterior torso,BCN_0000389,ISIC_2019,test
+ISIC_0072174,MEL,0,75.0,male,anterior torso,BCN_0000389,ISIC_2019,test
+ISIC_0072176,BCC,1,60.0,male,anterior torso,BCN_0003330,ISIC_2019,test
+ISIC_0072183,NV,4,15.0,male,anterior torso,BCN_0003114,ISIC_2019,test
+ISIC_0072189,BCC,1,55.0,male,anterior torso,BCN_0005672,ISIC_2019,test
+ISIC_0072204,MEL,0,55.0,female,head/neck,BCN_0001426,ISIC_2019,test
+ISIC_0072211,BCC,1,45.0,female,anterior torso,BCN_0003199,ISIC_2019,test
+ISIC_0072282,NV,4,50.0,male,anterior torso,BCN_0001039,ISIC_2019,test
+ISIC_0072287,MEL,0,65.0,male,lower extremity,BCN_0003610,ISIC_2019,test
+ISIC_0072313,NV,4,30.0,female,lower extremity,BCN_0005484,ISIC_2019,test
+ISIC_0072320,NV,4,15.0,female,upper extremity,BCN_0004180,ISIC_2019,test
+ISIC_0072324,NV,4,40.0,female,anterior torso,BCN_0003276,ISIC_2019,test
+ISIC_0072356,BCC,1,45.0,male,anterior torso,BCN_0000612,ISIC_2019,test
+ISIC_0072364,AK,3,85.0,female,head/neck,BCN_0002551,ISIC_2019,test
+ISIC_0072380,MEL,0,75.0,male,anterior torso,BCN_0000389,ISIC_2019,test
+ISIC_0072393,MEL,0,75.0,male,anterior torso,BCN_0001883,ISIC_2019,test
+ISIC_0072420,NV,4,45.0,male,anterior torso,BCN_0002440,ISIC_2019,test
+ISIC_0072432,NV,4,60.0,male,anterior torso,BCN_0004408,ISIC_2019,test
+ISIC_0072467,NV,4,45.0,male,anterior torso,BCN_0004334,ISIC_2019,test
+ISIC_0072479,VASC,7,45.0,male,head/neck,BCN_0002688,ISIC_2019,test
+ISIC_0072499,SCC,2,50.0,female,lower extremity,BCN_0002552,ISIC_2019,test
+ISIC_0072519,SCC,2,55.0,male,head/neck,BCN_0002993,ISIC_2019,test
+ISIC_0072601,MEL,0,80.0,female,head/neck,BCN_0002861,ISIC_2019,test
+ISIC_0072604,NV,4,40.0,male,anterior torso,BCN_0000954,ISIC_2019,test
+ISIC_0072611,NV,4,50.0,female,palms/soles,BCN_0002126,ISIC_2019,test
+ISIC_0072625,BCC,1,80.0,male,lower extremity,BCN_0001753,ISIC_2019,test
+ISIC_0072626,MEL,0,70.0,female,anterior torso,BCN_0002675,ISIC_2019,test
+ISIC_0072658,BKL,5,85.0,female,head/neck,BCN_0001679,ISIC_2019,test
+ISIC_0072660,BCC,1,50.0,female,anterior torso,BCN_0002411,ISIC_2019,test
+ISIC_0072673,BCC,1,50.0,male,head/neck,BCN_0002303,ISIC_2019,test
+ISIC_0072690,NV,4,45.0,female,anterior torso,BCN_0001244,ISIC_2019,test
+ISIC_0072731,BCC,1,45.0,female,anterior torso,BCN_0000744,ISIC_2019,test
+ISIC_0072747,MEL,0,80.0,female,palms/soles,BCN_0005585,ISIC_2019,test
+ISIC_0072748,MEL,0,70.0,male,anterior torso,BCN_0000627,ISIC_2019,test
+ISIC_0072749,NV,4,50.0,male,anterior torso,BCN_0001653,ISIC_2019,test
+ISIC_0072755,MEL,0,75.0,male,anterior torso,BCN_0001883,ISIC_2019,test
+ISIC_0072760,NV,4,5.0,female,upper extremity,BCN_0001271,ISIC_2019,test
+ISIC_0072761,BCC,1,80.0,male,lower extremity,BCN_0001753,ISIC_2019,test
+ISIC_0072767,NV,4,45.0,female,anterior torso,BCN_0003047,ISIC_2019,test
+ISIC_0072813,BCC,1,40.0,female,lower extremity,BCN_0002768,ISIC_2019,test
+ISIC_0072815,BKL,5,70.0,female,head/neck,BCN_0004111,ISIC_2019,test
+ISIC_0072824,MEL,0,75.0,male,head/neck,BCN_0003671,ISIC_2019,test
+ISIC_0072839,BCC,1,85.0,male,upper extremity,BCN_0002052,ISIC_2019,test
+ISIC_0072855,NV,4,45.0,female,anterior torso,BCN_0003047,ISIC_2019,test
+ISIC_0072877,BCC,1,55.0,female,lower extremity,BCN_0001215,ISIC_2019,test
+ISIC_0072917,MEL,0,85.0,male,anterior torso,BCN_0004264,ISIC_2019,test
+ISIC_0072931,BCC,1,55.0,female,lower extremity,BCN_0001215,ISIC_2019,test
+ISIC_0072940,AK,3,85.0,male,head/neck,BCN_0004726,ISIC_2019,test
+ISIC_0072943,NV,4,35.0,female,anterior torso,BCN_0001626,ISIC_2019,test
+ISIC_0072962,NV,4,45.0,female,anterior torso,BCN_0004924,ISIC_2019,test
+ISIC_0072970,DF,6,60.0,female,lower extremity,BCN_0004500,ISIC_2019,test
+ISIC_0072975,NV,4,5.0,female,upper extremity,BCN_0001271,ISIC_2019,test
+ISIC_0072983,MEL,0,75.0,male,anterior torso,BCN_0000389,ISIC_2019,test
+ISIC_0072998,NV,4,40.0,female,anterior torso,BCN_0003276,ISIC_2019,test
+ISIC_0073008,NV,4,40.0,male,anterior torso,BCN_0003754,ISIC_2019,test
+ISIC_0073066,BCC,1,80.0,male,anterior torso,BCN_0001710,ISIC_2019,test
+ISIC_0073092,NV,4,45.0,female,anterior torso,BCN_0004924,ISIC_2019,test
+ISIC_0073104,BKL,5,30.0,female,lower extremity,BCN_0000569,ISIC_2019,test
+ISIC_0073111,BCC,1,40.0,male,anterior torso,BCN_0004973,ISIC_2019,test
+ISIC_0073123,BCC,1,80.0,male,anterior torso,BCN_0004840,ISIC_2019,test
+ISIC_0073135,NV,4,10.0,female,lower extremity,BCN_0002747,ISIC_2019,test
+ISIC_0073143,MEL,0,80.0,female,head/neck,BCN_0002861,ISIC_2019,test
+ISIC_0073170,BCC,1,45.0,female,anterior torso,BCN_0000744,ISIC_2019,test
+ISIC_0073172,BCC,1,75.0,male,head/neck,BCN_0005633,ISIC_2019,test
+ISIC_0073175,NV,4,65.0,male,upper extremity,BCN_0001155,ISIC_2019,test
+ISIC_0073183,NV,4,35.0,female,anterior torso,BCN_0002832,ISIC_2019,test
+ISIC_0073198,AK,3,85.0,female,,BCN_0001154,ISIC_2019,test
+ISIC_0073209,NV,4,45.0,female,anterior torso,BCN_0003613,ISIC_2019,test
+ISIC_0073214,AK,3,70.0,male,head/neck,BCN_0000257,ISIC_2019,test
+ISIC_0073229,BCC,1,55.0,male,anterior torso,BCN_0000063,ISIC_2019,test
+ISIC_0073235,BKL,5,45.0,female,anterior torso,BCN_0001429,ISIC_2019,test
+ISIC_0073245,NV,4,45.0,female,upper extremity,BCN_0003359,ISIC_2019,test
+ISIC_0073247,BCC,1,85.0,female,head/neck,BCN_0003925,ISIC_2019,test

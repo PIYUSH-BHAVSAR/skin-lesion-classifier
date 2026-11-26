@@ -1,0 +1,217 @@
+# =============================================================
+# Python
+# =============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# =============================================================
+# Jupyter
+# =============================================================
+.ipynb_checkpoints/
+*.ipynb~
+
+# =============================================================
+# Environment / Secrets
+# =============================================================
+.env
+# .env.example is INCLUDED (template only, no real values)
+
+# =============================================================
+# Dataset — full image directories (too large, download separately)
+# =============================================================
+dataset/ddi/*.png
+dataset/ddi/*.jpg
+dataset/ISIC_2019_Training_Input/
+dataset/ISIC_2019_Test_Input/
+dataset/padufes/images/
+dataset/dermacon/DATASET/
+dataset/*.zip
+dataset/Redivis-files-*.csv
+DDI_REPO/
+
+# =============================================================
+# Data cache and raw
+# =============================================================
+data/raw/
+data/cache/
+
+# =============================================================
+# Model checkpoints (.pth / .pt — large binaries)
+# =============================================================
+checkpoints/
+checkpoints_OLD_DISCARD/
+outputs/checkpoints/
+archive/
+*.pth
+*.pt
+*.ckpt
+
+# =============================================================
+# Training logs and tensorboard events
+# =============================================================
+outputs/logs/
+logs_OLD_DISCARD/
+training.log
+*.log
+outputs/logs/**
+
+# =============================================================
+# SHAP binary data
+# =============================================================
+outputs/reports/shap/shap_values.npy
+outputs/reports/abcd/debug_segmentation/
+
+# =============================================================
+# Outputs — development test artifacts (contain user data)
+# =============================================================
+outputs/api_test_results.json
+outputs/comprehensive_test_results.json
+outputs/created_users.json
+outputs/jwt_validation_test_results.json
+outputs/mock_test_tokens.json
+outputs/test_tokens.json
+outputs/test_users.json
+outputs/test_users_created.json
+outputs/test_users_sql.json
+
+# =============================================================
+# Frontend / Node
+# =============================================================
+node_modules/
+frontend/node_modules/
+frontend/dist/
+ppt/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# =============================================================
+# Root-level development / debug / fix scripts
+# (not part of the ML/API codebase)
+# =============================================================
+add_user.py
+analyse_bugs.py
+check_ckpt.py
+check_env.py
+check_roles_table.py
+check_transfer.py
+create_admin_user.py
+create_mock_jwt_tokens.py
+create_test_users.py
+create_test_users_fixed.py
+create_test_users_sql_direct.py
+debug_jwt_test.py
+debug_login.py
+fix_admin_user.py
+fix_all_roles.py
+fix_test_users.py
+fix_user_metadata.py
+get_test_tokens.py
+patch_admin_direct.py
+recreate_admin.py
+sanity_check.py
+test_all_imports.py
+test_api_endpoints.py
+test_api_with_jwt.py
+test_comprehensive_e2e.py
+test_dataloader.py
+test_jwt_complete.py
+test_jwt_mock.py
+test_phase4_imports.py
+test_phase5.py
+test_registry.py
+test_single_endpoint.py
+test_supabase_connection.py
+verify_fixes.py
+verify_training_ready.py
+
+# =============================================================
+# Root-level PowerShell / batch setup scripts
+# =============================================================
+archive_phase2_bad.ps1
+archive_run.ps1
+phase0_setup.ps1
+phase1_verify.ps1
+setup_environment.bat
+
+# =============================================================
+# Markdown files that were development update/tracking notes
+# =============================================================
+FULL_AUDIT.MD
+MORNING_VERIFICATION_PLAN.md
+PHASE_11_QUICK_START.md
+QUICK_TEST_REFERENCE.md
+implementation_plan.md
+implementation_plan_updated_ for_accuracy.md
+README_DOCUMENTATION.md
+API_DOCUMENTATION_SUMMARY.md
+API_ENDPOINTS_DOCUMENTATION.md
+API_ENDPOINTS_REFERENCE.md
+API_TEST_GUIDE.md
+# Root-level duplicates — canonical versions are in docs/
+ADMIN_PANEL_GUIDE.md
+API_ENDPOINTS_COMPLETE.md
+API_EXAMPLES_CURL_POSTMAN.md
+API_WORKFLOWS.md
+JWT_AUTH_IMPLEMENTATION_SUMMARY.md
+SUPABASE_SETUP_GUIDE.md
+clinical_data_validation.md
+dataset_audit.md
+
+# These duplicates exist in frontend/ — block them
+frontend/ADMIN_PANEL_GUIDE.md
+frontend/API_ENDPOINTS_COMPLETE.md
+frontend/ui.md
+
+# =============================================================
+# Misc
+# =============================================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+.idea/
+.vscode/settings.json
+*.code-workspace
+
+# Data audit/report files at root (superseded by outputs/reports/)
+data_audit_report.json
+
+# Root-level utility scripts that are not part of the core codebase
+show_results.py
+generate_report_figures.py
+evaluate_on_isic_test.py
+
+# Sanity check report (dev artifact)
+results/sanity_check_report.json
+
+# PPT generator (not core project code)
+ppt/
+
+# DDI repo clone (original paper code, not this project's code)
+DDI_REPO/

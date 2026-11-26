@@ -1,0 +1,24 @@
+{
+  "selected_model": "efficientnet_b3_tta",
+  "selected_checkpoint": "checkpoints/phase_1/efficientnet_b3/best_model.pth",
+  "selection_rationale": "EfficientNet-B3 + TTA and Weighted Ensemble + TTA are statistically indistinguishable on primary metrics (balanced_accuracy delta < 0.001, F1_macro delta < 0.001). Ensemble requires 2x inference compute with no meaningful gain on primary metric.",
+  "final_model_metrics": {
+    "accuracy":          0.7922,
+    "balanced_accuracy": 0.6440,
+    "f1_macro":          0.6354,
+    "f1_weighted":       0.7887,
+    "auc_roc_macro":     0.8891,
+    "selected_as_final": true
+  },
+  "ensemble_metrics": {
+    "accuracy":          0.7906,
+    "balanced_accuracy": 0.6435,
+    "f1_macro":          0.6359,
+    "f1_weighted":       0.7880,
+    "auc_roc_macro":     0.9042,
+    "selected_as_final": false,
+    "reason_not_selected": "Compute cost at inference (2x model load, 2x forward pass per prediction) with no statistically meaningful gain on balanced_accuracy or F1_macro vs EfficientNet-B3 + TTA alone. AUC-ROC advantage (0.904 vs 0.889) acknowledged but not sufficient to justify doubled inference cost."
+  },
+  "downstream_phases_use_checkpoint": "checkpoints/phase_1/efficientnet_b3/best_model.pth",
+  "note": "All ensemble results retained in all_metrics.json as documented evaluated alternative."
+}

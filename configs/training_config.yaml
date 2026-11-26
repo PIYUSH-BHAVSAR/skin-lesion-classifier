@@ -1,0 +1,312 @@
+# Training Configuration - Implementation Plan §3-5
+# Defines hyperparameters, model settings, and training procedures for Phase 1 and Phase 2
+
+# Phase 1: Baseline Single-Modality Model (§3)
+phase_1:
+  name: "Phase 1 - Baseline Single-Modality"
+  description: "ResNet-50 trained on ISIC 2019 using image-only data"
+  
+  # Model architecture
+  model:
+    backbone: "resnet50"
+    pretrained: true
+    num_classes: 9  # MEL, NV, BCC, AK, BKL, DF, VASC, SCC, UNK
+    input_size: 224
+    
+    # Dropout for regularization
+    dropout: 0.3
+    
+    # Batch normalization
+    batch_norm: true
+  
+  # Training parameters (§3.1)
+  training:
+    # Epochs
+    epochs: 40
+    
+    # Batch size
+    batch_size: 32
+    
+    # Learning rate schedule
+    optimizer: "adamw"          # Adam with weight decay
+    learning_rate: 0.001
+    weight_decay: 0.0001
+    
+    # Learning rate scheduler
+    scheduler: "cosine_annealing"
+    scheduler_params:
+      T_max: 40                 # Total epochs
+      eta_min: 1e-6
+    
+    # Warmup
+    warmup_epochs: 5
+    warmup_init_lr: 1e-5
+    
+    # Gradient clipping
+    gradient_clip: 1.0
+    
+    # Mixed precision training
+    mixed_precision: true
+    
+    # Accumulation steps
+    gradient_accumulation_steps: 1
+  
+  # Loss function
+  loss:
+    name: "cross_entropy"
+    # Weighted by class weights
+    weighted: true
+    label_smoothing: 0.1
+  
+  # Data augmentation
+  augmentation:
+    enabled: true
+    strength: "medium"  # low, medium, high
+  
+  # Regularization
+  regularization:
+    early_stopping: true
+    early_stopping_patience: 10
+    early_stopping_metric: "val_loss"
+    
+    # Data augmentation as regularization
+    dropout: 0.3
+    
+    # Stochastic depth (if applicable)
+    stochastic_depth: 0.1
+  
+  # Validation
+  validation:
+    val_freq: 1         # Validate every N epochs
+    save_best: true     # Save best model
+    save_freq: 5        # Save checkpoint every N epochs
+  
+  # Output
+  checkpoints_dir: "checkpoints/phase_1/"
+  log_dir: "logs/phase_1/"
+
+# Phase 2: Multimodal Model with Clinical Features (§3)
+phase_2:
+  name: "Phase 2 - Multimodal with Clinical Features"
+  description: "EfficientNet-B3 + clinical metadata fusion for PAD-UFES-20"
+  
+  # Image encoder
+  image_encoder:
+    backbone: "efficientnet_b3"
+    pretrained: true
+    num_classes: 6  # MEL, NV, BCC, AK, BKL, SCC (no DF, VASC, UNK in PAD-UFES)
+    input_size: 300
+    
+    # Dropout
+    dropout: 0.3
+  
+  # Clinical features encoder
+  clinical_encoder:
+    enabled: true
+    
+    # Input features
+    features:
+      - age
+      - sex
+      - anatom_site
+      - fitspatrick
+      - diameter_1
+      - diameter_2
+      - itch
+      - grew
+      - hurt
+      - changed
+      - bleed
+      - elevation
+    
+    # Embedding dimensions
+    embedding_dims:
+      sex: 4
+      anatom_site: 8
+      fitspatrick: 4
+    
+    # Hidden dimensions
+    hidden_dim: 128
+    dropout: 0.3
+  
+  # Fusion strategy (§6.1)
+  fusion:
+    strategy: "concatenation"  # concatenation, attention, or bilinear
+    
+    # Feature dimensions before fusion
+    image_feature_dim: 1536    # EfficientNet-B3 output
+    clinical_feature_dim: 128  # After clinical encoder
+    
+    # Fusion layer
+    fusion_hidden_dim: 256
+  
+  # Training parameters
+  training:
+    # Epochs
+    epochs: 60
+    
+    # Batch size
+    batch_size: 32
+    
+    # Learning rate
+    optimizer: "adamw"
+    learning_rate: 0.0005      # Lower than Phase 1 (transfer learning)
+    weight_decay: 0.0001
+    
+    # Learning rate scheduler
+    scheduler: "cosine_annealing"
+    scheduler_params:
+      T_max: 60
+      eta_min: 1e-6
+    
+    # Warmup
+    warmup_epochs: 3
+    warmup_init_lr: 1e-5
+    
+    # Gradient clipping
+    gradient_clip: 1.0
+    
+    # Mixed precision
+    mixed_precision: true
+    
+    # Gradient accumulation
+    gradient_accumulation_steps: 1
+  
+  # Transfer learning
+  transfer_learning:
+    # Load Phase 1 checkpoint
+    load_phase_1_checkpoint: true
+    phase_1_checkpoint: "checkpoints/phase_1/best_model.pth"
+    
+    # Freeze backbone layers initially
+    freeze_backbone_epochs: 5
+    
+    # Unfreeze backbone learning rate
+    backbone_lr_multiplier: 0.1
+  
+  # Loss function
+  loss:
+    name: "cross_entropy"
+    weighted: true
+    label_smoothing: 0.05
+  
+  # Data augmentation
+  augmentation:
+    enabled: true
+    strength: "strong"  # stronger for smaller dataset
+  
+  # Regularization
+  regularization:
+    early_stopping: true
+    early_stopping_patience: 15
+    early_stopping_metric: "val_loss"
+    
+    dropout: 0.3
+    stochastic_depth: 0.1
+  
+  # Validation
+  validation:
+    val_freq: 1
+    save_best: true
+    save_freq: 5
+  
+  # Output
+  checkpoints_dir: "checkpoints/phase_2/"
+  log_dir: "logs/phase_2/"
+
+# Evaluation parameters (§5)
+evaluation:
+  # Metrics to compute
+  metrics:
+    - "accuracy"
+    - "balanced_accuracy"
+    - "precision"
+    - "recall"
+    - "f1"
+    - "auc_roc"
+    - "sensitivity"  # True positive rate
+    - "specificity"  # True negative rate
+    - "confusion_matrix"
+  
+  # Per-class metrics
+  per_class_metrics: true
+  
+  # Threshold optimization
+  threshold_optimization: true
+  threshold_grid: [0.3, 0.4, 0.5, 0.6, 0.7]
+  
+  # Uncertainty estimation
+  uncertainty_estimation: false
+  
+  # Output directory
+  results_dir: "results/"
+
+# Device and computation
+device:
+  # GPU settings
+  use_cuda: true
+  device_id: 0
+  
+  # Mixed precision
+  use_mixed_precision: true
+  
+  # Number of workers
+  num_workers: 2
+  
+  # Pin memory
+  pin_memory: true
+
+# Logging and checkpointing
+logging:
+  # Log level
+  level: "INFO"
+  
+  # Log format
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  
+  # TensorBoard logging
+  tensorboard: true
+  tensorboard_dir: "runs/"
+  
+  # Wandb logging (optional)
+  wandb: false
+  
+  # Checkpoint format
+  checkpoint_format: "pth"  # PyTorch format
+  
+  # Save training state
+  save_optimizer: true
+  save_scheduler: true
+
+# Reproducibility
+reproducibility:
+  # Random seeds
+  seed: 42
+  
+  # Deterministic algorithms
+  deterministic: true
+  
+  # Benchmark
+  benchmark: false  # Set to true for faster but non-deterministic training
+
+# Stretch goals (§5)
+stretch_goals:
+  # Vision Transformer baseline
+  vit:
+    enabled: false
+    backbone: "vit_base_patch16_224"
+    pretrained: true
+    input_size: 224
+    num_classes: 6
+  
+  # Ensemble methods
+  ensemble:
+    enabled: false
+    models: ["resnet50", "efficientnet_b3"]
+    weights: [0.5, 0.5]
+  
+  # XGBoost with extracted features
+  xgboost:
+    enabled: false
+    n_estimators: 100
+    max_depth: 6

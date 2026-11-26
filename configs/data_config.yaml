@@ -1,0 +1,176 @@
+# Data Pipeline Configuration - Implementation Plan §2
+# Defines paths, parameters, and settings for data loading, processing, and augmentation
+
+data:
+  # Dataset paths
+  raw_data_dir: "dataset/"
+  
+  isic_2019:
+    training_images: "dataset/ISIC_2019_Training_Input/ISIC_2019_Training_Input/"
+    training_labels: "dataset/ISIC_2019_Training_GroundTruth.csv"
+    training_metadata: "dataset/ISIC_2019_Training_Metadata.csv"
+    test_images: "dataset/ISIC_2019_Test_Input/ISIC_2019_Test_Input/"
+    test_labels: "dataset/ISIC_2019_Test_GroundTruth.csv"
+    test_metadata: "dataset/ISIC_2019_Test_Metadata.csv"
+    
+  padufes_20:
+    images_dir: "dataset/padufes/images/"
+    metadata: "dataset/padufes/metadata.csv"
+
+  # Processed data output
+  processed_data_dir: "data/processed/"
+  
+  # Cache directory for augmented data
+  cache_dir: "data/cache/"
+
+# Image preprocessing parameters (§2.4)
+preprocessing:
+  # Target image size for different phases
+  image_size:
+    phase_1: 224        # ResNet-50 baseline
+    phase_2: 300        # EfficientNet-B3
+    stretch_goal: 384   # Higher resolution experiments
+  
+  # Normalization (ImageNet statistics)
+  normalization:
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+  
+  # Color space
+  color_space: "RGB"
+  
+  # Interpolation method for resizing
+  interpolation: "bilinear"
+
+# Data augmentation parameters (§2.4)
+augmentation:
+  # Augmentation strength
+  enabled: true
+  
+  # Geometric transformations
+  geometric:
+    rotation: 20          # degrees
+    horizontal_flip: true
+    vertical_flip: false
+    scale: [0.8, 1.2]    # zoom range
+    shear: 15             # degrees
+  
+  # Color/intensity transformations
+  color:
+    brightness: 0.2      # range ±0.2
+    contrast: 0.2        # range ±0.2
+    saturation: 0.2      # range ±0.2
+    hue: 0.1             # range ±0.1
+  
+  # Advanced augmentation
+  advanced:
+    gaussian_blur: true
+    gaussian_blur_sigma: [0.1, 2.0]
+    
+    random_erasing: true
+    random_erasing_probability: 0.5
+    random_erasing_scale: [0.02, 0.33]
+    
+    elastic_deformation: false
+    elastic_deformation_alpha: [30, 50]
+    elastic_deformation_sigma: [3, 5]
+
+# Data loading parameters
+data_loading:
+  # Batch sizes for different phases
+  batch_size:
+    phase_1: 32    # ResNet-50, 224x224
+    phase_2: 32    # EfficientNet-B3, 300x300
+    val: 32        # Same for validation
+    test: 32       # Same for test
+  
+  # Number of workers for data loading
+  num_workers: 2
+  
+  # Pin memory for faster GPU transfer
+  pin_memory: true
+  
+  # Prefetch factor
+  prefetch_factor: 2
+  
+  # Persistent workers
+  persistent_workers: true
+  
+  # Drop last batch in training
+  drop_last: true
+
+# Class weights (for handling imbalance) (§2.4)
+class_weights:
+  # Computed from ISIC 2019 training set
+  MEL: 4.2
+  NV: 0.35
+  BCC: 0.8
+  AK: 1.2
+  BKL: 1.0
+  DF: 3.5
+  VASC: 3.0
+  SCC: 2.8
+  UNK: 10.0
+  
+  # Normalize weights
+  normalize: true
+
+# Data validation
+validation:
+  # Check image format
+  valid_formats: ['.jpg', '.jpeg', '.png']
+  
+  # Image size validation
+  min_image_size: 50
+  max_image_size: 2000
+  
+  # Check for duplicate images (via hashing)
+  check_duplicates: true
+  
+  # Check label consistency
+  check_label_consistency: true
+  
+  # Maximum missing values percentage
+  max_missing_metadata_percent: 20
+
+# Stratification parameters
+stratification:
+  # ISIC 2019 splitting
+  isic_train_val_split: 0.80    # 80% train, 20% val
+  
+  # PAD-UFES-20 splitting (by patient)
+  padufes_train_ratio: 0.60
+  padufes_val_ratio: 0.20
+  padufes_test_ratio: 0.20
+  
+  # Random seed for reproducibility
+  random_seed: 42
+  
+  # Stratify by class
+  stratify_by_class: true
+
+# Output format
+output:
+  # Format for saved data
+  format: "csv"
+  
+  # Include metadata in output
+  include_metadata: true
+  
+  # Compression
+  compression: null  # null or "gzip"
+
+# Logging
+logging:
+  # Log level
+  level: "INFO"
+  
+  # Log file
+  log_file: "logs/data_pipeline.log"
+  
+  # Log to console
+  console: true
+  
+  # Log augmentation samples
+  log_augmentation_samples: true
+  augmentation_samples_dir: "notebooks/augmentation_samples/"

@@ -1,0 +1,55 @@
+{
+  "folds": [
+    {
+      "fold": 1,
+      "n_train": 16125,
+      "n_val": 4075,
+      "balanced_accuracy": 0.68,
+      "macro_f1": 0.605,
+      "stopped_epoch": 20
+    },
+    {
+      "fold": 2,
+      "n_train": 16130,
+      "n_val": 4070,
+      "balanced_accuracy": 0.614,
+      "macro_f1": 0.5684,
+      "stopped_epoch": 20
+    },
+    {
+      "fold": 3,
+      "n_train": 16310,
+      "n_val": 3890,
+      "balanced_accuracy": 0.6433,
+      "macro_f1": 0.5485,
+      "stopped_epoch": 20
+    },
+    {
+      "fold": 4,
+      "n_train": 16176,
+      "n_val": 4024,
+      "balanced_accuracy": 0.6565,
+      "macro_f1": 0.5958,
+      "stopped_epoch": 20
+    },
+    {
+      "fold": 5,
+      "n_train": 16059,
+      "n_val": 4141,
+      "balanced_accuracy": 0.642,
+      "macro_f1": 0.5782,
+      "stopped_epoch": 20
+    }
+  ],
+  "backbone": "efficientnet_b3",
+  "summary": {
+    "balanced_acc_mean": 0.6472,
+    "balanced_acc_std": 0.0215,
+    "macro_f1_mean": 0.5792,
+    "macro_f1_std": 0.02,
+    "n_folds": 5,
+    "backbone": "efficientnet_b3",
+    "epochs_per_fold": 20,
+    "note": "CV balanced_acc_mean is the cross-validated robustness estimate for the Stage report. Final deployed model was trained for 60 epochs."
+  }
+}

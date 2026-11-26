@@ -1,0 +1,57 @@
+# Phase 1 — FINAL MODEL CONFIGURATION
+# Model: EfficientNet-B3 + TTA
+# Decision date: Phase 4 §4.5 evaluation
+#
+# Selection rationale:
+#   EfficientNet-B3 + TTA and Weighted Ensemble + TTA (85/15) are
+#   statistically indistinguishable on the primary metric:
+#     Balanced accuracy: 0.6440 vs 0.6435
+#     F1 Macro:          0.6354 vs 0.6359
+#   The ensemble's only advantage is AUC-ROC (0.904 vs 0.889).
+#   Running two full models at inference time for no meaningful gain
+#   on the primary metric is not justified.
+#   EfficientNet-B3 + TTA is therefore the final deployed Phase 1 model.
+#
+# Ensemble status: evaluated, documented, NOT selected.
+#   Reason: compute cost at inference (2x model load) with no
+#   statistically meaningful gain on balanced accuracy or F1 macro.
+#   Results kept in outputs/reports/phase1_eval/all_metrics.json.
+
+final: true
+model_selection:
+  selected: "efficientnet_b3_tta"
+  checkpoint: "checkpoints/phase_1/efficientnet_b3/best_model.pth"
+  ensemble_not_selected_reason: >
+    Weighted ensemble (85% EfficientNet-B3 + 15% ResNet-50) + TTA achieves
+    balanced_accuracy=0.6435, F1_macro=0.6359 vs EfficientNet-B3+TTA
+    balanced_accuracy=0.6440, F1_macro=0.6354. Difference is <0.001 on
+    primary metric. Ensemble requires 2x inference compute with no
+    meaningful gain. Not selected for deployment.
+
+phase_1:
+  backbone: "efficientnet_b3"
+  checkpoint: "checkpoints/phase_1/efficientnet_b3/best_model.pth"
+  input_size: 300
+  num_classes: 8
+  use_tta: true
+  tta_transforms: 6
+
+  # Evaluation results (val set, isic_val.csv, 2555 images)
+  val_results:
+    accuracy:          0.7922
+    balanced_accuracy: 0.6440
+    f1_macro:          0.6354
+    f1_weighted:       0.7887
+    auc_roc_macro:     0.8891
+
+  # Training config (reference only — model already trained)
+  epochs: 60
+  batch_size: 32
+  lr: 0.0001
+  weight_decay: 0.0001
+  warmup_epochs: 5
+  gradient_clip: 1.0
+  mixed_precision: true
+  early_stopping_patience: 10
+  pretrained: true
+  dropout: 0.3

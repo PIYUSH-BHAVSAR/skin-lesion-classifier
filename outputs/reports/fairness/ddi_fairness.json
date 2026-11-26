@@ -1,0 +1,73 @@
+{
+  "overall": {
+    "group": "all",
+    "n_total": 656,
+    "n_malignant": 171,
+    "n_benign": 485,
+    "sensitivity": 0.4386,
+    "specificity": 0.668,
+    "sens_ci_95": [
+      0.3664,
+      0.5135
+    ],
+    "spec_ci_95": [
+      0.625,
+      0.7085
+    ],
+    "threshold": 0.43000000000000005
+  },
+  "FST_12": {
+    "group": "FST_12",
+    "n_total": 208,
+    "n_malignant": 49,
+    "n_benign": 159,
+    "sensitivity": 0.6122,
+    "specificity": 0.566,
+    "sens_ci_95": [
+      0.4725,
+      0.7357
+    ],
+    "spec_ci_95": [
+      0.4883,
+      0.6406
+    ],
+    "threshold": 0.43000000000000005
+  },
+  "FST_34": {
+    "group": "FST_34",
+    "n_total": 241,
+    "n_malignant": 74,
+    "n_benign": 167,
+    "sensitivity": 0.3649,
+    "specificity": 0.7186,
+    "sens_ci_95": [
+      0.2644,
+      0.4787
+    ],
+    "spec_ci_95": [
+      0.646,
+      0.7813
+    ],
+    "threshold": 0.43000000000000005
+  },
+  "FST_56": {
+    "group": "FST_56",
+    "n_total": 207,
+    "n_malignant": 48,
+    "n_benign": 159,
+    "sensitivity": 0.375,
+    "specificity": 0.717,
+    "sens_ci_95": [
+      0.2522,
+      0.5164
+    ],
+    "spec_ci_95": [
+      0.6425,
+      0.7812
+    ],
+    "threshold": 0.43000000000000005
+  },
+  "fairness_gap_sensitivity": 0.2473,
+  "best_group_sensitivity": "FST_12",
+  "worst_group_sensitivity": "FST_34"
+}

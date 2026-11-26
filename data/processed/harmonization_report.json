@@ -1,0 +1,64 @@
+{
+  "timestamp": "2026-08-13T00:08:32.460567",
+  "mappings_applied": {
+    "NEV": "NV",
+    "BCC": "BCC",
+    "SCC": "SCC",
+    "MEL": "MEL",
+    "ACK": "AK",
+    "SEK": "BKL"
+  },
+  "class_distribution_before": {
+    "ISIC_2019_train": {
+      "NV": 12875,
+      "MEL": 4522,
+      "BCC": 3323,
+      "BKL": 2624,
+      "AK": 867,
+      "SCC": 628,
+      "VASC": 253,
+      "DF": 239
+    },
+    "ISIC_2019_test": {
+      "NV": 2495,
+      "UNK": 2047,
+      "MEL": 1327,
+      "BCC": 975,
+      "BKL": 660,
+      "AK": 374,
+      "SCC": 165,
+      "VASC": 104,
+      "DF": 91
+    },
+    "PAD_UFES_20": {
+      "BCC": 845,
+      "ACK": 730,
+      "NEV": 244,
+      "SEK": 235,
+      "SCC": 192,
+      "MEL": 52
+    }
+  },
+  "class_distribution_after": {
+    "PAD_UFES_20": {
+      "BCC": 845,
+      "AK": 730,
+      "NV": 244,
+      "BKL": 235,
+      "SCC": 192,
+      "MEL": 52
+    },
+    "combined": {
+      "NV": 15614,
+      "MEL": 5901,
+      "BCC": 5143,
+      "BKL": 3519,
+      "UNK": 2047,
+      "AK": 1971,
+      "SCC": 985,
+      "VASC": 357,
+      "DF": 330
+    }
+  },
+  "data_samples": {}
+}

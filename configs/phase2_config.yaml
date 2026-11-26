@@ -1,0 +1,15 @@
+# Phase 2 training configuration - §6.3
+
+phase_2:
+  epochs: 60
+  batch_size: 16
+  lr: 0.00002          # Lower LR — true fine-tuning from Phase 1 weights
+  weight_decay: 0.0001
+  warmup_epochs: 5
+  gradient_clip: 1.0
+  mixed_precision: true
+  early_stopping_patience: 15  # More patience — small val set is noisy
+  save_freq: 5
+  freeze_backbone_epochs: 10   # Freeze backbone longer — let heads stabilise first
+  num_classes: 6
+  dropout: 0.3

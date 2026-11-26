@@ -1,0 +1,76 @@
+{
+  "dermacon": {
+    "overall": {
+      "group": "all",
+      "n_total": 52,
+      "n_malignant": 19,
+      "n_benign": 33,
+      "sensitivity": 0.0,
+      "specificity": 0.7576,
+      "sens_ci_95": [
+        0.0,
+        0.1682
+      ],
+      "spec_ci_95": [
+        0.5898,
+        0.8717
+      ],
+      "threshold": 0.43
+    },
+    "_methodology_note": "Threshold=0.43 reused from DDI (not re-optimised on n=52). Supplementary/directional result only \u2014 n=52 too small for standalone conclusion. Primary fairness result is DDI (n=656). All FST groups here are dark skin (FST 3-6) \u2014 no FST 1-2 in DermaCon-IN.",
+    "FST_3": {
+      "group": "FST_3",
+      "n_total": 20,
+      "n_malignant": 7,
+      "n_benign": 13,
+      "sensitivity": 0.0,
+      "specificity": 0.6923,
+      "sens_ci_95": [
+        0.0,
+        0.3543
+      ],
+      "spec_ci_95": [
+        0.4237,
+        0.8732
+      ],
+      "threshold": 0.43
+    },
+    "FST_4": {
+      "group": "FST_4",
+      "n_total": 21,
+      "n_malignant": 6,
+      "n_benign": 15,
+      "sensitivity": 0.0,
+      "specificity": 0.7333,
+      "sens_ci_95": [
+        0.0,
+        0.3903
+      ],
+      "spec_ci_95": [
+        0.4805,
+        0.891
+      ],
+      "threshold": 0.43
+    },
+    "FST_5": {
+      "group": "FST_5",
+      "n_total": 10,
+      "n_malignant": 5,
+      "n_benign": 5,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "sens_ci_95": [
+        0.0,
+        0.4345
+      ],
+      "spec_ci_95": [
+        0.5655,
+        1.0
+      ],
+      "threshold": 0.43
+    },
+    "fairness_gap_sensitivity": 0.0,
+    "best_group_sensitivity": "FST_3",
+    "worst_group_sensitivity": "FST_3"
+  }
+}

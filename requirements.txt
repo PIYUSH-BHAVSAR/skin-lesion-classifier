@@ -1,0 +1,66 @@
+# Core Dependencies
+# Python 3.10+ required (specify in venv creation)
+
+# Deep Learning (PyTorch with CUDA - already installed via command line)
+# torch==2.1.1
+# torchvision==0.16.1
+# torchaudio==2.1.1
+
+# Data Processing
+pandas==2.1.3
+numpy==1.24.3
+pillow==10.1.0
+opencv-python==4.8.1.78
+
+# Machine Learning & Metrics
+scikit-learn==1.3.2
+scipy==1.11.4
+scikit-image==0.22.0
+
+# Configuration
+pyyaml==6.0.1
+omegaconf==2.3.0
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+tensorboard==2.14.1
+
+# Progress & Utilities
+tqdm==4.66.1
+
+# Development (optional, for notebooks)
+jupyter==1.0.0
+ipython==8.18.1
+ipywidgets==8.1.1
+
+# Model architectures
+timm==0.9.10
+
+# Evaluation metrics
+torchmetrics==1.2.0
+
+# Augmentation
+albumentations==1.3.1
+
+# Logging
+wandb==0.16.1
+
+# Type hints
+typing-extensions==4.8.0
+
+# FastAPI & Server
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# SHAP (explainability)
+shap==0.43.0
+
+# Grad-CAM
+grad-cam==1.4.8
+
+# Database (Supabase, Phase 11)
+supabase==2.0.3
+python-dotenv==1.0.0

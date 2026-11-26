@@ -1,0 +1,111 @@
+{
+  "timestamp": "2026-08-13T23:56:35.745577",
+  "version": "run_002_clean_split",
+  "strategy": "GroupShuffleSplit on lesion_id (ISIC) + patient_id (PAD-UFES)",
+  "splits": {
+    "ISIC_2019": {
+      "train": 20147,
+      "val": 5184,
+      "test": 8238,
+      "total": 33569,
+      "train_class_dist": {
+        "NV": 10229,
+        "MEL": 3592,
+        "BCC": 2668,
+        "BKL": 2062,
+        "AK": 682,
+        "SCC": 493,
+        "VASC": 218,
+        "DF": 203
+      },
+      "val_class_dist": {
+        "NV": 2646,
+        "MEL": 930,
+        "BCC": 655,
+        "BKL": 562,
+        "AK": 185,
+        "SCC": 135,
+        "DF": 36,
+        "VASC": 35
+      },
+      "test_class_dist": {
+        "NV": 2495,
+        "UNK": 2047,
+        "MEL": 1327,
+        "BCC": 975,
+        "BKL": 660,
+        "AK": 374,
+        "SCC": 165,
+        "VASC": 104,
+        "DF": 91
+      }
+    },
+    "PAD_UFES_20": {
+      "train": 1404,
+      "val": 457,
+      "test": 437,
+      "total": 2298,
+      "train_class_dist": {
+        "BCC": 512,
+        "AK": 448,
+        "NV": 153,
+        "BKL": 139,
+        "SCC": 121,
+        "MEL": 31
+      },
+      "val_class_dist": {
+        "BCC": 165,
+        "AK": 151,
+        "BKL": 49,
+        "NV": 43,
+        "SCC": 39,
+        "MEL": 10
+      },
+      "test_class_dist": {
+        "BCC": 168,
+        "AK": 131,
+        "NV": 48,
+        "BKL": 47,
+        "SCC": 32,
+        "MEL": 11
+      }
+    },
+    "combined": {
+      "train": 21551,
+      "val": 5641,
+      "test": 8675,
+      "total": 35867,
+      "train_class_dist": {
+        "NV": 10382,
+        "MEL": 3623,
+        "BCC": 3180,
+        "BKL": 2201,
+        "AK": 1130,
+        "SCC": 614,
+        "VASC": 218,
+        "DF": 203
+      },
+      "val_class_dist": {
+        "NV": 2689,
+        "MEL": 940,
+        "BCC": 820,
+        "BKL": 611,
+        "AK": 336,
+        "SCC": 174,
+        "DF": 36,
+        "VASC": 35
+      },
+      "test_class_dist": {
+        "NV": 2543,
+        "UNK": 2047,
+        "MEL": 1338,
+        "BCC": 1143,
+        "BKL": 707,
+        "AK": 505,
+        "SCC": 197,
+        "VASC": 104,
+        "DF": 91
+      }
+    }
+  }
+}
