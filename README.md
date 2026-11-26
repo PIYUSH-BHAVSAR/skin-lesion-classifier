@@ -285,7 +285,13 @@ Images are not included in this repository. See [docs/DATASETS.md](docs/DATASETS
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) for details.
+**© 2026 Piyush Bhavsar. All Rights Reserved.**
+
+This repository is publicly visible for academic review and evaluation purposes only. Copying, reusing, distributing, or building on this code — in whole or in part — is not permitted without prior written permission from the author.
+
+See [LICENSE](LICENSE) for full terms. For permissions or enquiries: piyushbhavsar1665@gmail.com
+
+---
 
 Dataset licenses apply separately:
 - ISIC 2019: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
